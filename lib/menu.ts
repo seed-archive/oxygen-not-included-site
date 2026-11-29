@@ -23,6 +23,21 @@ export const MENU: MenuItem[] = [
         id: "archive.geysers",
         line: "pages.database.geysers",
       },
+      {
+        href: "/database/recipes",
+        id: "archive.recipes",
+        line: "pages.database.recipes",
+      },
+      {
+        href: "/database/buildings",
+        id: "archive.buildings",
+        line: "pages.database.buildings",
+      },
+      {
+        href: "/database/elements",
+        id: "archive.elements",
+        line: "pages.database.elements",
+      },
     ],
   },
   {
