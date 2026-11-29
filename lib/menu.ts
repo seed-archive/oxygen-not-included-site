@@ -1,25 +1,34 @@
-// The header's menu (D15: at most Catalog, Guides, Tools, Quests, named the
-// same in every game): each item its index page and the pages in its
-// dropdown, with the sentence its index gives each page. The sitemap and the
-// index pages read it too.
+// The header's menu (D15: at most Database, Guides, Tools, Quests, named the
+// same in every game): each item its index page, the dropdown's link to that
+// index (one whole message, never built from the item's name), and the pages
+// in its dropdown, with the sentence its index gives each page. The sitemap
+// and the index pages read it too. Paths are without the language; links add
+// it (D20).
 export type MenuPage = { href: string; id: string; line: string };
-export type MenuItem = { id: string; href: string; pages: MenuPage[] };
+export type MenuItem = {
+  id: string;
+  href: string;
+  all: string;
+  pages: MenuPage[];
+};
 
 export const MENU: MenuItem[] = [
   {
-    id: "archive.catalog",
-    href: "/catalog",
+    id: "archive.database",
+    href: "/database",
+    all: "archive.allDatabase",
     pages: [
       {
-        href: "/catalog/geysers",
+        href: "/database/geysers",
         id: "archive.geysers",
-        line: "pages.catalog.geysers",
+        line: "pages.database.geysers",
       },
     ],
   },
   {
     id: "archive.guides",
     href: "/guides",
+    all: "archive.allGuides",
     pages: [
       {
         href: "/guides/first-cycles",
@@ -41,11 +50,13 @@ export const MENU: MenuItem[] = [
   {
     id: "archive.tools",
     href: "/tools",
+    all: "archive.allTools",
     pages: [{ href: "/tools/map", id: "archive.map", line: "pages.tools.map" }],
   },
   {
     id: "archive.quests",
     href: "/quests",
+    all: "archive.allQuests",
     pages: [
       {
         href: "/quests/story-traits",

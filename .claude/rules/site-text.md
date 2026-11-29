@@ -29,7 +29,7 @@ section answers is not set yet; it is the owner's, when the first pages are writ
 
 The shared rules (the portal's D15 and `seed-archive/docs/seo.md`, the owner, 2026-11-16):
 
-- The header menu has at most four items, each a visitor's question named the same in every game: Catalog, Guides,
+- The header menu has at most four items, each a visitor's question named the same in every game: Database (the coordinator, 2026-11-24, was Catalog), Guides,
   Tools, Quests — only the ones the section has. The map goes under Tools. More goes into their dropdowns. Below md
   (900 px) the whole menu is in the drawer. About is in the footer, never in the header.
 - The home page links About once, inline in the home page's lead (as the No Man's Sky site has it), the anchor text

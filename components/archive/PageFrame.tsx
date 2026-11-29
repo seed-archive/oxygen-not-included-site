@@ -8,21 +8,27 @@ import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
 import { serverFormat } from "@/lib/i18n/server";
 
-// A page of a menu section: the header, Home › section › page, the h1, the
-// body, the footer. The body's look follows the theme: h2 as section headings,
-// links in the theme's colour, tables framed.
+// A page of a menu section in the page's language: the header, Home › section
+// › page, each level linked in that language (D20), the h1, the body, the
+// footer. The body's look follows the theme: h2 as section headings, links in
+// the theme's colour, tables framed.
 export function PageFrame(props: {
+  lang: string;
   section: { id: string; href: string };
   crumb?: string;
   title: string;
   children: ReactNode;
 }) {
+  const { lang } = props;
   const steps = [
-    { name: serverFormat("archive.home"), href: "/" },
+    { name: serverFormat(lang, "archive.home"), href: "/" },
     props.crumb
-      ? { name: serverFormat(props.section.id), href: props.section.href }
-      : { name: serverFormat(props.section.id) },
-    ...(props.crumb ? [{ name: serverFormat(props.crumb) }] : []),
+      ? {
+          name: serverFormat(lang, props.section.id),
+          href: props.section.href,
+        }
+      : { name: serverFormat(lang, props.section.id) },
+    ...(props.crumb ? [{ name: serverFormat(lang, props.crumb) }] : []),
   ];
   return (
     <>
@@ -32,7 +38,7 @@ export function PageFrame(props: {
         maxWidth="md"
         sx={{ py: 6, minHeight: "70vh" }}
       >
-        <PageTrail steps={steps} />
+        <PageTrail steps={steps} lang={lang} />
         <Typography variant="h3" component="h1" gutterBottom>
           {props.title}
         </Typography>

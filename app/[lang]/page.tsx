@@ -1,12 +1,12 @@
 "use client";
 
-import Link from "next/link";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage } from "react-intl";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
+import Link from "@/components/LocaleLink";
 
 export default function Home() {
   return (

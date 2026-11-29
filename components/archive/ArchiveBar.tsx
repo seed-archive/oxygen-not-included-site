@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import { useParams, usePathname } from "next/navigation";
 import AppBar from "@mui/material/AppBar";
 import Avatar from "@mui/material/Avatar";
 import Box from "@mui/material/Box";
@@ -13,15 +13,34 @@ import Toolbar from "@mui/material/Toolbar";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
 import { useAuth } from "@seed-archive/ui/auth";
+import { LanguageSwitcher } from "@seed-archive/ui/language-switcher";
 
+import Link from "@/components/LocaleLink";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  PUBLISHED,
+  withoutLocale,
+} from "@/lib/i18n/locales";
 import { MENU } from "@/lib/menu";
+import { BASE_PATH } from "@/lib/site";
 
-// The archive's one header (D15): "Seed Archive", a plain link to the domain's
-// root (another zone, so not next/link), then the game's name, a link to this
-// section's home, then the section's own menu, then the archive's account (D13).
+// The archive's one header (D15): "Seed Archive", a plain link to the portal's
+// home in the page's language (another zone, so not next/link), then the
+// game's name, a link to this section's home, then the section's own menu, the
+// languages this page is in (D20), then the archive's account (D13).
 export function ArchiveBar() {
   const { signOut, user } = useAuth();
   const intl = useIntl();
+  const params = useParams<{ lang?: string }>();
+  const lang = isLocale(params.lang) ? params.lang : DEFAULT_LOCALE;
+  // The same page in each published language: every page of the section is
+  // in all of them.
+  const path = withoutLocale(usePathname());
+  const translations = PUBLISHED.map((l) => ({
+    lang: l,
+    href: `${BASE_PATH}/${l}${path === "/" ? "" : path}`,
+  }));
   const [accountMenu, setAccountMenu] = useState<HTMLElement | null>(null);
   // The open dropdown: its section and the button it hangs from.
   const [section, setSection] = useState<{
@@ -49,7 +68,7 @@ export function ArchiveBar() {
           <Typography
             variant="h6"
             component="a"
-            href="/"
+            href={`/${lang}`}
             sx={{ color: "inherit", textDecoration: "none", flexShrink: 0 }}
           >
             <FormattedMessage id="archive.title" />
@@ -96,14 +115,7 @@ export function ArchiveBar() {
                   href={item.href}
                   onClick={() => setSection(null)}
                 >
-                  <FormattedMessage
-                    id="archive.all"
-                    values={{
-                      section: intl
-                        .formatMessage({ id: item.id })
-                        .toLowerCase(),
-                    }}
-                  />
+                  <FormattedMessage id={item.all} />
                 </MenuItem>
                 {item.pages.map((page) => (
                   <MenuItem
@@ -119,6 +131,7 @@ export function ArchiveBar() {
             </Box>
           );
         })}
+        <LanguageSwitcher current={lang} translations={translations} />
         {user ? (
           <>
             <IconButton
