@@ -1,14 +1,21 @@
 import type { MetadataRoute } from "next";
 
+import { languages, pageUrl } from "@/lib/alternates";
+import { PUBLISHED } from "@/lib/i18n/locales";
 import { MENU } from "@/lib/menu";
-import { BASE_PATH } from "@/lib/site";
 
+// Every page in every language it is translated into, each with its
+// alternates (D20). The pages are the home and the header's menu: each item's
+// index and its pages.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base =
-    process.env.NEXT_PUBLIC_BASE_URL ?? `http://localhost:5030${BASE_PATH}`;
   const paths = [
-    "",
-    ...MENU.flatMap((m) => [m.href, ...m.pages.map((p) => p.href)]),
+    "/",
+    ...MENU.flatMap((item) => [item.href, ...item.pages.map((p) => p.href)]),
   ];
-  return paths.map((path) => ({ url: `${base}${path}` }));
+  return paths.flatMap((path) =>
+    PUBLISHED.map((lang) => ({
+      url: pageUrl(lang, path),
+      alternates: { languages: languages(path) },
+    })),
+  );
 }

@@ -2,15 +2,18 @@
 
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
-import Link from "next/link";
+import { useParams } from "next/navigation";
 import { FormattedMessage } from "react-intl";
+import { PageTrail } from "@seed-archive/ui/page-trail";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
-import { PageTrail } from "@seed-archive/ui/page-trail";
+import Link from "@/components/LocaleLink";
 
-// The Tools menu item's index: every tool of the section, each in a sentence.
+// The Tools menu item's index: every tool of the section, each in a sentence,
+// linked in the page's language (D20).
 export function ToolsIndex() {
+  const { lang } = useParams<{ lang: string }>();
   return (
     <>
       <ArchiveBar />
@@ -20,6 +23,7 @@ export function ToolsIndex() {
             { name: <FormattedMessage id="archive.home" />, href: "/" },
             { name: <FormattedMessage id="archive.tools" /> },
           ]}
+          lang={lang}
         />
         <Typography variant="h3" component="h1" gutterBottom>
           <FormattedMessage id="pages.tools.title" />

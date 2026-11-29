@@ -4,7 +4,7 @@
 
 ## Eruption, rest and dormancy
 
-A geyser erupts for part of each period and rests for the rest of it; over a longer stretch it is active, then dormant for many cycles. The game rolls each of these for every geyser from the seed and its place, within the ranges of its type in the [catalogue of geysers](/catalog/geysers).
+A geyser erupts for part of each period and rests for the rest of it; over a longer stretch it is active, then dormant for many cycles. The game rolls each of these for every geyser from the seed and its place, within the ranges of its type in the [database of geysers](/database/geysers).
 
 ## The average, and the tank
 
