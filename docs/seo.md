@@ -1,7 +1,7 @@
 # Search: the semantic core and the links
 
 What is the Oxygen Not Included section's own in search: its sections, menu, semantic core and link map. What every section of
-Seed Archive shares is the portal's `docs/seo.md` (`../seed-archive/docs/seo.md`); read it first. The section lives at
+Seed Archive shares is the portal's `docs/seo.md` (the `seo` rule points to it); read it first. The section lives at
 `seedarchive.gg/oxygen-not-included/` (`BASE_PATH` in `lib/site.ts`); every path below is under that prefix.
 
 ## Sections

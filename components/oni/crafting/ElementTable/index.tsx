@@ -1,22 +1,19 @@
 "use client";
 
-import { type FC, useState } from "react";
-import { Check } from "@mui/icons-material";
+import type { FC } from "react";
 import Stack from "@mui/material/Stack";
 import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage } from "react-intl";
-import { madeBy, RecipeLine } from "@seed-archive/ui/crafting";
 
-import { CraftingCard } from "@/components/oni/crafting/CraftingCard";
+import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
-import { useBook } from "@/components/oni/crafting/useBook";
-import { ELEMENTS, Game, nameOf, SHEETS } from "@/lib/crafting";
-import { BASE_PATH } from "@/lib/site";
+import { Game } from "@/lib/crafting";
+
+import { ElementRows } from "./rows";
 
 interface IElementFilter {
   game: Game;
@@ -30,60 +27,32 @@ export const ElementTable: FC = () => {
     defaultValues: { game: Game.BASE },
   });
   const game = useWatch({ control: methods.control, name: "game" });
-  const book = useBook(game);
-  const [open, setOpen] = useState<string | null>(null);
-  const common = { book, sheets: SHEETS, basePath: BASE_PATH, onOpen: setOpen };
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <Table size="small">
-          <TableHead>
-            <TableRow>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.name" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.state" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.raw" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.recipe" />
-              </TableCell>
-            </TableRow>
-          </TableHead>
-          <TableBody>
-            {ELEMENTS.map(({ id, state, raw }) => (
-              <TableRow key={id} id={id}>
-                <TableCell>{nameOf(id)}</TableCell>
+        <CraftingSection game={game}>
+          <Table size="small">
+            <TableHead>
+              <TableRow>
                 <TableCell>
-                  <FormattedMessage id={`pages.database.crafting.${state}`} />
+                  <FormattedMessage id="pages.database.crafting.name" />
                 </TableCell>
                 <TableCell>
-                  {raw ? <Check fontSize="small" color="success" /> : null}
+                  <FormattedMessage id="pages.database.crafting.state" />
                 </TableCell>
                 <TableCell>
-                  <Stack spacing={1}>
-                    {madeBy(book, id).map((recipe, at) => (
-                      <RecipeLine key={at} {...common} recipe={recipe} />
-                    ))}
-                  </Stack>
+                  <FormattedMessage id="pages.database.crafting.raw" />
+                </TableCell>
+                <TableCell>
+                  <FormattedMessage id="pages.database.crafting.recipe" />
                 </TableCell>
               </TableRow>
-            ))}
-          </TableBody>
-        </Table>
+            </TableHead>
+            <ElementRows />
+          </Table>
+        </CraftingSection>
       </Stack>
-      {open ? (
-        <CraftingCard
-          book={book}
-          item={open}
-          onOpen={setOpen}
-          onClose={() => setOpen(null)}
-        />
-      ) : null}
     </FormProvider>
   );
 };

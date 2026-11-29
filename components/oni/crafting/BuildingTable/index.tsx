@@ -1,6 +1,6 @@
 "use client";
 
-import { type FC, useMemo, useState } from "react";
+import { type FC, useMemo } from "react";
 import Stack from "@mui/material/Stack";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
@@ -9,11 +9,10 @@ import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage } from "react-intl";
-import { RecipeLine } from "@seed-archive/ui/crafting";
+import { ItemSlot, RecipeLine } from "@seed-archive/ui/crafting";
 
-import { CraftingCard } from "@/components/oni/crafting/CraftingCard";
+import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
-import { useBook } from "@/components/oni/crafting/useBook";
 import {
   BUILDINGS,
   buildingRecipe,
@@ -22,9 +21,7 @@ import {
   inGameRow,
   MENUS_IN_ORDER,
   nameOf,
-  SHEETS,
 } from "@/lib/crafting";
-import { BASE_PATH } from "@/lib/site";
 
 interface IBuildingFilter {
   game: Game;
@@ -38,8 +35,6 @@ export const BuildingTable: FC = () => {
     defaultValues: { game: Game.BASE },
   });
   const game = useWatch({ control: methods.control, name: "game" });
-  const book = useBook(game);
-  const [open, setOpen] = useState<string | null>(null);
   const rows = useMemo(
     () =>
       BUILDINGS.filter((row) => inGameRow(game, row)).sort(
@@ -50,77 +45,74 @@ export const BuildingTable: FC = () => {
       ),
     [game],
   );
-  const common = { book, sheets: SHEETS, basePath: BASE_PATH, onOpen: setOpen };
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <Table size="small">
-          <TableHead>
-            <TableRow>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.name" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.menu" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.recipe" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.converter" />
-              </TableCell>
-              <TableCell>
-                <FormattedMessage id="pages.database.crafting.power" />
-              </TableCell>
-            </TableRow>
-          </TableHead>
-          <TableBody>
-            {rows.map((row) => {
-              const [id, , , menu, , watts, generates] = row;
-              const converters = convertersOf(id, game);
-              return (
-                <TableRow key={id} id={id}>
-                  <TableCell>{nameOf(id)}</TableCell>
-                  <TableCell>{menu ? nameOf(`menu:${menu}`) : null}</TableCell>
-                  <TableCell>
-                    <RecipeLine {...common} recipe={buildingRecipe(row)} />
-                  </TableCell>
-                  <TableCell>
-                    <Stack spacing={1}>
-                      {converters.map((recipe, at) => (
-                        <RecipeLine key={at} {...common} recipe={recipe} />
-                      ))}
-                    </Stack>
-                  </TableCell>
-                  <TableCell>
-                    {watts ? (
-                      <FormattedMessage
-                        id="pages.database.crafting.watts"
-                        values={{ watts }}
-                      />
-                    ) : null}
-                    {generates ? (
-                      <FormattedMessage
-                        id="pages.database.crafting.generates"
-                        values={{ watts: generates }}
-                      />
-                    ) : null}
-                  </TableCell>
-                </TableRow>
-              );
-            })}
-          </TableBody>
-        </Table>
+        <CraftingSection game={game}>
+          <Table size="small">
+            <TableHead>
+              <TableRow>
+                <TableCell>
+                  <FormattedMessage id="pages.database.crafting.name" />
+                </TableCell>
+                <TableCell>
+                  <FormattedMessage id="pages.database.crafting.menu" />
+                </TableCell>
+                <TableCell>
+                  <FormattedMessage id="pages.database.crafting.recipe" />
+                </TableCell>
+                <TableCell>
+                  <FormattedMessage id="pages.database.crafting.converter" />
+                </TableCell>
+                <TableCell>
+                  <FormattedMessage id="pages.database.crafting.power" />
+                </TableCell>
+              </TableRow>
+            </TableHead>
+            <TableBody>
+              {rows.map((row) => {
+                const [id, , , menu, , watts, generates] = row;
+                const converters = convertersOf(id, game);
+                return (
+                  <TableRow key={id} id={id}>
+                    <TableCell>
+                      <ItemSlot item={id} />
+                    </TableCell>
+                    <TableCell>
+                      {menu ? nameOf(`menu:${menu}`) : null}
+                    </TableCell>
+                    <TableCell>
+                      <RecipeLine recipe={buildingRecipe(row)} />
+                    </TableCell>
+                    <TableCell>
+                      <Stack spacing={1}>
+                        {converters.map((recipe, at) => (
+                          <RecipeLine key={at} recipe={recipe} />
+                        ))}
+                      </Stack>
+                    </TableCell>
+                    <TableCell>
+                      {watts ? (
+                        <FormattedMessage
+                          id="pages.database.crafting.watts"
+                          values={{ watts }}
+                        />
+                      ) : null}
+                      {generates ? (
+                        <FormattedMessage
+                          id="pages.database.crafting.generates"
+                          values={{ watts: generates }}
+                        />
+                      ) : null}
+                    </TableCell>
+                  </TableRow>
+                );
+              })}
+            </TableBody>
+          </Table>
+        </CraftingSection>
       </Stack>
-      {open ? (
-        <CraftingCard
-          book={book}
-          item={open}
-          onOpen={setOpen}
-          onClose={() => setOpen(null)}
-        />
-      ) : null}
     </FormProvider>
   );
 };
