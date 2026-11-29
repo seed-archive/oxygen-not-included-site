@@ -1,54 +1,39 @@
----
-paths:
-  - "content/**"
-  - "lib/i18n/**"
-  - "app/**/page.tsx"
----
+<!-- Shared rule (stacks: site). Maintained outside this repository; local edits are overwritten. -->
 
-# Site text
+# Site text: the shared rules
 
-The rules of text shared with the No Man's Sky site, with Oxygen Not Included's own where the games differ. The one question the
-section answers is not set yet; it is the owner's, when the first pages are written.
+What a visitor reads on any section of seedarchive.gg. Titles, headings, links and addresses are in the portal's
+`docs/seo.md` (`seo.md` here); a game's site keeps only its own additions in its repository rules (`.agents/rules/`).
 
-## A page
-
-- Every page has one `<h1>`. A menu label equals the `<h1>` of the page it opens.
-- Each page opens with its question in bold, in the words a player types, and answers it in the same line. The sections
-  back the answer up, biggest point first.
-- A page's `<title>` is `<title> in Oxygen Not Included — Seed Archive`. The game's name stands once a page, in its `<title>`; the
-  bold question and the headings do not repeat it (`docs/seo.md`).
-- A full-screen tool (the map) keeps the shared header and drops the footer; it has a title, a description and a
-  canonical address, stands in the sitemap, and is linked from at least two pages of the section (the shared
-  `seed-archive/docs/seo.md`, "Header and footer").
-- No number is typed into a text: numbers come from the data, so a recount moves them.
-- Every claim is proven in the Oxygen Not Included generator's notes. A page states what is known and is silent on the rest: never
-  "not researched yet". What only the game can answer stays in the generator's notes and off the page.
-- A page gives the player's tip briefly; the mechanism and the data behind it stay in the generator's notes.
-
-## Header and home page
-
-The shared rules (the portal's D15 and `seed-archive/docs/seo.md`, the owner, 2026-11-16):
-
-- The header menu has at most four items, each a visitor's question named the same in every game: Database (the coordinator, 2026-11-24, was Catalog), Guides,
-  Tools, Quests — only the ones the section has. The map goes under Tools. More goes into their dropdowns. Below md
-  (900 px) the whole menu is in the drawer. About is in the footer, never in the header.
-- The home page links About once, inline in the home page's lead (as the No Man's Sky site has it), the anchor text
-  as on the About page.
-
-## Links
-
-- A link stands inside a sentence, and its anchor text appears on the page it opens (its `<h1>`, lead, or title). No
-  "See also" or "See more" rows.
-- No page links to itself in its own text; the header and the footer are the only exception.
-- No links to Reddit (they leak rank). External links only where a page cites a rule.
-
-## Words
-
-- **Seed** is the player's word and stays: a seed is what a player types to make a world.
-- Never on the site: generator, code; sample sizes, counts of worlds, "none of N". A table note names what was
-  measured, never how many.
-- Terms as in the game or the community: biome names as the game shows them (Meadows, Black Forest, Swamp, Mountain,
-  Plains, Mistlands, Ashlands, Deep North), the bosses' names (Eikthyr, The Elder, Bonemass, Moder, Yagluth, The Queen,
-  Fader), Haldor, Hildir, the Bog Witch, Burial Chambers, Sunken Crypts.
-
-When a rule changes, change it here; `docs/seo.md` keeps the semantic core and the review before a release.
+- **One page first, split later** (the owner, 2026-11-16, the main rule for every section): a new topic (creatures,
+  items, food, traders…) starts as one page holding all of it. It is split into a page per entry only after it has
+  been filled and turns out too long, with many entries and much to say about each, and the split is decided with
+  the owner.
+- **No page of pictures without a choice** (the owner, 2026-11-20; D18 in the portal's `docs/architecture.md`): a
+  tool page is something a player works with. A thing of one fixed shape gets no page, picture or tab of its own;
+  what was read about it stays in the generator's docs, and a guide may name it in a line.
+- Written for players: lead with what the player can use, a tip or a consequence, in one or two sentences in the
+  page's voice. The mechanism (seeds, counters, who rolls what from what) and the data stay in the generator's docs.
+  Do not spell out the obvious (2026-11-07).
+- **How a guide is written** (the owner, 2026-11-21): Valheim, a game played in one order, by
+  the `guide-method` skill (a ledger a chapter that the owner reads before any page); No Man's Sky, a game
+  without an order, by the `guide-method-open` skill (a page is a decision, assumes nothing read before it,
+  each fact has one home page, the owner reads a group's page map first). Both: one baseline reader and his
+  question, the game written down first, one author a page (agents bring facts, never sentences), a conclusion under
+  the data, a fixed check before the owner sees it. **Any other game** reads both as examples of how it was done,
+  not as rules: it builds its own method from its game and never carries out one of them where it does not fit.
+- **Written for living readers** (the owner, 2026-11-20, of the Valheim guides): we count on real readers who use a
+  section as a reference; prose that explains the obvious makes them close the site. Even beside tables, the text
+  must be a pleasure to read: a story with stakes and pace, told to "you", every sentence giving a reason, a choice
+  or a consequence the reader did not know. A game's site sets its own story (Valheim's: `valheim-site`'s
+  `site-text.md` → The voice).
+- Every claim is proven in the generator's docs; a page states only what is known. "Not researched yet" never appears
+  on a page: the claim is left out and the open question stays in the docs (2026-11-11).
+- No sample sizes anywhere on a page: no counts of what was checked, no "none of N", no "every". State the finding;
+  medians and shares are fine. The owner recounts after new finds, and counts go stale.
+- A guide says what kind of place to farm, never a concrete one: no named system, planet or seed spot and no
+  coordinates, except a farm players already posted publicly, with credit. Formulas stay on the page; terms follow the
+  game or its community.
+- Outside the site, in a comment or a letter to a player: state the observation and give the owner's own item as the
+  example. Never say the numbers were run, sampled or counted in bulk, and never claim a game check or a trip that did
+  not happen.
