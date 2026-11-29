@@ -1,7 +1,6 @@
 import type {
   Amount,
   Book,
-  Choose,
   Ingredient,
   Item,
   Option,
@@ -90,11 +89,15 @@ const inGame = (game: Game, dlc: number) => {
   return required.every(has) && !forbidden.some(has);
 };
 
-const ELEMENT_KINDS = new Set(["solid", "liquid", "gas"]);
+// The kinds of an element in the book: its state.
+export const ELEMENT_STATES = new Set(["solid", "liquid", "gas"]);
+
+// Whether an asteroid holds the item (a tree stops there).
+export const isRaw = (id: string) => ITEMS[id]?.[1] === 1;
 
 // An amount in the game's own unit: an element in kg, anything else in pieces.
 const amountOf = (item: string, n: number): Amount =>
-  ELEMENT_KINDS.has(kindOfRow(item) ?? "") ? { n, unit: "kg" } : { n };
+  ELEMENT_STATES.has(kindOfRow(item) ?? "") ? { n, unit: "kg" } : { n };
 
 const option = ([item, n]: Pair): Option => ({ item, ...amountOf(item, n) });
 const rate = ([item, n]: Pair): Option => ({ item, n, unit: "kg/s" });
@@ -117,10 +120,9 @@ export function nameOf(id: string): string {
   );
 }
 
-// What a fabricator's recipe is, in the shared shape: the result's temperature
-// as the game sets it is its own cell.
+// What a fabricator's recipe is, in the shared shape.
 function recipeOf(row: RecipeRow): Recipe {
-  const [at, seconds, ins, outs, tech, , temperature, [hepIn, hepOut]] = row;
+  const [at, seconds, ins, outs, tech, , , [hepIn, hepOut]] = row;
   const radbolts = (n: number): Ingredient[] =>
     n ? [{ any: [{ item: RADBOLT, n }] }] : [];
   return {
@@ -138,7 +140,6 @@ function recipeOf(row: RecipeRow): Recipe {
     at,
     seconds,
     ...(tech ? { unlock: [`tech:${tech}`] } : {}),
-    cells: { temperature },
   };
 }
 
@@ -181,7 +182,7 @@ export const fabricatorRecipes = (game: Game): Recipe[] =>
 // building's on the buildings page; anything else has its card only.
 export function homeOf(id: string): string | undefined {
   const kind = kindOfRow(id);
-  if (kind && ELEMENT_KINDS.has(kind)) {
+  if (kind && ELEMENT_STATES.has(kind)) {
     return `/database/elements#${id}`;
   }
   if (kind === "building") {
@@ -191,7 +192,8 @@ export function homeOf(id: string): string | undefined {
 }
 
 // The whole book of one game: every recipe, building and converter, so a tree
-// and a card cross them. `href` turns a path of this section into the address
+// and a card cross them. The fabricators' recipes come first: a tree takes the
+// first recipe that makes an item as its main product, never a rate. `href` turns a path of this section into the address
 // in the page's language; `labels` names what the game's tables do not (the
 // station "Construction", the radbolt).
 export function bookOf(
@@ -224,16 +226,6 @@ export function bookOf(
     items,
   };
 }
-
-// How a tree makes an item: by a fabricator's recipe, the first that gives it
-// as its product; a building by its construction. A converter is a rate, so a
-// tree never takes it; an item no recipe gives stops the tree.
-export const choose: Choose = (item, recipes) =>
-  recipes.find((r) => r.out[0]?.item === item && r.out[0]?.unit !== "kg/s");
-
-// How deep a full tree goes: our own choice, deeper than the game's longest
-// chain to what an asteroid holds.
-export const FULL_DEPTH = 6;
 
 // A fabricator takes up to this many ingredients in one recipe (the game's
 // longest; our own reading of the book).
@@ -286,7 +278,7 @@ export const kindOf = kindOfRow;
 // them.
 export const ELEMENTS: { id: string; state: string; raw: boolean }[] =
   Object.entries(ITEMS)
-    .filter(([, [kind]]) => ELEMENT_KINDS.has(kind as string))
+    .filter(([, [kind]]) => ELEMENT_STATES.has(kind as string))
     .map(([id, [kind, raw]]) => ({ id, state: kind as string, raw: raw === 1 }))
     .sort((a, b) => nameOf(a.id).localeCompare(nameOf(b.id)));
 
