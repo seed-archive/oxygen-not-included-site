@@ -32,10 +32,8 @@ interface IRecipeFilter {
 
 // Every fabricator's recipes, chosen by the game's build menu and then by the
 // fabricator, and found by what you have and what you want; a click on an item
-// opens its card and its tree, rounded to whole batches. The finder takes the
-// chosen recipes only, so a tree crosses the fabricators of the chosen menu,
-// and every fabricator when no menu is chosen. The address's `?result=<id>`
-// is the item the search starts from.
+// opens its card and its tree, rounded to whole batches, across every
+// fabricator. The address's `?result=<id>` is the item the search starts from.
 export const RecipeBook: FC = () => {
   const intl = useIntl();
   const asked = useSearchParams().get("result");
@@ -52,16 +50,15 @@ export const RecipeBook: FC = () => {
   );
   // A fabricator of another menu than the one now chosen counts as none.
   const station = stations.includes(picked) ? picked : "";
-  // The chosen fabricators' recipes; the items stay the whole book's.
+  // The chosen fabricators' recipes: the finder lists these, while a card and
+  // its tree read the whole book.
   const shown = useMemo(
-    () => ({
-      items: book.items,
-      recipes: book.recipes.filter((recipe) =>
+    () =>
+      book.recipes.filter((recipe) =>
         recipe.at.some((at) =>
           station ? at === station : stations.includes(at),
         ),
       ),
-    }),
     [book, stations, station],
   );
   const label = (id: string) => intl.formatMessage({ id });
@@ -95,7 +92,8 @@ export const RecipeBook: FC = () => {
         {/* A new choice starts the search again on its recipes. */}
         <RecipeFinder
           key={`${game}:${menu}:${station}`}
-          book={shown}
+          book={book}
+          recipes={shown}
           sheets={SHEETS}
           basePath={BASE_PATH}
           slots={SLOTS}
