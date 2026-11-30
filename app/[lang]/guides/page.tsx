@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { SectionIndex } from "@/components/archive/SectionIndex";
+import { IndexPage } from "@/components/archive/IndexPage";
 import { alternates } from "@/lib/alternates";
 import { MENU } from "@/lib/menu";
 
@@ -20,5 +20,5 @@ export async function generateMetadata(
 
 export default async function GuidesPage(props: PageProps<"/[lang]/guides">) {
   const { lang } = await props.params;
-  return <SectionIndex lang={lang} item={GUIDES} />;
+  return <IndexPage lang={lang} href={GUIDES.href} />;
 }

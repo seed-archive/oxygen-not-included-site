@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { SectionIndex } from "@/components/archive/SectionIndex";
+import { IndexPage } from "@/components/archive/IndexPage";
 import { alternates } from "@/lib/alternates";
 import { MENU } from "@/lib/menu";
 
@@ -21,5 +21,5 @@ export default async function DatabasePage(
   props: PageProps<"/[lang]/database">,
 ) {
   const { lang } = await props.params;
-  return <SectionIndex lang={lang} item={DATABASE} />;
+  return <IndexPage lang={lang} href={DATABASE.href} />;
 }

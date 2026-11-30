@@ -13,10 +13,10 @@
     "releaseNotes": "Release notes",
     "support": "Support",
     "language": "Language",
-    "allDatabase": "The whole database",
-    "allGuides": "All guides",
-    "allTools": "All tools",
-    "allQuests": "All quests",
+    "header": {
+      "menu": "Menu",
+      "submenu": "{name} menu"
+    },
     "database": "Database",
     "guides": "Guides",
     "quests": "Quests",
@@ -123,7 +123,6 @@
       "storyTraits": "<link>Story traits</link>: the Gravitas stories a world can hold, and where they come from."
     },
     "tools": {
-      "title": "Tools",
       "map": "<b>How do I see the world of a seed?</b> Type it on the <link>Oxygen Not Included seed map</link>."
     },
     "map": {
