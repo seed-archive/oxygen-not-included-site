@@ -1,22 +1,36 @@
+import type { IntlShape } from "react-intl";
+import type { MenuItem as SiteMenuItem } from "@seed-archive/ui/menu";
+
+import { localePath } from "@/lib/i18n/locales";
+
 // The header's menu (D15: at most Database, Guides, Tools, Quests, named the
-// same in every game): each item its index page, the dropdown's link to that
-// index (one whole message, never built from the item's name), and the pages
-// in its dropdown, with the sentence its index gives each page. The sitemap
-// and the index pages read it too. Paths are without the language; links add
-// it (D20).
+// same in every game): each item its index page and the pages under it, with
+// the sentence its index gives each page. The sitemap, the trails and the
+// index pages read it too. Paths are without the language; links add it (D20).
 export type MenuPage = { href: string; id: string; line: string };
 export type MenuItem = {
   id: string;
   href: string;
-  all: string;
   pages: MenuPage[];
 };
+
+// The menu in the shared package's shape, in the page's language: the header
+// and every index page are built from it.
+export const siteMenu = (intl: IntlShape, lang: string): SiteMenuItem[] =>
+  MENU.map((item) => ({
+    label: intl.formatMessage({ id: item.id }),
+    href: localePath(lang, item.href),
+    children: item.pages.map((page) => ({
+      label: intl.formatMessage({ id: page.id }),
+      href: localePath(lang, page.href),
+      line: page.line,
+    })),
+  }));
 
 export const MENU: MenuItem[] = [
   {
     id: "archive.database",
     href: "/database",
-    all: "archive.allDatabase",
     pages: [
       {
         href: "/database/geysers",
@@ -43,7 +57,6 @@ export const MENU: MenuItem[] = [
   {
     id: "archive.guides",
     href: "/guides",
-    all: "archive.allGuides",
     pages: [
       {
         href: "/guides/first-cycles",
@@ -65,13 +78,11 @@ export const MENU: MenuItem[] = [
   {
     id: "archive.tools",
     href: "/tools",
-    all: "archive.allTools",
     pages: [{ href: "/tools/map", id: "archive.map", line: "pages.tools.map" }],
   },
   {
     id: "archive.quests",
     href: "/quests",
-    all: "archive.allQuests",
     pages: [
       {
         href: "/quests/story-traits",

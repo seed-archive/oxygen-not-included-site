@@ -1,0 +1,53 @@
+# The menu: header and index pages
+
+The section's menu is written once, in `lib/menu.ts`, and every place that lists the section's pages reads it: the
+header, the four index pages, the trails of the pages under them, and the sitemap.
+
+## The data
+
+- `MENU` holds the four menu items (Database, Guides, Tools, Quests; D15). Each item has its message id, its index
+  path, and its pages. Each page has its path, its message id, and `line`: the message id of the one sentence its
+  index gives it. In that sentence, `<link>` marks the words that lead to the page and `<b>` marks bold ones.
+- Paths are without the language (`/tools/map`). Links add it (D20).
+- `siteMenu(intl, lang)` turns `MENU` into the shared package's `MenuItem` shape (`@seed-archive/ui/menu`):
+  - each label is formatted in the page's language;
+  - each `href` carries the language (`localePath`);
+  - each page keeps its `line` id.
+
+  The client calls it with `useIntl()`, a server page with `serverIntl(lang)`.
+- A new page goes into `MENU` and nowhere else. Its label and its line are messages in `lib/i18n/<locale>.json`.
+
+## The header
+
+`components/archive/ArchiveBar` is the package's `SiteHeader`. It shows, in order:
+
+- the portal's home in the page's language, `/<lang>`, a plain link to another zone;
+- the section's home;
+- the menu;
+- the language switcher, with the same page in each published language;
+- the signed-in visitor's picture, from the shared sign-in.
+
+From 900 px up, a section's word in the header bar leads to its index, and the arrow beside it opens the section's
+pages. Below 900 px the whole menu sits in a drawer. The package owns the look of both. The site gives only the
+words, through the messages the package reads (its README, Messages).
+
+Every page uses this header. The map page shows the header without the footer.
+
+## Index pages
+
+`components/archive/IndexPage` is the page at a menu item's path (`/database`, `/guides`, `/tools`, `/quests`). It
+holds the header, the package's `SectionIndex`, and the footer. `SectionIndex` draws:
+
+- the trail Home › item;
+- the item's name as the `h1`;
+- every page of the item in its sentence.
+
+Each index page sets its own metadata and its alternates (`lib/alternates.ts`).
+
+## Tests
+
+`test/menu.test.ts` checks the following, in a language other than English:
+
+- every entry of `siteMenu` leads to its address in the page's language, in the order of `MENU`;
+- every label is a word, not a message id;
+- every page's sentence exists in the messages.
