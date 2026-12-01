@@ -292,3 +292,31 @@ export const convertersOf = (building: string, game: Game): Recipe[] =>
 export const buildingRecipe = (row: BuildingRow): Recipe => buildingOf(row);
 
 export const inGameRow = (game: Game, row: BuildingRow) => inGame(game, row[9]);
+
+// Spaced Out! and the packs in the game's release order: a record needing
+// several belongs to the last (the Oxygen Not Included generator's rule for
+// the guides).
+export const PACK_IDS = [
+  EXPANSION1,
+  "DLC2_ID",
+  "DLC3_ID",
+  "DLC4_ID",
+  "DLC5_ID",
+];
+const packOf = (dlc: number) =>
+  PACK_IDS.findLast((id) => DLC[dlc][0].includes(id));
+
+// What a pack adds: the buildings it brings, and the recipes, each by the
+// first thing it makes and where.
+export const buildingsOfPack = (pack: string): string[] =>
+  BUILDINGS.filter((row) => packOf(row[9]) === pack).map((row) => row[0]);
+export const recipesOfPack = (pack: string): { item: string; at: string }[] =>
+  RECIPES.filter((row) => packOf(row[5]) === pack).map((row) => ({
+    item: row[3][0][0],
+    at: row[0][0],
+  }));
+// The base game's buildings Spaced Out! takes away (they forbid it).
+export const buildingsWithoutSpacedOut = (): string[] =>
+  BUILDINGS.filter(
+    (row) => DLC[row[9]][0].length === 0 && DLC[row[9]][1].includes(EXPANSION1),
+  ).map((row) => row[0]);

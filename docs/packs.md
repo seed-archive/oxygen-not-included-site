@@ -1,0 +1,37 @@
+# The packs' guides
+
+Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic-booster-pack`,
+`prehistoric-planet-pack`, `aquatic-planet-pack`. Each tells what Spaced Out! or the pack changes from the base game.
+
+## How a page is made
+
+- The text is Markdown in `content/en/guides/<slug>.md` (h1, the bold question and its answer, then sections),
+  read by `markdownPage` (`components/archive/MarkdownPage.tsx`).
+- Below it `markdownPage`'s `after` renders `PackContents` (`components/oni/PackContents`) for the pack's content id
+  (`EXPANSION1_ID`, `DLC2_ID`…`DLC5_ID`): lists from the game's data, each under a heading of `pages.packs.*`, a list
+  with nothing in it left out.
+- The menu (`lib/menu.ts` → Guides) holds the five pages; each label (`archive.<pack>`) equals the page's h1 and each
+  index line is `pages.guides.<pack>`.
+
+## The data
+
+- `lib/oni/packs.json`, written by the Oxygen Not Included generator (`lib/oni/packs.ts` → `PACKS`, `packById`): per
+  pack its name, the game's one-line description, its clusters (prefix and name), the asteroid and biomes it lets a
+  player mix into another cluster, and the critters, plants and materials it adds to the game's encyclopedia, all in
+  the game's English. The encyclopedia's entries are what the pack adds to the Database pages, which is not always a
+  new species: an entry can describe a base-game critter.
+- `lib/oni/crafting.json` through `lib/crafting.ts`: `buildingsOfPack`, `recipesOfPack` (a recipe as its first
+  product and where it is made, `pages.packs.recipe`) and `buildingsWithoutSpacedOut` (the base game's buildings that
+  forbid Spaced Out!, shown on its page only). A record needing several packs belongs to the last of `PACK_IDS`
+  (Spaced Out!, then the packs in the game's release order), the generator's own rule.
+
+## Languages
+
+English only, as the whole site until its translation, which comes last. The lists' names are the game's English;
+the generator holds their keys.
+
+## Tests
+
+`test/packs.test.ts`: a building goes to the pack it needs, one needing Spaced Out! and a pack goes to the pack,
+Spaced Out!'s removed buildings, each pack's clusters (none for the Bionic Booster Pack, no developers' test cluster),
+and every guide opens with its question.

@@ -24,6 +24,11 @@
     "choosingASeed": "Choosing a seed",
     "firstCycles": "First cycles",
     "geysersGuide": "Geysers",
+    "spacedOut": "Spaced Out!",
+    "frostyPlanetPack": "The Frosty Planet Pack",
+    "bionicBoosterPack": "The Bionic Booster Pack",
+    "prehistoricPlanetPack": "The Prehistoric Planet Pack",
+    "aquaticPlanetPack": "The Aquatic Planet Pack",
     "storyTraits": "Story traits",
     "recipes": "Recipes",
     "buildings": "Buildings",
@@ -117,7 +122,24 @@
     "guides": {
       "firstCycles": "<link>First cycles</link>: what a new colony needs from its world to breathe and eat.",
       "geysers": "<link>Geysers</link>: how much a geyser really gives, the tank for its dormancy, and what it feeds.",
-      "choosingASeed": "<link>Choosing a seed</link>: what makes a seed good for a colony, and how to read it on the map."
+      "choosingASeed": "<link>Choosing a seed</link>: what makes a seed good for a colony, and how to read it on the map.",
+      "spacedOut": "<link>Spaced Out!</link>: what the expansion changes from the base game, from clusters of asteroids to the buildings it takes away.",
+      "frostyPlanetPack": "<link>The Frosty Planet Pack</link>: the frozen worlds, biomes, critters and buildings it adds to the base game.",
+      "bionicBoosterPack": "<link>The Bionic Booster Pack</link>: the power banks, bionic Duplicants and remote work it adds to the base game.",
+      "prehistoricPlanetPack": "<link>The Prehistoric Planet Pack</link>: the prehistoric worlds, biomes, critters and buildings it adds to the base game.",
+      "aquaticPlanetPack": "<link>The Aquatic Planet Pack</link>: the ocean worlds, biomes, critters and buildings it adds to the base game."
+    },
+    "packs": {
+      "clusters": "Clusters it adds",
+      "mixingWorlds": "Asteroids it lets you mix into another cluster",
+      "mixingBiomes": "Biomes it lets you mix into another world",
+      "buildings": "Buildings it adds",
+      "recipes": "Recipes it adds",
+      "recipe": "{item} at the {at}",
+      "removed": "Base-game buildings it takes away",
+      "critters": "Critters it adds to the Database",
+      "plants": "Plants it adds to the Database",
+      "materials": "Materials it adds to the Database"
     },
     "quests": {
       "storyTraits": "<link>Story traits</link>: the Gravitas stories a world can hold, and where they come from."

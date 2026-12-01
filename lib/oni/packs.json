@@ -1,0 +1,254 @@
+{
+  "packs": [
+    {
+      "clusters": [
+        {
+          "name": "Folia Cluster",
+          "prefix": "FRST-C"
+        },
+        {
+          "name": "Skewed Asteroid",
+          "prefix": "KF23-C"
+        },
+        {
+          "name": "Moonlet Cluster - The Desolands",
+          "prefix": "M-BAD-C"
+        },
+        {
+          "name": "Moonlet Cluster - Flipped",
+          "prefix": "M-FLIP-C"
+        },
+        {
+          "name": "Moonlet Cluster - Frozen Forest",
+          "prefix": "M-FRZ-C"
+        },
+        {
+          "name": "Moonlet Cluster - Metallic Swampy",
+          "prefix": "M-SWMP-C"
+        },
+        {
+          "name": "Moonlet Cluster - Radioactive Ocean",
+          "prefix": "M-RAD-C"
+        },
+        {
+          "name": "Terrania Cluster",
+          "prefix": "SNDST-C"
+        },
+        {
+          "name": "Quagmiris Cluster",
+          "prefix": "SWMP-C"
+        },
+        {
+          "name": "Arboria Cluster",
+          "prefix": "V-FRST-C"
+        },
+        {
+          "name": "Aridio Cluster",
+          "prefix": "V-HTFST-C"
+        },
+        {
+          "name": "The Badlands Cluster",
+          "prefix": "V-BAD-C"
+        },
+        {
+          "name": "Verdante Cluster",
+          "prefix": "V-LUSH-C"
+        },
+        {
+          "name": "Oasisse Cluster",
+          "prefix": "V-OASIS-C"
+        },
+        {
+          "name": "Oceania Cluster",
+          "prefix": "V-OCAN-C"
+        },
+        {
+          "name": "Terra Cluster",
+          "prefix": "V-SNDST-C"
+        },
+        {
+          "name": "Rime Cluster",
+          "prefix": "V-SFRZ-C"
+        },
+        {
+          "name": "Squelchy Cluster",
+          "prefix": "V-SWMP-C"
+        },
+        {
+          "name": "Volcanea Cluster",
+          "prefix": "V-VOLCA-C"
+        }
+      ],
+      "critters": ["Beeta", "Divergent", "Plug Slug", "Rover"],
+      "id": "EXPANSION1_ID",
+      "materials": [],
+      "mixingBiomes": [],
+      "mixingWorlds": [],
+      "name": "Spaced Out!",
+      "plants": [
+        "Bliss Burst",
+        "Bog Bucket",
+        "Experiment 52B",
+        "Grubfruit Plant",
+        "Mellow Mallow",
+        "Saturn Critter Trap",
+        "Spindly Grubfruit Plant",
+        "Swamp Chard",
+        "Tranquil Toes"
+      ],
+      "tagline": null
+    },
+    {
+      "clusters": [
+        {
+          "name": "Ceres",
+          "prefix": "CER-A"
+        },
+        {
+          "name": "Blasted Ceres",
+          "prefix": "CERS-A"
+        },
+        {
+          "name": "Ceres Cluster",
+          "prefix": "V-CER-C"
+        },
+        {
+          "name": "Blasted Ceres Cluster",
+          "prefix": "V-CERS-C"
+        },
+        {
+          "name": "Ceres Minor Cluster",
+          "prefix": "CER-C"
+        },
+        {
+          "name": "Mini Cluster - Ceres Mantle",
+          "prefix": "M-CERS-C"
+        }
+      ],
+      "critters": ["Bammoth", "Flox", "Spigot Seal"],
+      "id": "DLC2_ID",
+      "materials": ["Lumen Quartz", "Regal Bammoth Crest"],
+      "mixingBiomes": ["Cool Pool Biome", "Ice Cave Biome", "Nectar Biome"],
+      "mixingWorlds": ["Ceres Fragment"],
+      "name": "The Frosty Planet Pack",
+      "plants": [
+        "Alveo Vera",
+        "Bonbon Tree",
+        "Idylla Flower",
+        "Pikeapple Bush",
+        "Plume Squash Plant",
+        "Sherberry Plant"
+      ],
+      "tagline": "The Frosty Planet Pack features frozen biomes and elements useful in thermal regulation"
+    },
+    {
+      "clusters": [],
+      "critters": ["Pokeshell"],
+      "id": "DLC3_ID",
+      "materials": ["Gear Balm", "Tallow Gear Balm"],
+      "mixingBiomes": [],
+      "mixingWorlds": [],
+      "name": "The Bionic Booster Pack",
+      "plants": [],
+      "tagline": "The Bionic Booster Pack features portable power storage, bionic Duplicants, and remote building operation"
+    },
+    {
+      "clusters": [
+        {
+          "name": "Relica",
+          "prefix": "PRE-A"
+        },
+        {
+          "name": "Relica Cluster",
+          "prefix": "V-PRE-C"
+        },
+        {
+          "name": "RelicAAAAAAAGHH",
+          "prefix": "PRES-A"
+        },
+        {
+          "name": "RelicAAAAAAAGHH Cluster",
+          "prefix": "V-PRES-C"
+        },
+        {
+          "name": "Relica Minor Cluster",
+          "prefix": "PRE-C"
+        }
+      ],
+      "critters": ["Dartle", "Gnit", "Jawbo", "Lumb", "Mimika", "Rhex"],
+      "id": "DLC4_ID",
+      "materials": ["Dewdrip", "Feather Fiber", "Seakomb Leaf"],
+      "mixingBiomes": ["Garden Biome", "Feather Biome", "Wetlands Biome"],
+      "mixingWorlds": ["Relica Fragment"],
+      "name": "The Prehistoric Planet Pack",
+      "plants": [
+        "Dew Dripper",
+        "Lura Plant",
+        "Megafrond",
+        "Mimika Bud",
+        "Ovagro",
+        "Ring Rosebush",
+        "Seakomb",
+        "Snactus",
+        "Sweatcorn Stalk",
+        "Tublia"
+      ],
+      "tagline": "The Prehistoric Planet Pack features carnivorous flora and fauna, biodiesel, and a focus on time-sensitive surface defense"
+    },
+    {
+      "clusters": [
+        {
+          "name": "Marinea",
+          "prefix": "AQU-A"
+        },
+        {
+          "name": "Marinea Cluster",
+          "prefix": "V-AQU-C"
+        },
+        {
+          "name": "Marinea Minor Cluster",
+          "prefix": "AQU-C"
+        }
+      ],
+      "critters": [
+        "Beakon",
+        "Blowter",
+        "Glo Squid",
+        "Orehull",
+        "Seaquine",
+        "Slogo"
+      ],
+      "id": "DLC5_ID",
+      "materials": [
+        "Gildgo Molt",
+        "Gum Wood",
+        "Pinpoki",
+        "Plastic Gasket",
+        "Rubber Gasket",
+        "Slogo Molt"
+      ],
+      "mixingBiomes": [
+        "Abyss Biome",
+        "Beach Biome",
+        "Kelp Forest Biome",
+        "Reef Biome"
+      ],
+      "mixingWorlds": ["Marinea Fragment"],
+      "name": "The Aquatic Planet Pack",
+      "plants": [
+        "Bulbloom",
+        "Clampum",
+        "Flue Coral",
+        "Gum Palm",
+        "Husha Cups",
+        "Mussel Sprout",
+        "Petta Pouf",
+        "Pinpoket",
+        "Sodicane",
+        "Starnacle",
+        "Tower Kelp"
+      ],
+      "tagline": "The Aquatic Planet Pack features underwater flora and fauna, diving deep for resources, and a splashy new survivor"
+    }
+  ]
+}

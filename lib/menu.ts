@@ -73,6 +73,31 @@ export const MENU: MenuItem[] = [
         id: "archive.choosingASeed",
         line: "pages.guides.choosingASeed",
       },
+      {
+        href: "/guides/spaced-out",
+        id: "archive.spacedOut",
+        line: "pages.guides.spacedOut",
+      },
+      {
+        href: "/guides/frosty-planet-pack",
+        id: "archive.frostyPlanetPack",
+        line: "pages.guides.frostyPlanetPack",
+      },
+      {
+        href: "/guides/bionic-booster-pack",
+        id: "archive.bionicBoosterPack",
+        line: "pages.guides.bionicBoosterPack",
+      },
+      {
+        href: "/guides/prehistoric-planet-pack",
+        id: "archive.prehistoricPlanetPack",
+        line: "pages.guides.prehistoricPlanetPack",
+      },
+      {
+        href: "/guides/aquatic-planet-pack",
+        id: "archive.aquaticPlanetPack",
+        line: "pages.guides.aquaticPlanetPack",
+      },
     ],
   },
   {
