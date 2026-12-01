@@ -25,6 +25,8 @@ import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import {
   decodePlaces,
   DEVICES,
+  ELEMENT_NAMES,
+  GEYSER_NAMES,
   type Geyser,
   moduleUrl,
   SEEDS,
@@ -194,7 +196,7 @@ export function MapScreen() {
           x: p.x,
           y: p.y,
           card: {
-            title: t(`pages.map.places.${p.kind}`),
+            title: GEYSER_NAMES[p.kind] ?? t(`pages.map.places.${p.kind}`),
             meta: `x ${Math.round(p.x)}, y ${Math.round(p.y)}`,
             lines: p.geyser ? geyserLines(p.kind, p.geyser, t) : [],
           },
@@ -238,7 +240,7 @@ export function MapScreen() {
       }
       return {
         title: element
-          ? t(`pages.map.elements.${ELEMENTS[element - 1]}`)
+          ? ELEMENT_NAMES[ELEMENTS[element - 1]]
           : t("pages.map.vacuum"),
         meta: `x ${Math.floor(x)}, y ${Math.floor(y)}`,
         lines,
