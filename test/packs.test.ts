@@ -69,6 +69,13 @@ describe("the packs' guides", () => {
     expect(page.html).not.toContain("{{");
   });
 
+  it("lists a pack's new critters, not a base-game one its encyclopedia page needs it for", () => {
+    // Pokeshell's encyclopedia entry needs the Bionic Booster Pack, but the
+    // critter is the base game's.
+    expect(packById(BIONIC).critters).not.toContain("Pokeshell");
+    expect(packById(PACK_IDS[1]).critters).toContain("Bammoth");
+  });
+
   it("lists the elements each pack's biomes bring, none for a pack without biomes", () => {
     // The Frosty Planet Pack's biomes hold Mercury; Bionic Booster has no biome.
     expect(packById(PACK_IDS[1]).elements).toContain("Mercury");
