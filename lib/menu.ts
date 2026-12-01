@@ -74,6 +74,11 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.choosingASeed",
       },
       {
+        href: "/guides/asteroids",
+        id: "archive.asteroids",
+        line: "pages.guides.asteroids",
+      },
+      {
         href: "/guides/spaced-out",
         id: "archive.spacedOut",
         line: "pages.guides.spacedOut",
