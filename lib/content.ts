@@ -5,6 +5,7 @@ import { marked } from "marked";
 
 import { messagesLocale } from "@/lib/i18n";
 import { TEXT_VALUES } from "@/lib/oni/constants";
+import { STORY_NAMES } from "@/lib/oni/generator";
 import { BASE_PATH } from "@/lib/site";
 
 // Long text lives in content/<locale>/<section>/<name>.md (site-code.md: long
@@ -73,10 +74,11 @@ export async function readPage(
     `${slug}.md`,
   );
   // A number of the text is `{{name}}`, filled from the game's values, so no
-  // number is typed; a name with no value stays visible, to be caught in review.
+  // number is typed, and so is a story trait's name (`{{FossilHunt}}`), the
+  // game's own; a name with no value stays visible, to be caught in review.
   const text = (await readFile(file, "utf8")).replace(
     /\{\{(\w+)\}\}/g,
-    (hole, name: string) => TEXT_VALUES[name] ?? hole,
+    (hole, name: string) => TEXT_VALUES[name] ?? STORY_NAMES[name] ?? hole,
   );
   const [first, ...rest] = text.split("\n");
   const body = rest.join("\n");

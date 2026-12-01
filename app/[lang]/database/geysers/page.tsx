@@ -4,9 +4,10 @@ import Typography from "@mui/material/Typography";
 
 import { PageFrame } from "@/components/archive/PageFrame";
 import { alternates } from "@/lib/alternates";
-import { hasMessage, serverIntl } from "@/lib/i18n/server";
+import { serverIntl } from "@/lib/i18n/server";
 import { MENU } from "@/lib/menu";
 import { CYCLE_SECONDS } from "@/lib/oni/constants";
+import { ELEMENT_NAMES, GEYSER_NAMES } from "@/lib/oni/generator";
 import generator from "@/lib/oni/generator.json";
 
 const DATABASE = MENU[0];
@@ -33,11 +34,6 @@ export default async function GeysersPage(
   const intl = serverIntl(lang);
   const t = (id: string, values?: Record<string, string>) =>
     intl.formatMessage({ id }, values);
-  // A name from the dictionary, else the game's id split into words.
-  const named = (key: string, id: string) =>
-    hasMessage(lang, key)
-      ? t(key)
-      : id.replace(/_/g, " ").replace(/([a-z])([A-Z])/g, "$1 $2");
   const n = (v: number) => intl.formatNumber(v, { maximumFractionDigits: 1 });
   const range = ([a, b]: number[], scale = 1) =>
     a === b
@@ -79,8 +75,8 @@ export default async function GeysersPage(
         <tbody>
           {generator.geyserTypes.map((g) => (
             <tr key={g.id}>
-              <td>{named(`pages.map.places.${g.id}`, g.id)}</td>
-              <td>{named(`pages.map.elements.${g.element}`, g.element)}</td>
+              <td>{GEYSER_NAMES[g.id]}</td>
+              <td>{ELEMENT_NAMES[g.element]}</td>
               <td>{n(g.celsius)}</td>
               <td>{range(g.rate)}</td>
               <td>

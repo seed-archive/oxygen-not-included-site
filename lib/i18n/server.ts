@@ -28,7 +28,3 @@ export const serverFormat = (
   id: string,
   values: Record<string, string | number> = {},
 ): string => serverIntl(lang).formatMessage({ id }, values);
-
-// Whether the messages hold a key.
-export const hasMessage = (lang: string, id: string) =>
-  id in serverIntl(lang).messages;

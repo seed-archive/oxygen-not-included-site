@@ -7,6 +7,11 @@ import generator from "./generator.json";
 export const KINDS: string[] = generator.kinds;
 export const WORLD_KINDS: string[] = generator.worlds;
 export const SEEDS: string[] = generator.seeds;
+// The game's own English names, by the game's keys: every element of the map
+// and of the geyser table, every geyser type, and every story trait.
+export const ELEMENT_NAMES: Record<string, string> = generator.names.elements;
+export const GEYSER_NAMES: Record<string, string> = generator.names.geysers;
+export const STORY_NAMES: Record<string, string> = generator.names.stories;
 
 // The wasm-bindgen glue beside the .wasm, as an absolute URL the worker can import.
 export function moduleUrl(): string {

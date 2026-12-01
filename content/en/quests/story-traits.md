@@ -4,7 +4,7 @@
 
 ## The stories
 
-The Gravitas stories a world can hold: the Critter Manipulator, the Fossil Hunt, the hijacked Headquarters, the Lonely Minion, the Mega Brain Tank and the Morb Rover Maker.
+The Gravitas stories a world can hold: {{CritterManipulator}}, {{FossilHunt}}, {{HijackHeadquarters}}, {{LonelyMinion}}, {{MegaBrainTank}} and {{MorbRoverMaker}}.
 
 ## On the map
 
