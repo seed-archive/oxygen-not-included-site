@@ -22,6 +22,7 @@ import { MapClient, type World } from "@seed-archive/map/client";
 import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
+import { SeedField } from "@/components/oni/SeedField";
 import {
   decodePlaces,
   DEVICES,
@@ -300,19 +301,7 @@ export function MapScreen() {
           }}
         >
           <Stack spacing={1.5}>
-            <TextField
-              select
-              size="small"
-              label={t("pages.map.seed")}
-              value={seed ?? ""}
-              onChange={(e) => go(withSeed(params, e.target.value))}
-            >
-              {SEEDS.map((s) => (
-                <MenuItem key={s} value={s}>
-                  {s}
-                </MenuItem>
-              ))}
-            </TextField>
+            <SeedField seed={seed} onSeed={(s) => go(withSeed(params, s))} />
             <TextField
               select
               size="small"
@@ -326,9 +315,9 @@ export function MapScreen() {
                 </MenuItem>
               ))}
             </TextField>
-            {SEEDS.length === 0 ? (
+            {client && seed && worlds.length === 0 ? (
               <Typography variant="caption" color="text.secondary">
-                <FormattedMessage id="pages.map.noSeeds" />
+                <FormattedMessage id="pages.map.unknownSeed" />
               </Typography>
             ) : null}
           </Stack>

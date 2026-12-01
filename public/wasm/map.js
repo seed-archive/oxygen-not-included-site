@@ -105,7 +105,8 @@ export function tile(seed, world, x0, y0, step, size) {
 }
 
 /**
- * The asteroids of a seed: five numbers each, `kind, x0, y0, x1, y1`, in cells.
+ * The asteroids of a seed: five numbers each, `kind, x0, y0, x1, y1`, in cells; empty when the seed names no
+ * cluster.
  * @param {string} seed
  * @returns {Float64Array}
  */
