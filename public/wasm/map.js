@@ -1,23 +1,25 @@
 /**
- * A layer over the map. Oxygen Not Included has none yet: every layer is empty.
- * @param {string} _seed
- * @param {number} _world
- * @param {number} _layer
- * @param {number} _x0
- * @param {number} _y0
- * @param {number} _step
+ * A layer over the map, `size`² bytes as [`tile`] lays them out. Layer 1 is the x-ray of the buildings already on
+ * the asteroid: each cell a placed building or entity covers, by class (`terrain::map::XRAY_*`), 0 elsewhere. Every
+ * other layer is empty.
+ * @param {string} seed
+ * @param {number} world
+ * @param {number} layer
+ * @param {number} x0
+ * @param {number} y0
+ * @param {number} step
  * @param {number} size
  * @returns {Uint8Array}
  */
-export function overlay(_seed, _world, _layer, _x0, _y0, _step, size) {
-  const val2 = +_world;
-  const val3 = +_layer;
-  const val4 = +_x0;
-  const val5 = +_y0;
-  const val6 = +_step;
+export function overlay(seed, world, layer, x0, y0, step, size) {
+  const val2 = +world;
+  const val3 = +layer;
+  const val4 = +x0;
+  const val5 = +y0;
+  const val6 = +step;
   const val7 = +size;
   const ptr0 = passStringToWasm0(
-    _seed,
+    seed,
     wasm.__wbindgen_malloc,
     wasm.__wbindgen_realloc,
   );

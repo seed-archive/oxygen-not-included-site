@@ -244,6 +244,7 @@
       "seedInvalid": "That is not a seed: it reads like SNDST-A-1234-0-0-0.",
       "unknownSeed": "This seed names no cluster the map knows, or uses world mixing, which the map does not draw yet.",
       "cursor": "x {x}, y {y}",
+      "xray": "X-ray: show the buildings buried in the rock",
       "pin": "Your pin",
       "removePin": "Remove",
       "length": "{n} cells",

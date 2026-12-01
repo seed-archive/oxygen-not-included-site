@@ -7,7 +7,8 @@ any seed, computed in the visitor's browser by the Oxygen Not Included generator
 ## Address and seed
 
 The archive's one map address (`readAddress` of `@seed-archive/map`): the seed, the asteroid's index, and a cell to
-centre on. No layer switches yet, so the address holds none. A seed missing from the address falls back to the first
+centre on, and one layer switch, `xray` (`layers[xray]`), off by default; the switch on the panel
+(`pages.map.xray`) writes it with `withSwitches`. A seed missing from the address falls back to the first
 example (`SEEDS`). The seed field (`components/oni/SeedField`, React Hook Form) takes any coordinate the reader
 types, upper-cased, sent when it reads as one (cluster prefix, seed, then three codes; `pages.map.seedInvalid`
 otherwise); the recorded clusters are offered as examples. A seed the generator gives no worlds for (an unknown
@@ -19,7 +20,10 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
   the biomes, the built classes, every kind of place and of world the map can return, the example seeds, the geyser
   types, and the game's names (`names.elements`, `names.geysers`). It must come from the same generator build as
   `public/wasm/`: the tile's bytes and the kinds index these lists.
-- `lib/oni/palette.ts`: the palette from those colours (`ELEMENTS`, `BIOMES`, `STRUCTURES`, `SPACE`).
+  It also holds `solid` (one flag an element, in the same order) and `xray` (the x-ray's classes in byte order).
+- `lib/oni/palette.ts`: the palette from those colours (`ELEMENTS`, `BIOMES`, `STRUCTURES`, `SPACE`);
+  `mapPalette(true)` dims every solid element to `XRAY_DIM` of its colour; `xrayPalette()` colours the x-ray's
+  classes (`XRAY_CLASSES`), 0 transparent. Both colour sets are our own choice.
 - `lib/oni/generator.ts`: the places decoder (`decodePlaces`, ten numbers a place), the module URL, the names
   (`ELEMENT_NAMES`, `GEYSER_NAMES`).
 
@@ -31,6 +35,9 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
   rolled average, eruption and rest, and, for water, natural gas and hydrogen, what its average feeds (Electrolyzers,
   generators). Other places are named by react-intl messages (`pages.map.places.*`).
+- X-ray: with the switch on, the rock is dimmed and every cell a building already on the asteroid covers is drawn
+  over it from the generator's overlay layer 1: gold a geyser or device, red another building of a ruin, light grey
+  a wall, tile, door, ladder, wire or pipe. The page passes the viewer one overlay (`xray`) and its visibility.
 
 ## Limits
 
@@ -43,4 +50,5 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
 ## Tests
 
 `test/map.test.ts`: every kind of place the map can return has a name, the palette holds every element and the built
-classes in one byte, the recorded clusters are offered as examples.
+classes in one byte, the x-ray dims solids only and colours its every class, its switch is named, the recorded
+clusters are offered as examples.
