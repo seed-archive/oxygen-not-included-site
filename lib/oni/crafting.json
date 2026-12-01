@@ -41,7 +41,7 @@
       "AirBorneCritterCondo",
       120.0,
       [["Plastic", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -77,7 +77,7 @@
       "CreatureAirTrap",
       10.0,
       [["Metal", 50.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -575,7 +575,7 @@
       "CreatureFeeder",
       120.0,
       [["Metal", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -590,7 +590,7 @@
         ["BuildableRaw", 200.0],
         ["BuildingFiber", 10.0]
       ],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -602,7 +602,7 @@
       "CritterDropOff",
       10.0,
       [["Metal", 50.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -614,7 +614,7 @@
       "CritterPickUp",
       10.0,
       [["Metal", 50.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -818,7 +818,7 @@
       "EggIncubator",
       120.0,
       [["RefinedMetal", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       240.0,
       0.0,
@@ -902,7 +902,7 @@
       "FarmStation",
       30.0,
       [["Metal", 400.0]],
-      "-1175639946",
+      "Farm",
       "farming",
       0.0,
       0.0,
@@ -914,7 +914,7 @@
       "FarmTile",
       30.0,
       [["Farmable", 100.0]],
-      "-1175639946",
+      "Farm",
       "farming",
       0.0,
       0.0,
@@ -950,7 +950,7 @@
       "FishDeliveryPoint",
       10.0,
       [["Metal", 50.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -962,7 +962,7 @@
       "FishFeeder",
       120.0,
       [["Metal", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -974,7 +974,7 @@
       "FishPickUp",
       10.0,
       [["Metal", 50.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -1460,7 +1460,7 @@
       "CreatureGroundTrap",
       10.0,
       [["Metal", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -1535,7 +1535,7 @@
       "HydroponicFarm",
       30.0,
       [["Metal", 100.0]],
-      "-1175639946",
+      "Farm",
       "farming",
       0.0,
       0.0,
@@ -1757,7 +1757,7 @@
         ["Metal", 100.0],
         ["Glasses", 50.0]
       ],
-      "-1175639946",
+      "Farm",
       "farming",
       0.0,
       0.0,
@@ -2600,7 +2600,7 @@
         ["RefinedMetal", 400.0],
         ["Glasses", 100.0]
       ],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -2615,7 +2615,7 @@
         ["RefinedMetal", 400.0],
         ["BuildingGasket", 4.0]
       ],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -2971,7 +2971,7 @@
       "PlanterBox",
       3.0,
       [["Farmable", 100.0]],
-      "-1175639946",
+      "Farm",
       "farming",
       0.0,
       0.0,
@@ -3055,7 +3055,7 @@
       "RanchStation",
       30.0,
       [["Metal", 400.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       0.0,
       0.0,
@@ -3283,7 +3283,7 @@
       "ShearingStation",
       10.0,
       [["Metal", 400.0]],
-      "-1175639946",
+      "Farm",
       "ranching",
       60.0,
       0.0,
@@ -3892,7 +3892,7 @@
       "UnderwaterCritterCondo",
       120.0,
       [["Plastic", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -3907,7 +3907,7 @@
         ["RefinedMetal", 200.0],
         ["Glasses", 50.0]
       ],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -3922,7 +3922,7 @@
         ["RefinedMetal", 400.0],
         ["BuildingGasket", 4.0]
       ],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -3934,7 +3934,7 @@
       "UnderwaterRanchStation",
       30.0,
       [["Metal", 400.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -3946,7 +3946,7 @@
       "UnderwaterShearingStation",
       60.0,
       [["RefinedMetal", 400.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       60.0,
       0.0,
@@ -4033,7 +4033,7 @@
       "WaterTrap",
       10.0,
       [["Metal", 200.0]],
-      "-1175639946",
+      "Farm",
       "ranchingaquatic",
       0.0,
       0.0,
@@ -4048,7 +4048,7 @@
         ["Metal", 200.0],
         ["Glasses", 100.0]
       ],
-      "-1175639946",
+      "Farm",
       "farming",
       0.0,
       0.0,
@@ -4373,7 +4373,7 @@
       "GeneticAnalysisStation",
       30.0,
       [["Metal", 400.0]],
-      "-1175639946",
+      "Farm",
       "farming",
       480.0,
       0.0,
@@ -5028,17 +5028,6 @@
     ],
     ["AlgaeHabitat", [], [["DirtyWater", 0.290333]], 0, [303.15]],
     [
-      "AtomicGarden",
-      [
-        ["DirtyWater", 0.039],
-        ["Dirt", 0.065],
-        ["Phosphorite", 0.026]
-      ],
-      [["Fertilizer", 0.12]],
-      0,
-      [323.15]
-    ],
-    [
       "Campfire",
       [["BuildingWood", 0.025]],
       [["CarbonDioxide", 0.004]],
@@ -5507,7 +5496,7 @@
     "AstronautTrainingCenter": ["building", 0],
     "Atmo_Suit": ["item", 0],
     "AutoMiner": ["building", 0],
-    "Basalt": ["solid", 0],
+    "Basalt": ["solid", 1],
     "BasicBooster": ["item", 0],
     "BasicCure": ["item", 0],
     "BasicFabric": ["item", 0],
@@ -5561,7 +5550,7 @@
     "ChemicalRefinery": ["building", 0],
     "Chlorinator": ["building", 0],
     "ChlorineGas": ["gas", 1],
-    "Cinnabar": ["solid", 0],
+    "Cinnabar": ["solid", 1],
     "Clay": ["solid", 1],
     "ClothingAlterationStation": ["building", 0],
     "ClothingFabricator": ["building", 0],
@@ -5583,8 +5572,8 @@
     "CookedPikeapple": ["item", 0],
     "CookingStation": ["building", 0],
     "Copper": ["solid", 0],
-    "Coquina": ["solid", 0],
-    "Corallium": ["solid", 0],
+    "Coquina": ["solid", 1],
+    "Corallium": ["solid", 1],
     "CornerMoulding": ["building", 0],
     "CosmicResearchCenter": ["building", 0],
     "CrabShell": ["item", 0],
@@ -5650,7 +5639,7 @@
     "EmptyElectrobank": ["item", 0],
     "EnrichedUranium": ["solid", 0],
     "EspressoMachine": ["building", 0],
-    "Ethanol": ["liquid", 0],
+    "Ethanol": ["liquid", 1],
     "EthanolDistillery": ["building", 0],
     "ExobaseHeadquarters": ["building", 0],
     "ExteriorWall": ["building", 0],
@@ -5695,7 +5684,7 @@
     "FruitCake": ["item", 0],
     "Fullerene": ["solid", 1],
     "Funky_Vest": ["item", 0],
-    "Galena": ["solid", 0],
+    "Galena": ["solid", 1],
     "Gantry": ["building", 0],
     "GarbageElectrobank": ["item", 0],
     "GardenFoodPlantFood": ["item", 0],
@@ -5913,7 +5902,7 @@
     "NaturalResin": ["liquid", 0],
     "NaturalSolidResin": ["solid", 0],
     "Nickel": ["solid", 0],
-    "NickelOre": ["solid", 0],
+    "NickelOre": ["solid", 1],
     "Nigiri": ["item", 0],
     "Niobium": ["solid", 1],
     "Nori": ["item", 0],
@@ -5942,7 +5931,7 @@
     "Pancakes": ["item", 0],
     "ParkSign": ["building", 0],
     "Pearl": ["solid", 0],
-    "Peat": ["solid", 0],
+    "Peat": ["solid", 1],
     "PeatGenerator": ["building", 0],
     "Pemmican": ["item", 0],
     "Petroleum": ["liquid", 0],
@@ -6023,12 +6012,12 @@
     "SeaLettuceSeed": ["item", 0],
     "SedimentaryRock": ["solid", 1],
     "SelfChargingElectrobank": ["item", 0],
-    "Shale": ["solid", 0],
+    "Shale": ["solid", 1],
     "ShearingStation": ["building", 0],
     "Shelf": ["building", 0],
     "ShellfishMeat": ["item", 0],
     "Shower": ["building", 0],
-    "SiltStone": ["solid", 0],
+    "SiltStone": ["solid", 1],
     "SlimeMold": ["solid", 1],
     "SludgePress": ["building", 0],
     "SmallElectrobankDischarger": ["building", 0],
@@ -6039,6 +6028,7 @@
     "Smoker": ["building", 0],
     "SnailIronShell": ["item", 0],
     "SnailShell": ["item", 0],
+    "Snow": ["solid", 1],
     "SnowTile": ["building", 0],
     "SodaFountain": ["building", 0],
     "SolarPanel": ["building", 0],
@@ -6056,7 +6046,7 @@
     "SolidFilter": ["building", 0],
     "SolidLimitValve": ["building", 0],
     "SolidLogicValve": ["building", 0],
-    "SolidMercury": ["solid", 0],
+    "SolidMercury": ["solid", 1],
     "SolidMucus": ["solid", 0],
     "SolidPropane": ["solid", 0],
     "SolidResin": ["solid", 0],
@@ -6078,7 +6068,7 @@
     "StorageLockerSmart": ["building", 0],
     "StorageTile": ["building", 0],
     "SublimationStation": ["building", 0],
-    "Sucrose": ["solid", 0],
+    "Sucrose": ["solid", 1],
     "SugarEngine": ["building", 0],
     "SuitFabricator": ["building", 0],
     "SuitLocker": ["building", 0],
@@ -6160,7 +6150,7 @@
     "Worn_Lead_Suit": ["item", 0],
     "Worn_Oxygen_Mask": ["item", 0],
     "Zinc": ["solid", 0],
-    "ZincOre": ["solid", 0]
+    "ZincOre": ["solid", 1]
   },
   "names": {
     "AdvancedApothecary": [
@@ -6215,6 +6205,7 @@
       "Space Racer",
       "STRINGS.BUILDINGS.PREFABS.ASTRONAUTTRAININGCENTER.NAME"
     ],
+    "Atmo_Suit": ["Atmo Suit", "STRINGS.EQUIPMENT.PREFABS.ATMO_SUIT.NAME"],
     "AutoMiner": ["Robo-Miner", "STRINGS.BUILDINGS.PREFABS.AUTOMINER.NAME"],
     "Basalt": ["Basalt", "STRINGS.ELEMENTS.BASALT.NAME"],
     "BasicBooster": ["Vitamin Chews", ""],
@@ -6272,6 +6263,8 @@
     "BrineIce": ["Brine Ice", "STRINGS.ELEMENTS.BRINEICE.NAME"],
     "BuildableAny": ["General Buildable", "STRINGS.MISC.TAGS.BUILDABLEANY"],
     "BuildableRaw": ["Raw Mineral", "STRINGS.MISC.TAGS.BUILDABLERAW"],
+    "BuildableRaw&BuildingWood": ["Raw Mineral or Lumber", ""],
+    "BuildableRaw&Metal": ["Raw Mineral or Metal Ore", ""],
     "BuildingFiber": ["Fibers", "STRINGS.MISC.TAGS.BUILDINGFIBER"],
     "BuildingGasket": ["Gasket", "STRINGS.MISC.TAGS.BUILDINGGASKET"],
     "BuildingWood": ["Lumber", "STRINGS.MISC.TAGS.BUILDINGWOOD"],
@@ -6537,6 +6530,14 @@
     "Dirt": ["Dirt", "STRINGS.ELEMENTS.DIRT.NAME"],
     "DirtyIce": ["Polluted Ice", "STRINGS.ELEMENTS.DIRTYICE.NAME"],
     "DirtyWater": ["Polluted Water", "STRINGS.ELEMENTS.DIRTYWATER.NAME"],
+    "DisposableElectrobank_RawMetal": [
+      "Metal Power Bank",
+      "STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.ELECTROBANK_METAL_ORE.NAME"
+    ],
+    "DisposableElectrobank_UraniumOre": [
+      "Uranium Ore Power Bank",
+      "STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.ELECTROBANK_URANIUM_ORE.NAME"
+    ],
     "DoctorStation": [
       "Sick Bay",
       "STRINGS.BUILDINGS.PREFABS.DOCTORSTATION.NAME"
@@ -6875,6 +6876,7 @@
       "Jet Suit Checkpoint",
       "STRINGS.BUILDINGS.PREFABS.JETSUITMARKER.NAME"
     ],
+    "Jet_Suit": ["Jet Suit", "STRINGS.EQUIPMENT.PREFABS.JET_SUIT.NAME"],
     "Juicer": ["Juicer", "STRINGS.BUILDINGS.PREFABS.JUICER.NAME"],
     "Katairite": ["Abyssalite", "STRINGS.ELEMENTS.KATAIRITE.NAME"],
     "Kelp": ["Seakomb Leaf", "STRINGS.ITEMS.INGREDIENTS.KELP.NAME"],
@@ -6919,7 +6921,12 @@
       "Lead Suit Checkpoint",
       "STRINGS.BUILDINGS.PREFABS.LEADSUITMARKER.NAME"
     ],
+    "Lead_Suit": ["Lead Suit", "STRINGS.EQUIPMENT.PREFABS.LEAD_SUIT.NAME"],
     "Lettuce": ["Lettuce", "STRINGS.ITEMS.FOOD.LETTUCE.NAME"],
+    "LightBugOrangeEgg": [
+      "Sun Bug Egg",
+      "STRINGS.CREATURES.SPECIES.LIGHTBUG.VARIANT_ORANGE.EGG_NAME"
+    ],
     "Lime": ["Lime", "STRINGS.ELEMENTS.LIME.NAME"],
     "LiquidBottler": [
       "Bottle Filler",
@@ -7354,6 +7361,10 @@
       "Oxygen Mask Checkpoint",
       "STRINGS.BUILDINGS.PREFABS.OXYGENMASKMARKER.NAME"
     ],
+    "Oxygen_Mask": [
+      "Oxygen Mask",
+      "STRINGS.EQUIPMENT.PREFABS.OXYGEN_MASK.NAME"
+    ],
     "OxyliteRefinery": [
       "Oxylite Refinery",
       "STRINGS.BUILDINGS.PREFABS.OXYLITEREFINERY.NAME"
@@ -7402,6 +7413,7 @@
       "STRINGS.MISC.TAGS.PLASTIFIABLELIQUID"
     ],
     "Plumbable": ["Plumbable", "STRINGS.MISC.TAGS.PLUMBABLE"],
+    "Plumbable&Metal": ["Plumbable or Metal Ore", ""],
     "Polymerizer": [
       "Polymer Press",
       "STRINGS.BUILDINGS.PREFABS.POLYMERIZER.NAME"
@@ -7529,6 +7541,7 @@
       "STRINGS.BUILDINGS.PREFABS.ROCKETINTERIORSOLIDOUTPUT.NAME"
     ],
     "Rubber": ["Rubber", "STRINGS.ELEMENTS.RUBBER.NAME"],
+    "Rubber&Plastic": ["Rubber or Plastics", ""],
     "RubberBoots": [
       "Rubber Boots",
       "STRINGS.EQUIPMENT.PREFABS.RUBBERBOOTS.NAME"
@@ -7622,6 +7635,7 @@
       "Slogo Molt",
       "STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.SNAIL_SHELL.NAME"
     ],
+    "Snow": ["Snow", "STRINGS.ELEMENTS.SNOW.NAME"],
     "SnowTile": ["Snow Tile", "STRINGS.BUILDINGS.PREFABS.SNOWTILE.NAME"],
     "SodaFountain": [
       "Soda Fountain",
@@ -7933,6 +7947,22 @@
       "STRINGS.ITEMS.FOOD.WORMSUPERFOOD.NAME"
     ],
     "WormSuperFruit": ["Grubfruit", "STRINGS.ITEMS.FOOD.WORMSUPERFRUIT.NAME"],
+    "Worn_Atmo_Suit": [
+      "Worn Atmo Suit",
+      "STRINGS.EQUIPMENT.PREFABS.ATMO_SUIT.WORN_NAME"
+    ],
+    "Worn_Jet_Suit": [
+      "Worn Jet Suit",
+      "STRINGS.EQUIPMENT.PREFABS.JET_SUIT.WORN_NAME"
+    ],
+    "Worn_Lead_Suit": [
+      "Worn Lead Suit",
+      "STRINGS.EQUIPMENT.PREFABS.LEAD_SUIT.WORN_NAME"
+    ],
+    "Worn_Oxygen_Mask": [
+      "Worn Oxygen Mask",
+      "STRINGS.EQUIPMENT.PREFABS.OXYGEN_MASK.WORN_NAME"
+    ],
     "Zinc": ["Zinc", "STRINGS.ELEMENTS.ZINC.NAME"],
     "ZincOre": ["Zinc Ore", "STRINGS.ELEMENTS.ZINCORE.NAME"],
     "menu:Automation": [
@@ -7948,6 +7978,7 @@
       "Operations",
       "STRINGS.UI.BUILDCATEGORIES.EQUIPMENT.NAME"
     ],
+    "menu:Farm": ["Farming", "STRINGS.UI.BUILDCATEGORIES.FARM.NAME"],
     "menu:Food": ["Food", "STRINGS.UI.BUILDCATEGORIES.FOOD.NAME"],
     "menu:Furniture": [
       "Furniture",
