@@ -240,6 +240,7 @@ export const MENUS_IN_ORDER = [
   "Oxygen",
   "Power",
   "Food",
+  "Farm",
   "Plumbing",
   "HVAC",
   "Refining",
