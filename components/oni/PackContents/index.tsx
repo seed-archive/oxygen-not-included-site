@@ -28,6 +28,7 @@ export const PackContents: FC<IPackContentsProps> = ({ lang, pack }) => {
   const byName = (a: string, b: string) => a.localeCompare(b, lang);
   const sections: [string, string[]][] = [
     ["clusters", data.clusters.map((c) => c.name)],
+    ["elements", data.elements],
     ["mixingWorlds", data.mixingWorlds],
     ["mixingBiomes", data.mixingBiomes],
     ["buildings", buildingsOfPack(pack).map(nameOf).sort(byName)],

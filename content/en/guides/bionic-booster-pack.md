@@ -4,7 +4,9 @@
 
 ## Bionic Duplicants
 
-A bionic Duplicant runs on power banks and gear oil, and must be kept away from standard toilets. Its boosters set what it can do: each one adds abilities, combined they widen its skills or cancel the bugs it was built with, and the more skill points it earns, the more boosters it can hold.
+A bionic Duplicant runs on power banks and gear oil, and must be kept away from standard toilets. It draws {{bionicWatts}} W by default (the bionic power use setting moves that from {{bionicWattsEasiest}} to {{bionicWattsHardest}} W) and carries up to {{bionicPowerBanks}} power banks; at the default draw one full bank lasts {{powerBankCycles}} cycle. A full tank of oil lasts {{bionicOilCycles}} cycles, and its oxygen tank {{bionicOxygenCycles}} cycles of breath.
+
+Its boosters set what it can do: each one adds abilities, combined they widen its skills or cancel the bugs it was built with, and the more skill points it earns, the more boosters it can hold.
 
 ## Power you can carry
 

@@ -80,6 +80,18 @@
         }
       ],
       "critters": ["Beeta", "Divergent", "Plug Slug", "Rover"],
+      "elements": [
+        "Cobalt Ore",
+        "Fertilizer",
+        "Fullerene",
+        "Graphite",
+        "Mud",
+        "Niobium",
+        "Polluted Dirt",
+        "Polluted Mud",
+        "Solid Chlorine",
+        "Uranium Ore"
+      ],
       "id": "EXPANSION1_ID",
       "materials": [],
       "mixingBiomes": [],
@@ -126,6 +138,7 @@
         }
       ],
       "critters": ["Bammoth", "Flox", "Spigot Seal"],
+      "elements": ["Cinnabar Ore", "Ethanol", "Mercury", "Sucrose"],
       "id": "DLC2_ID",
       "materials": ["Lumen Quartz", "Regal Bammoth Crest"],
       "mixingBiomes": ["Cool Pool Biome", "Ice Cave Biome", "Nectar Biome"],
@@ -144,6 +157,7 @@
     {
       "clusters": [],
       "critters": ["Pokeshell"],
+      "elements": [],
       "id": "DLC3_ID",
       "materials": ["Gear Balm", "Tallow Gear Balm"],
       "mixingBiomes": [],
@@ -176,6 +190,7 @@
         }
       ],
       "critters": ["Dartle", "Gnit", "Jawbo", "Lumb", "Mimika", "Rhex"],
+      "elements": ["Nickel Ore", "Peat", "Shale"],
       "id": "DLC4_ID",
       "materials": ["Dewdrip", "Feather Fiber", "Seakomb Leaf"],
       "mixingBiomes": ["Garden Biome", "Feather Biome", "Wetlands Biome"],
@@ -217,6 +232,15 @@
         "Orehull",
         "Seaquine",
         "Slogo"
+      ],
+      "elements": [
+        "Basalt",
+        "Coquina",
+        "Corallium",
+        "Galena",
+        "Polluted Brine",
+        "Siltstone",
+        "Zinc Ore"
       ],
       "id": "DLC5_ID",
       "materials": [

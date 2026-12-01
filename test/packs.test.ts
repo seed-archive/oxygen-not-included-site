@@ -7,7 +7,13 @@ import {
   PACK_IDS,
 } from "@/lib/crafting";
 import { MENU } from "@/lib/menu";
-import { BLASTSHOT_DAMAGE, DEMOLIOR_HEALTH } from "@/lib/oni/constants";
+import {
+  BIONIC_WATTS,
+  BLASTSHOT_DAMAGE,
+  CYCLE_SECONDS,
+  DEMOLIOR_HEALTH,
+  POWER_BANK_JOULES,
+} from "@/lib/oni/constants";
 import { packById, PACKS } from "@/lib/oni/packs";
 
 const [SPACED_OUT, , BIONIC, , AQUATIC] = PACK_IDS;
@@ -61,6 +67,18 @@ describe("the packs' guides", () => {
     expect(page.fact.length > 0).toBe(true);
     // Every number of the text is filled from the game's values.
     expect(page.html).not.toContain("{{");
+  });
+
+  it("lists the elements each pack's biomes bring, none for a pack without biomes", () => {
+    // The Frosty Planet Pack's biomes hold Mercury; Bionic Booster has no biome.
+    expect(packById(PACK_IDS[1]).elements).toContain("Mercury");
+    expect(packById(BIONIC).elements).toEqual([]);
+  });
+
+  it("counts a power bank's cycles from its joules and a bionic's draw", async () => {
+    const page = await readPage("guides", "bionic-booster-pack", "en");
+    const cycles = POWER_BANK_JOULES / BIONIC_WATTS.default / CYCLE_SECONDS;
+    expect(page.html).toContain(`lasts ${cycles} cycle`);
   });
 
   it("counts the Blastshot hits Demolior takes from its health", async () => {

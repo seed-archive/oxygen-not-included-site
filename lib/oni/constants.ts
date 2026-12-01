@@ -28,6 +28,14 @@ export const DEMOLIOR_CYCLES = { easiest: 500, default: 200, hardest: 100 };
 export const DEMOLIOR_SHATTERED_CYCLES = 10;
 export const DEMOLIOR_HEALTH = 1000;
 export const BLASTSHOT_DAMAGE = 10;
+// A bionic Duplicant (the Bionic Booster Pack): watts it draws by the bionic
+// power use setting (default 200, from 50 to 400), the power banks it carries,
+// a power bank's joules, and the cycles a full oil tank and oxygen tank last.
+export const BIONIC_WATTS = { easiest: 50, default: 200, hardest: 400 };
+export const BIONIC_POWER_BANKS = 6;
+export const POWER_BANK_JOULES = 120000;
+export const BIONIC_OIL_CYCLES = 10;
+export const BIONIC_OXYGEN_CYCLES = 4;
 
 const n = (v: number) => v.toLocaleString("en", { maximumFractionDigits: 2 });
 
@@ -58,4 +66,11 @@ export const TEXT_VALUES: Record<string, string> = {
   demoliorHealth: n(DEMOLIOR_HEALTH),
   blastshotDamage: n(BLASTSHOT_DAMAGE),
   demoliorBlastshots: n(DEMOLIOR_HEALTH / BLASTSHOT_DAMAGE),
+  bionicWatts: n(BIONIC_WATTS.default),
+  bionicWattsEasiest: n(BIONIC_WATTS.easiest),
+  bionicWattsHardest: n(BIONIC_WATTS.hardest),
+  bionicPowerBanks: n(BIONIC_POWER_BANKS),
+  powerBankCycles: n(POWER_BANK_JOULES / BIONIC_WATTS.default / CYCLE_SECONDS),
+  bionicOilCycles: n(BIONIC_OIL_CYCLES),
+  bionicOxygenCycles: n(BIONIC_OXYGEN_CYCLES),
 };

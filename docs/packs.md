@@ -8,7 +8,9 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
 - The text is Markdown in `content/en/guides/<slug>.md` (h1, the bold question and its answer, then sections on how
   the pack plays: Demolior, bionic Duplicants and power banks, Minnow, Ceres), read by `markdownPage`
   (`components/archive/MarkdownPage.tsx`). Its numbers are `{{name}}` slots filled from `lib/oni/constants.ts` →
-  `TEXT_VALUES` (Demolior's cycles by difficulty, its health, a Blastshot's damage), never typed.
+  `TEXT_VALUES` (Demolior's cycles by difficulty, its health, a Blastshot's damage; a bionic Duplicant's watts by
+  difficulty, its power banks, a bank's joules, its oil and oxygen cycles), never typed.
+- The lists include the elements a pack's biomes bring (`elements`, `pages.packs.elements`).
 - Below it `markdownPage`'s `after` renders `PackContents` (`components/oni/PackContents`) for the pack's content id
   (`EXPANSION1_ID`, `DLC2_ID`…`DLC5_ID`): lists from the game's data, each under a heading of `pages.packs.*`, a list
   with nothing in it left out.
