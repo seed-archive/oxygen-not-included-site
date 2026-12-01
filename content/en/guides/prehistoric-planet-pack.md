@@ -6,7 +6,9 @@
 
 An impactor asteroid, Demolior, is falling toward your world, and the whole start is a race to the surface. By default it strikes after {{demoliorCycles}} cycles; the Demolior difficulty setting moves that from {{demoliorCyclesEasiest}} down to {{demoliorCyclesHardest}}, or switches the threat off. On the shattered form of Relica you get {{demoliorShatteredCycles}} cycles, and the impact sets off every geyser around your landing site.
 
-Demolior has {{demoliorHealth}} health and every Intracosmic Blastshot takes {{blastshotDamage}}: {{demoliorBlastshots}} hits before impact spare you the collision. The Blastshot comes from the Blastshot Maker, so plan its materials and the way up early.
+Demolior has {{demoliorHealth}} health and every Intracosmic Blastshot takes {{blastshotDamage}}: {{demoliorBlastshots}} hits before impact spare you the collision and earn the Blast Line of Defense achievement. The Blastshot comes from the Blastshot Maker, so plan its materials and the way up early.
+
+If it lands, a huge chunk of rock, metal and diamond is set into your world above the Printing Pod, right where your colony began.
 
 ## Where you meet it
 

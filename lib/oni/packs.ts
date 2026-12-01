@@ -9,6 +9,8 @@ export type Pack = {
   name: string;
   tagline: string | null;
   clusters: { prefix: string; name: string }[];
+  // The elements its biomes hold that no earlier content's biomes do.
+  elements: string[];
   critters: string[];
   plants: string[];
   materials: string[];

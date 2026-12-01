@@ -4,7 +4,7 @@
 
 ## Minnow, the survivor
 
-Marinea is flooded, and one member of an earlier party is still alive on it: Minnow. She joins your colony once you prove it is worth joining, with three deliveries: Pearls to her in the Reef biome, Sushi in the Kelp Forest biome and Caviar in the Abyss biome. The reward is a Duplicant who goes long stretches without oxygen, the one you want in the deep water.
+Marinea is flooded, and one member of an earlier party is still alive on it: Minnow. She joins your colony once you prove it is worth joining, with three deliveries: Pearls to her in the Reef biome, Sushi in the Kelp Forest biome and Caviar in the Abyss biome. The reward is a Duplicant who goes long stretches without oxygen, the one you want in the deep water, and recruiting her wins the game's Better Together achievement, one of its victory conditions.
 
 ## Where you meet it
 

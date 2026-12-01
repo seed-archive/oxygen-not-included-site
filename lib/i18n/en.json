@@ -131,6 +131,7 @@
     },
     "packs": {
       "clusters": "Clusters it adds",
+      "elements": "Elements its biomes bring",
       "mixingWorlds": "Asteroids it lets you mix into another cluster",
       "mixingBiomes": "Biomes it lets you mix into another world",
       "buildings": "Buildings it adds",
