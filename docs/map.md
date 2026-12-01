@@ -1,20 +1,24 @@
 # Map
 
-`/[lang]/tools/map` (`components/oni/MapScreen.tsx`, a client component over `@seed-archive/map`): one asteroid of a
-recorded seed, computed in the visitor's browser by the Oxygen Not Included generator built to WebAssembly
-(`public/wasm/`). The site stores no tiles.
+`/[lang]/tools/map` (`components/oni/MapScreen.tsx`, a client component over `@seed-archive/map`): one asteroid of
+any seed, computed in the visitor's browser by the Oxygen Not Included generator built to WebAssembly
+(`public/wasm/`): its cells, the buildings already on it and its geysers. The site stores no tiles.
 
-## Address
+## Address and seed
 
 The archive's one map address (`readAddress` of `@seed-archive/map`): the seed, the asteroid's index, and a cell to
 centre on. No layer switches yet, so the address holds none. A seed missing from the address falls back to the first
-recorded one (`SEEDS`).
+example (`SEEDS`). The seed field (`components/oni/SeedField`, React Hook Form) takes any coordinate the reader
+types, upper-cased, sent when it reads as one (cluster prefix, seed, then three codes; `pages.map.seedInvalid`
+otherwise); the recorded clusters are offered as examples. A seed the generator gives no worlds for (an unknown
+cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSeed`.
 
 ## Data
 
-- `lib/oni/generator.json` (the generator's output): the elements of the map's cells and their colours, the biomes,
-  the built classes, the kinds of places and worlds, the recorded seeds, the geyser types, and the game's names
-  (`names.elements`, `names.geysers`).
+- `lib/oni/generator.json` (the generator's output): every element in the generator's table order and its colour,
+  the biomes, the built classes, every kind of place and of world the map can return, the example seeds, the geyser
+  types, and the game's names (`names.elements`, `names.geysers`). It must come from the same generator build as
+  `public/wasm/`: the tile's bytes and the kinds index these lists.
 - `lib/oni/palette.ts`: the palette from those colours (`ELEMENTS`, `BIOMES`, `STRUCTURES`, `SPACE`).
 - `lib/oni/generator.ts`: the places decoder (`decodePlaces`, ten numbers a place), the module URL, the names
   (`ELEMENT_NAMES`, `GEYSER_NAMES`).
@@ -33,3 +37,10 @@ recorded one (`SEEDS`).
 - Cells are coloured by each element's average colour; the game's own tile textures are an open task of the
   generator.
 - Names are English on every language's page: the generator writes English only.
+- The map shows the world before the game's settle simulation (native code, not ported): liquids and gases sit where
+  the world generation put them.
+
+## Tests
+
+`test/map.test.ts`: every kind of place the map can return has a name, the palette holds every element and the built
+classes in one byte, the recorded clusters are offered as examples.
