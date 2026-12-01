@@ -1,0 +1,7669 @@
+{
+  "worlds": [
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Cool Pool Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ice Cave Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Nectar Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Ceres"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 250.0,
+      "description": "A frosty location with sub-zero temperatures throughout.\n\nDuplicants who work in Ceres's sub-zero temperatures will need to wear or build warming equipment. Abundant natural fuel sources could lead to a well-powered colony.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Cinnabar Ore",
+        "Dirt",
+        "Ethanol",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Mercury",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Sucrose",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Alveo Vera",
+        "Anti Entropy Thermo-Nullifier",
+        "Geo Vent",
+        "Geothermal Heat Pump",
+        "Idylla Flower",
+        "Lumen Quartz",
+        "Oil Reservoir",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "dlc2::worlds/CeresBaseGameAsteroid",
+      "kinds": ["CERES"],
+      "name": "Ceres",
+      "onlyHere": [],
+      "possible": ["Locker"],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 10000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 2.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Cool Pool Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ice Cave Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Nectar Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 8.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Blasted Ceres"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 250.0,
+      "description": "The heavily damaged remnants of a frosty location with sub-zero temperatures throughout.\n\nExploring the rubble of Blasted Ceres's sub-zero temperatures is particularly challenging, yet natural fuel sources provide a valuable payoff.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Cinnabar Ore",
+        "Coal",
+        "Crushed Ice",
+        "Dirt",
+        "Ethanol",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Mercury",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Rust",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Sucrose",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Alveo Vera",
+        "Anti Entropy Thermo-Nullifier",
+        "Geo Vent",
+        "Geothermal Heat Pump",
+        "Idylla Flower",
+        "Lumen Quartz",
+        "Oil Reservoir",
+        "Research Portal"
+      ],
+      "id": "dlc2::worlds/CeresBaseGameShatteredAsteroid",
+      "kinds": ["CERES"],
+      "name": "Blasted Ceres",
+      "onlyHere": [],
+      "possible": [
+        "Cool Salt Slush Geyser",
+        "Locker",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 10000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Cool Pool Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ice Cave Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Nectar Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Ceres Cluster"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 187.5,
+      "description": "A frosty starting world with sub-zero temperatures throughout.\n\nDuplicants who work in Ceres's sub-zero temperatures will need to wear or build warming equipment. Abundant natural fuel sources could lead to a well-powered colony.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Cinnabar Ore",
+        "Dirt",
+        "Ethanol",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Mercury",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sucrose",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Alveo Vera",
+        "Anti Entropy Thermo-Nullifier",
+        "Geo Vent",
+        "Geothermal Heat Pump",
+        "Idylla Flower",
+        "Lumen Quartz",
+        "Oil Reservoir",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "dlc2::worlds/CeresClassicAsteroid",
+      "kinds": ["CERES"],
+      "name": "Ceres Asteroid",
+      "onlyHere": [],
+      "possible": ["Locker"],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 10000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 2.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Cool Pool Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ice Cave Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Nectar Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 8.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Blasted Ceres Cluster"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 187.5,
+      "description": "The heavily damaged remnants of a frosty location with sub-zero temperatures throughout.\n\nExploring the rubble of Blasted Ceres's sub-zero temperatures is particularly challenging, yet natural fuel sources provide a valuable payoff.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Cinnabar Ore",
+        "Coal",
+        "Crushed Ice",
+        "Dirt",
+        "Ethanol",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Mercury",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Rust",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sucrose",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Alveo Vera",
+        "Anti Entropy Thermo-Nullifier",
+        "Geo Vent",
+        "Geothermal Heat Pump",
+        "Idylla Flower",
+        "Lumen Quartz",
+        "Oil Reservoir",
+        "Research Portal",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "dlc2::worlds/CeresClassicShatteredAsteroid",
+      "kinds": ["CERES"],
+      "name": "Blasted Ceres",
+      "onlyHere": [],
+      "possible": [
+        "Cool Salt Slush Geyser",
+        "Locker",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 10000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Cool Pool Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Ice Cave Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Nectar Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": 3.0,
+          "min": 2.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Ceres Minor Cluster"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 187.5,
+      "description": "A smaller frosty starting world with sub-zero temperatures throughout.\n\nDuplicants who work in Ceres's sub-zero temperatures will need to wear or build warming equipment. Abundant natural fuel sources could lead to a well-powered colony.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Cinnabar Ore",
+        "Copper Ore",
+        "Dirt",
+        "Ethanol",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Mercury",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Rust",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Snow",
+        "Sucrose",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Alveo Vera",
+        "Anti Entropy Thermo-Nullifier",
+        "Carbon Dioxide Geyser",
+        "Cool Salt Slush Geyser",
+        "Geo Vent",
+        "Geothermal Heat Pump",
+        "Idylla Flower",
+        "Lumen Quartz",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "dlc2::worlds/CeresSpacedOutAsteroid",
+      "kinds": ["CERES"],
+      "name": "Ceres Minor",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Locker",
+        "Natural Gas Geyser",
+        "Polluted Water Vent"
+      ],
+      "size": [160.0, 274.0],
+      "start": true,
+      "sunlight": 10000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 3.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Mini Cluster - Ceres Mantle"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 187.5,
+      "description": "A molten mini asteroid with a failed experiment buried inside.\n\nExtremely high temperatures threaten colony safety but could yield an unimaginably powerful payoff.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Dirt",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Magma",
+        "Obsidian",
+        "Oxygen",
+        "Phosphorite",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Geo Vent",
+        "Geothermal Heat Pump",
+        "Mealwood Seed",
+        "Steam Vent"
+      ],
+      "id": "dlc2::worlds/MiniShatteredGeoAsteroid",
+      "kinds": ["CERES", "MAGMA"],
+      "name": "Ceres Core Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Leaky Oil Fissure",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Salt Water Geyser",
+        "Volcano",
+        "Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 10000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Cool Pool Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Ice Cave Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Mini Cluster - Ceres Mantle"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 218.75,
+      "description": "A battered chunk of a smaller frosty starting world with sub-zero temperatures throughout.\n\nSurviving Ceres Mantle's frigid landscape is no easy task, but natural fuel sources provide a valuable payoff.",
+      "elements": [
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Cinnabar Ore",
+        "Dirt",
+        "Ethanol",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Rust",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Sucrose",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Alveo Vera",
+        "Idylla Flower",
+        "Lumen Quartz",
+        "Polluted Water Vent",
+        "Research Portal",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "dlc2::worlds/MiniShatteredStartAsteroid",
+      "kinds": ["CERES"],
+      "name": "Ceres Mantle Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Chlorine Gas Vent",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Infectious Polluted Oxygen Vent",
+        "Leaky Oil Fissure",
+        "Natural Gas Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [128.0, 153.0],
+      "start": true,
+      "sunlight": 10000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Nectar Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Mini Cluster - Ceres Mantle"],
+      "content": "The Frosty Planet Pack",
+      "cosmicRadiation": 218.75,
+      "description": "A small, snow-laden world rich with oil and nectar resources.\n\nSub-zero temperatures pose unique challenges but the potential for power production is very valuable.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Lead",
+        "Mafic Rock",
+        "Mercury",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Solid Crude Oil",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "dlc2::worlds/MiniShatteredWarpAsteroid",
+      "kinds": ["CERES"],
+      "name": "Sweet Ceres Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Cool Slush Geyser",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Steam Vent"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 10000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Feather Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Garden Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Wetlands Biome"
+        }
+      ],
+      "clusters": ["Relica"],
+      "content": "The Prehistoric Planet Pack",
+      "cosmicRadiation": 250.0,
+      "description": "An endangered location with abundant food resources.\n\nRelica's biodiversity makes reliable food production more attainable for new colonies. Construction materials and fuels are also ample. Surface defence must be prioritized to minimize damage from an incoming impactor asteroid.",
+      "elements": [
+        "Abyssalite",
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Nickel Ore",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Peat",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Shale",
+        "Sulfur",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Cool Chlorine Gas Vent",
+        "Explosives Locker",
+        "Jawbo",
+        "Lura Plant",
+        "Megafrond",
+        "Mimika",
+        "Mimika Bud",
+        "Oil Reservoir",
+        "Polluted Water Vent",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Snactus",
+        "Sweatcorn Stalk",
+        "Waterweed",
+        "Waterweed Seed",
+        "Wheezewort"
+      ],
+      "id": "dlc4::worlds/PrehistoricBaseGameAsteroid",
+      "kinds": ["PREHISTORIC"],
+      "name": "Relica",
+      "onlyHere": [],
+      "possible": [],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Feather Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Garden Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Wetlands Biome"
+        }
+      ],
+      "clusters": ["Relica Cluster"],
+      "content": "The Prehistoric Planet Pack",
+      "cosmicRadiation": 125.0,
+      "description": "An endangered starting world with abundant food resources.\n\nRelica's biodiversity makes reliable food production more attainable for new colonies. Construction materials and fuels are also ample. Surface defence must be prioritized to minimize damage from an incoming impactor asteroid.",
+      "elements": [
+        "Abyssalite",
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Nickel Ore",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Peat",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Shale",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Cool Chlorine Gas Vent",
+        "Explosives Locker",
+        "Jawbo",
+        "Lura Plant",
+        "Megafrond",
+        "Mimika",
+        "Mimika Bud",
+        "Oil Reservoir",
+        "Polluted Water Vent",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Snactus",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Sweatcorn Stalk",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Waterweed",
+        "Waterweed Seed",
+        "Wheezewort"
+      ],
+      "id": "dlc4::worlds/PrehistoricClassicAsteroid",
+      "kinds": ["PREHISTORIC"],
+      "name": "Relica Asteroid",
+      "onlyHere": [],
+      "possible": [],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Feather Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Garden Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Wetlands Biome"
+        }
+      ],
+      "clusters": ["RelicAAAAAAAGHH"],
+      "content": "The Prehistoric Planet Pack",
+      "cosmicRadiation": 250.0,
+      "description": "A geyser-rich location that will be struck by an impactor asteroid almost immediately.\n\nImpact-related damage will trigger the eruption of this world's unusually high number of geysers. Colonies that survive the volatile aftermath will reap the benefits of the abundant natural resources released into the environment.",
+      "elements": [
+        "Abyssalite",
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Nickel Ore",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Peat",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Shale",
+        "Sulfur",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Cool Chlorine Gas Vent",
+        "Cool Slush Geyser",
+        "Explosives Locker",
+        "Gold Volcano",
+        "Jawbo",
+        "Lura Plant",
+        "Megafrond",
+        "Mimika",
+        "Mimika Bud",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Polluted Water Vent",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Snactus",
+        "Sweatcorn Stalk",
+        "Volcano",
+        "Waterweed",
+        "Waterweed Seed",
+        "Wheezewort"
+      ],
+      "id": "dlc4::worlds/PrehistoricShatteredBaseGameAsteroid",
+      "kinds": ["PREHISTORIC"],
+      "name": "RelicAAAAAAAGHH",
+      "onlyHere": [],
+      "possible": [],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Feather Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Garden Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Wetlands Biome"
+        }
+      ],
+      "clusters": ["RelicAAAAAAAGHH Cluster"],
+      "content": "The Prehistoric Planet Pack",
+      "cosmicRadiation": 125.0,
+      "description": "A geyser-rich location that will be struck by an impactor asteroid almost immediately.\n\nImpact-related damage will trigger the eruption of this world's unusually high number of geysers. Colonies that survive the volatile aftermath will reap the benefits of the abundant natural resources released into the environment.",
+      "elements": [
+        "Abyssalite",
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Nickel Ore",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Peat",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Shale",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Cool Chlorine Gas Vent",
+        "Cool Slush Geyser",
+        "Explosives Locker",
+        "Gold Volcano",
+        "Jawbo",
+        "Lura Plant",
+        "Megafrond",
+        "Mimika",
+        "Mimika Bud",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Polluted Water Vent",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Snactus",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Sweatcorn Stalk",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Volcano",
+        "Waterweed",
+        "Waterweed Seed",
+        "Wheezewort"
+      ],
+      "id": "dlc4::worlds/PrehistoricShatteredClassicAsteroid",
+      "kinds": ["PREHISTORIC"],
+      "name": "RelicAAAAAAAGHH",
+      "onlyHere": [],
+      "possible": [],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Feather Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Garden Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Wetlands Biome"
+        }
+      ],
+      "clusters": ["Relica Minor Cluster"],
+      "content": "The Prehistoric Planet Pack",
+      "cosmicRadiation": 125.0,
+      "description": "A smaller endangered starting world with abundant food resources.\n\nRelica's biodiversity makes reliable food production more attainable for new colonies. Construction materials and fuels are also ample. Surface defence must be prioritized to minimize damage from an incoming impactor asteroid.",
+      "elements": [
+        "Abyssalite",
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Nickel Ore",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Peat",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Shale",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Cool Chlorine Gas Vent",
+        "Explosives Locker",
+        "Jawbo",
+        "Lura Plant",
+        "Megafrond",
+        "Mimika",
+        "Mimika Bud",
+        "Polluted Water Vent",
+        "Research Portal",
+        "Salt Water Geyser",
+        "Snactus",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Sweatcorn Stalk",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Waterweed",
+        "Waterweed Seed",
+        "Wheezewort"
+      ],
+      "id": "dlc4::worlds/PrehistoricSpacedOutAsteroid",
+      "kinds": ["PREHISTORIC"],
+      "name": "Relica Minor",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Natural Gas Geyser",
+        "Volcano"
+      ],
+      "size": [160.0, 274.0],
+      "start": true,
+      "sunlight": 20000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Abyss Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Beach Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 8.0,
+          "name": "Kelp Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": 5.0,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Reef Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Marinea"],
+      "content": "The Aquatic Planet Pack",
+      "cosmicRadiation": 250.0,
+      "description": "A salty water-rich starting world with abundant food resources.\n\nMarinea's biodiversity makes reliable food production more attainable for new colonies, provided they can navigate its ubiquitous liquid pools. Construction materials are a bit limited.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Basalt",
+        "Bleach Stone",
+        "Brine",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Coquina",
+        "Corallium",
+        "Crude Oil",
+        "Diamond",
+        "Dirt",
+        "Fossil",
+        "Galena",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Brine",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Siltstone",
+        "Sulfur",
+        "Vacuum",
+        "Zinc Ore"
+      ],
+      "guaranteed": [
+        "Beakon",
+        "Blowter",
+        "Buddy Bud",
+        "Bulbloom",
+        "Clampum",
+        "Flue Coral",
+        "Gum Palm",
+        "Mussel Sprout",
+        "Oil Reservoir",
+        "Polluted Brine Vent",
+        "Research Portal",
+        "Rubber Boots",
+        "Rubber Gasket",
+        "Salt Water Geyser",
+        "Seaquine",
+        "Starnacle",
+        "Thimble Reed",
+        "Tidal Spring",
+        "Tower Kelp",
+        "Tublia",
+        "Unknown Duplicant",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "dlc5::worlds/AquaticBaseGameAsteroid",
+      "kinds": ["AQUATIC"],
+      "name": "Marinea",
+      "onlyHere": [],
+      "possible": [
+        "Glo Squid",
+        "Husha Cups",
+        "Pokeshell",
+        "Thermal Gas Fissure"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Abyss Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Beach Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 8.0,
+          "name": "Kelp Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": 5.0,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Reef Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Marinea Cluster"],
+      "content": "The Aquatic Planet Pack",
+      "cosmicRadiation": 125.0,
+      "description": "A salty water-rich starting world with abundant food resources.\n\nMarinea's biodiversity makes reliable food production more attainable for new colonies, provided they can navigate its ubiquitous liquid pools. Construction materials are a bit limited.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Basalt",
+        "Bleach Stone",
+        "Brine",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Coquina",
+        "Corallium",
+        "Crude Oil",
+        "Diamond",
+        "Dirt",
+        "Fossil",
+        "Galena",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Brine",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Siltstone",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite",
+        "Zinc Ore"
+      ],
+      "guaranteed": [
+        "Beakon",
+        "Blowter",
+        "Buddy Bud",
+        "Bulbloom",
+        "Clampum",
+        "Flue Coral",
+        "Gum Palm",
+        "Mussel Sprout",
+        "Oil Reservoir",
+        "Polluted Brine Vent",
+        "Research Portal",
+        "Rubber Boots",
+        "Rubber Gasket",
+        "Salt Water Geyser",
+        "Seaquine",
+        "Starnacle",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed",
+        "Tidal Spring",
+        "Tower Kelp",
+        "Tublia",
+        "Unknown Duplicant",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "dlc5::worlds/AquaticClassicAsteroid",
+      "kinds": ["AQUATIC"],
+      "name": "Marinea Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Glo Squid",
+        "Husha Cups",
+        "Pokeshell",
+        "Thermal Gas Fissure"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Abyss Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Beach Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Kelp Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Reef Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Marinea Minor Cluster"],
+      "content": "The Aquatic Planet Pack",
+      "cosmicRadiation": 125.0,
+      "description": "A smaller inundated starting world with abundant food resources.\n\nMarinea's biodiversity makes reliable food production more attainable for new colonies, provided they can navigate its ubiquitous liquid pools. Construction materials are a bit limited.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Basalt",
+        "Bleach Stone",
+        "Brine",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Coquina",
+        "Corallium",
+        "Diamond",
+        "Dirt",
+        "Galena",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Brine",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Siltstone",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite",
+        "Zinc Ore"
+      ],
+      "guaranteed": [
+        "Beakon",
+        "Blowter",
+        "Buddy Bud",
+        "Bulbloom",
+        "Clampum",
+        "Flue Coral",
+        "Gum Palm",
+        "Mussel Sprout",
+        "Polluted Brine Vent",
+        "Research Portal",
+        "Rubber Boots",
+        "Rubber Gasket",
+        "Salt Water Geyser",
+        "Seaquine",
+        "Starnacle",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thermal Gas Fissure",
+        "Thimble Reed",
+        "Tidal Spring",
+        "Tower Kelp",
+        "Tublia",
+        "Unknown Duplicant",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "dlc5::worlds/AquaticSpacedOutAsteroid",
+      "kinds": ["AQUATIC"],
+      "name": "Marinea Minor",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Husha Cups",
+        "Hydrogen Vent",
+        "Natural Gas Geyser",
+        "Pokeshell",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [160.0, 274.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Folia Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A small moon with a forest start.\n\nFolia Asteroids have plenty of organic material but Duplicants will have to venture outside their starting biome quickly to find any metal.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Rust",
+        "Salt",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Sulfur",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Pincha Pepperplant",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/ForestMoonlet",
+      "kinds": ["FOREST"],
+      "name": "Folia Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Chlorine Gas Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Liquid Sulfur Geyser",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [160.0, 274.0],
+      "start": true,
+      "sunlight": 20000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Metallic Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": 2.0,
+          "min": 0.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": [
+        "Terrania Cluster",
+        "Relica Minor Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A sandstone and forest world with significant radiation.\n\nIrradiated Forest Asteroids have an abundance of metal for the taking if Duplicants can withstand the planetoid's radiation.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Coal",
+        "Dirt",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Oxygen",
+        "Oxylite",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Geyser",
+        "Gold Volcano"
+      ],
+      "id": "expansion1::worlds/IdealLandingSite",
+      "kinds": ["FOREST", "RADIOACTIVE"],
+      "name": "Irradiated Forest Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Copper Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 1.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Skewed Asteroid",
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean",
+        "Terrania Cluster",
+        "Quagmiris Cluster",
+        "Arboria Cluster",
+        "Aridio Cluster",
+        "The Badlands Cluster",
+        "Verdante Cluster",
+        "Oasisse Cluster",
+        "Oceania Cluster",
+        "Terra Cluster",
+        "Rime Cluster",
+        "Squelchy Cluster",
+        "Volcanea Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Relica Minor Cluster",
+        "Marinea Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "A small location with an abundance of marshland.\n\nWhile Marshy Asteroids offer an abundance of organic resources like Slime Mold and Algae, their air quality poses a significant disease risk for Duplicants.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Gold Amalgam",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Phosphorite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Sedimentary Rock",
+        "Slime",
+        "Vacuum"
+      ],
+      "guaranteed": ["Tungsten Volcano"],
+      "id": "expansion1::worlds/MarshyMoonlet",
+      "kinds": ["SWAMP"],
+      "name": "Marshy Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Natural Gas Geyser"
+      ],
+      "size": [64.0, 96.0],
+      "start": false,
+      "sunlight": 50000.0,
+      "traits": [0.0, 1.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Squelchy Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large-ish forested asteroid with a frozen radioactive core.\n\nWhile Radioactive Forest Asteroid are largely foresty, they also contain a great deal of rust.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Dirt",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Mafic Rock",
+        "Oxygen",
+        "Oxylite",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Carbon Dioxide Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MediumForestyRadioactiveVanillaWarpPlanet",
+      "kinds": ["FOREST", "RADIOACTIVE"],
+      "name": "Radioactive Forest Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Steam Vent",
+        "Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [160.0, 176.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Oceania Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large-ish forested asteroid with a frozen radioactive core.\n\nWhile Glowood Wasteland Asteroids are largely foresty, they also contain a great deal of rust and wasteland.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Copper Ore",
+        "Dirt",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Mafic Rock",
+        "Oxygen",
+        "Oxylite",
+        "Rust",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Carbon Dioxide Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MediumForestyWasteland",
+      "kinds": ["FOREST", "RADIOACTIVE"],
+      "name": "Glowood Wasteland Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Steam Vent",
+        "Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [160.0, 176.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 8.0,
+          "min": 5.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": [
+        "Skewed Asteroid",
+        "The Badlands Cluster",
+        "Oasisse Cluster",
+        "Terra Cluster",
+        "Volcanea Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large-ish partially frozen world with a radioactive core.\n\nWhile Radioactive Swamp Asteroids are largely swampy, they also contain a great deal of rust.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Mafic Rock",
+        "Mud",
+        "Oxygen",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Carbon Dioxide Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MediumRadioactiveVanillaWarpPlanet",
+      "kinds": ["SWAMP", "RADIOACTIVE"],
+      "name": "Radioactive Swamp Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Water Geyser"
+      ],
+      "size": [160.0, 176.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Arboria Cluster", "Verdante Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large-ish terra world with a radioactive core.\n\nThe Radioactive Terra Asteroid is fairly dry and sandy, but does contain areas of jungle.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Mafic Rock",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Rust",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Carbon Dioxide Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MediumSandyRadioactiveVanillaWarpPlanet",
+      "kinds": ["TERRA", "RADIOACTIVE"],
+      "name": "Radioactive Terra Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Steam Vent",
+        "Water Geyser"
+      ],
+      "size": [160.0, 176.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 3.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Aridio Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large-ish terra world with a radioactive core.\n\nThe Radioactive Terrabog Asteroid is fairly dry and sandy, but does contain swampy areas with a partially frozen surface.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fertilizer",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Mud",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Rust",
+        "Salt",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Carbon Dioxide Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MediumSandySwamp",
+      "kinds": ["TERRA", "RADIOACTIVE"],
+      "name": "Radioactive Terrabog Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Anti Entropy Thermo-Nullifier",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Steam Vent",
+        "Water Geyser"
+      ],
+      "size": [160.0, 176.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 3.0,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": 5.0,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": [
+        "Rime Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Marinea Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large-ish, polluted swamp world.\n\nStinko Swamp Asteroids are full of swampy and marshy areas, but also contain a variety of other biomes diverse enough to keep a determined colony supplied with essentials.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MediumSwampy",
+      "kinds": ["SWAMP"],
+      "name": "Stinko Swamp Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Dusk Cap",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Water Geyser"
+      ],
+      "size": [160.0, 176.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [2.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Metallic Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Quagmiris Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A marshy world with significant radiation.\n\nIrradiated Marsh Asteroids have an abundance of metal for the taking if Duplicants can withstand the planetoid's radiation.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Clay",
+        "Coal",
+        "Dirt",
+        "Gold Amalgam",
+        "Ice",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Oxygen",
+        "Oxylite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Rust",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Geyser",
+        "Gold Volcano"
+      ],
+      "id": "expansion1::worlds/MetalHeavyLandingSite",
+      "kinds": ["FOREST", "RADIOACTIVE"],
+      "name": "Irradiated Marsh Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Copper Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 3.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": 8.0,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "A barren location with an overabundance of mineral resources and oil.\n\nThe rocky terrain of The Desolands poses no immediate threats, but the limited variety of resources will make expansion and technological progress challenging.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Sand",
+        "Sandstone",
+        "Vacuum"
+      ],
+      "guaranteed": ["Oil Reservoir"],
+      "id": "expansion1::worlds/MiniBadlands",
+      "kinds": ["TERRA"],
+      "name": "The Desolands Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Leaky Oil Fissure",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 3.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": 8.0,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - The Desolands"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "A barren location with an overabundance of mineral resources and oil.\n\nThe rocky terrain of The Desolands poses no immediate threats, but the limited variety of resources will make expansion and technological progress challenging.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Sand",
+        "Sandstone",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Oil Reservoir",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/MiniBadlandsStart",
+      "kinds": ["TERRA"],
+      "name": "The Desolands Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Leaky Oil Fissure",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": 5.0,
+          "min": 3.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": 8.0,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "A barren location with an overabundance of mineral resources and oil.\n\nThe rocky terrain of The Desolands poses no immediate threats, but the limited variety of resources will make expansion and technological progress challenging.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Sand",
+        "Sandstone",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Oil Reservoir",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MiniBadlandsWarp",
+      "kinds": ["TERRA"],
+      "name": "The Desolands Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Leaky Oil Fissure",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": [
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "An asteroid in which the surface is molten hot lava and the core is livable.\n\nThe lava surface of the Flipped Asteroid will make it challenging to start a rocketry program.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Mafic Rock",
+        "Magma",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Polluted Ice",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": ["Anti Entropy Thermo-Nullifier", "Liquid Sulfur Geyser"],
+      "id": "expansion1::worlds/MiniFlipped",
+      "kinds": ["FLIPPED"],
+      "name": "Flipped Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Steam Vent",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - Flipped"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "An asteroid in which the surface is molten hot lava and the core is livable.\n\nThe lava surface of the Flipped Asteroid will make it challenging to start a rocketry program.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Mafic Rock",
+        "Magma",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Polluted Ice",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Liquid Sulfur Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/MiniFlippedStart",
+      "kinds": ["FLIPPED"],
+      "name": "Flipped Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Steam Vent",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - Radioactive Ocean"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "An asteroid in which the surface is molten hot lava and the core is livable.\n\nThe lava surface of the Flipped Asteroid will make it challenging to start a rocketry program.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Mafic Rock",
+        "Magma",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Polluted Ice",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Liquid Sulfur Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MiniFlippedWarp",
+      "kinds": ["FLIPPED"],
+      "name": "Flipped Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Cool Steam Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Steam Vent",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Radioactive Ocean"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 187.5,
+      "description": "A frigid location marked by inhospitably low temperatures throughout.\n\nThe Frozen Forest Asteroid's low temperatures will make finding water and establishing farms or ranches problematic.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Dirt",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Rust",
+        "Snow",
+        "Vacuum"
+      ],
+      "guaranteed": ["Chlorine Gas Vent", "Cool Slush Geyser"],
+      "id": "expansion1::worlds/MiniForestFrozen",
+      "kinds": ["FOREST", "TUNDRA"],
+      "name": "Frozen Forest Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Salt Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - Frozen Forest"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 187.5,
+      "description": "A frigid location marked by inhospitably low temperatures throughout.\n\nThe Frozen Forest Asteroid's low temperatures will make finding water and establishing farms or ranches problematic.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Dirt",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Rust",
+        "Snow",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Chlorine Gas Vent",
+        "Cool Slush Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/MiniForestFrozenStart",
+      "kinds": ["FOREST", "TUNDRA"],
+      "name": "Frozen Forest Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Salt Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - Metallic Swampy"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 187.5,
+      "description": "A frigid location marked by inhospitably low temperatures throughout.\n\nThe Frozen Forest Asteroid's low temperatures will make finding water and establishing farms or ranches problematic.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Dirt",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Rust",
+        "Snow",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Chlorine Gas Vent",
+        "Cool Slush Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/MiniForestFrozenWarp",
+      "kinds": ["FOREST", "TUNDRA"],
+      "name": "Frozen Forest Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Liquid Sulfur Geyser",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Salt Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Metallic Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        }
+      ],
+      "clusters": [
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Radioactive Ocean"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A small swampy world with an abundance of renewable metal.\n\nMetallic Swampy Asteroids have a high concentration of metal and a swampy, polluted atmosphere.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Clay",
+        "Coal",
+        "Cobalt Ore",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Igneous Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Sedimentary Rock",
+        "Slime",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Cobalt Volcano",
+        "Dusk Cap",
+        "Gold Volcano",
+        "Natural Gas Geyser",
+        "Thimble Reed"
+      ],
+      "id": "expansion1::worlds/MiniMetallicSwampy",
+      "kinds": ["SWAMP"],
+      "name": "Metallic Swampy Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Copper Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Minor Volcano",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Metallic Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Swampy Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - Metallic Swampy"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A small swampy world with an abundance of renewable metal.\n\nMetallic Swampy Asteroids have a high concentration of metal and a swampy, polluted atmosphere.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Clay",
+        "Coal",
+        "Cobalt Ore",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Igneous Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Sedimentary Rock",
+        "Slime",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Cobalt Volcano",
+        "Dusk Cap",
+        "Gold Volcano",
+        "Natural Gas Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed"
+      ],
+      "id": "expansion1::worlds/MiniMetallicSwampyStart",
+      "kinds": ["SWAMP"],
+      "name": "Metallic Swampy Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Copper Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Minor Volcano",
+        "Volcano"
+      ],
+      "size": [128.0, 153.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 1.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 375.0,
+      "description": "An irradiated world with renewable water sources.\n\nBoth the radioactive biome and the ocean biome present unique challenges yet considerable payoffs.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Dirt",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Mealwood Seed",
+        "Salt Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "expansion1::worlds/MiniRadioactiveOcean",
+      "kinds": ["WATER", "RADIOACTIVE"],
+      "name": "Radioactive Ocean Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Polluted Water Vent",
+        "Steam Vent",
+        "Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 1.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - Radioactive Ocean"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 375.0,
+      "description": "An irradiated world with renewable water sources.\n\nBoth the radioactive biome and the ocean biome present unique challenges yet considerable payoffs.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Dirt",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Mealwood Seed",
+        "Salt Water Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "expansion1::worlds/MiniRadioactiveOceanStart",
+      "kinds": ["WATER", "RADIOACTIVE"],
+      "name": "Radioactive Ocean Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Polluted Water Vent",
+        "Steam Vent",
+        "Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 1.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Moonlet Cluster - The Desolands"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 375.0,
+      "description": "An irradiated world with renewable water sources.\n\nBoth the radioactive biome and the ocean biome present unique challenges yet considerable payoffs.",
+      "elements": [
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Dirt",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Mealwood Seed",
+        "Salt Water Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "expansion1::worlds/MiniRadioactiveOceanWarp",
+      "kinds": ["WATER", "RADIOACTIVE"],
+      "name": "Radioactive Ocean Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Polluted Water Vent",
+        "Steam Vent",
+        "Water Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Regolith Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Skewed Asteroid",
+        "Arboria Cluster",
+        "Aridio Cluster",
+        "The Badlands Cluster",
+        "Verdante Cluster",
+        "Oasisse Cluster",
+        "Oceania Cluster",
+        "Terra Cluster",
+        "Rime Cluster",
+        "Squelchy Cluster",
+        "Volcanea Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Marinea Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 250.0,
+      "description": "A small, cold world with plenty of craters.\n\nRegolith Asteroids have frequent meteor showers and are chock-full of Regolith, an incredibly useful filtration material.",
+      "elements": [
+        "Crushed Ice",
+        "Ice",
+        "Iron Ore",
+        "Mafic Rock",
+        "Oxygen",
+        "Regolith",
+        "Rust",
+        "Vacuum"
+      ],
+      "guaranteed": ["Neural Vacillator"],
+      "id": "expansion1::worlds/MiniRegolithMoonlet",
+      "kinds": ["REGOLITH"],
+      "name": "Regolith Asteroid",
+      "onlyHere": [],
+      "possible": ["Cool Steam Vent", "Steam Vent"],
+      "size": [96.0, 96.0],
+      "start": false,
+      "sunlight": 120000.0,
+      "traits": [0.0, 0.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Moo Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Skewed Asteroid",
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean",
+        "Terrania Cluster",
+        "Quagmiris Cluster",
+        "Arboria Cluster",
+        "Aridio Cluster",
+        "The Badlands Cluster",
+        "Verdante Cluster",
+        "Oasisse Cluster",
+        "Oceania Cluster",
+        "Terra Cluster",
+        "Rime Cluster",
+        "Squelchy Cluster",
+        "Volcanea Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Relica Minor Cluster",
+        "Marinea Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 312.5,
+      "description": "A small world with unique local lifeforms.\n\nMoo Asteroids are the natural breeding ground of Gassy Moos due to their abundance of Gas Grass and Methane.",
+      "elements": [
+        "Bleach Stone",
+        "Granite",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Vacuum"
+      ],
+      "guaranteed": ["Chlorine Gas Vent"],
+      "id": "expansion1::worlds/MooMoonlet",
+      "kinds": ["MOO"],
+      "name": "Moo Asteroid",
+      "onlyHere": [],
+      "possible": [],
+      "size": [96.0, 80.0],
+      "start": false,
+      "sunlight": 80000.0,
+      "traits": [0.0, 1.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": 3.0,
+          "min": 2.0,
+          "name": "Niobium Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Skewed Asteroid",
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean",
+        "Terrania Cluster",
+        "Quagmiris Cluster",
+        "Arboria Cluster",
+        "Aridio Cluster",
+        "The Badlands Cluster",
+        "Verdante Cluster",
+        "Oasisse Cluster",
+        "Oceania Cluster",
+        "Terra Cluster",
+        "Rime Cluster",
+        "Squelchy Cluster",
+        "Volcanea Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Relica Minor Cluster",
+        "Marinea Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 375.0,
+      "description": "A small location with an abundance of solid Niobium.\n\nSuperconductive Asteroids offer rich veins of Niobium to Duplicants that can withstand its molten rivers of magma.",
+      "elements": ["Magma", "Neutronium", "Niobium", "Obsidian", "Vacuum"],
+      "guaranteed": ["Locker", "Niobium Volcano"],
+      "id": "expansion1::worlds/NiobiumMoonlet",
+      "kinds": ["MAGMA"],
+      "name": "Superconductive Asteroid",
+      "onlyHere": ["Niobium"],
+      "possible": [],
+      "size": [64.0, 96.0],
+      "start": false,
+      "sunlight": 100000.0,
+      "traits": [0.0, 1.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 2.0,
+          "min": 0.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Folia Cluster", "Quagmiris Cluster", "Ceres Minor Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 187.5,
+      "description": "A rusty world with an oily core.\n\nDuplicants must sift through a great deal of rust and ocean to reach the prize of this planetoid's oil.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Liquid Sulfur Geyser",
+        "Oil Reservoir",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/OilRichWarpTarget",
+      "kinds": ["TERRA", "OILY"],
+      "name": "Rusty Oil Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Salt Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Regolith Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean",
+        "Terrania Cluster",
+        "Quagmiris Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle",
+        "Relica Minor Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 250.0,
+      "description": "A small, cold world with plenty of craters.\n\nRegolith Asteroids have frequent meteor showers and are chock-full of Regolith, an incredibly useful filtration material.",
+      "elements": [
+        "Crushed Ice",
+        "Ice",
+        "Iron Ore",
+        "Mafic Rock",
+        "Oxygen",
+        "Regolith",
+        "Rust",
+        "Vacuum"
+      ],
+      "guaranteed": ["Neural Vacillator"],
+      "id": "expansion1::worlds/RegolithMoonlet",
+      "kinds": ["REGOLITH"],
+      "name": "Regolith Asteroid",
+      "onlyHere": [],
+      "possible": ["Cool Steam Vent", "Steam Vent"],
+      "size": [160.0, 96.0],
+      "start": false,
+      "sunlight": 120000.0,
+      "traits": [0.0, 1.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Skewed Asteroid"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 250.0,
+      "description": "A tilted world, at once strange and...strangely familiar. Its singular terrain is consistent across all universes.\n\nThis resistance to the fluidity of temporal shifts has the cosmos buzzing, as individual colonies compare notes on successes, failures and the bizarre redistribution of resources.\n\nReleased for Klei Fest 2023.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Dusk Cap",
+        "Gold Volcano",
+        "Hydrogen Vent",
+        "Iron Volcano",
+        "Locker",
+        "Mealwood Seed",
+        "Morb",
+        "Natural Gas Geyser",
+        "Neural Vacillator",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Puft",
+        "Salt Water Geyser",
+        "Shine Bug",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed",
+        "Volcano",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "expansion1::worlds/StrangeAsteroidKleiFest2023Cluster",
+      "kinds": [],
+      "name": "Skewed Asteroid",
+      "onlyHere": [],
+      "possible": [],
+      "size": [380.0, 240.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [0.0, 0.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Quagmiris Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large, polluted swamp world.\n\nQuagmiris Asteroids are a great mass of frozen slush and wasteland. With a short distance to the surface, inter-world travel can be achieved quickly.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fertilizer",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Salt",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Snow",
+        "Sulfur",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Pincha Pepperplant",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/SwampMoonlet",
+      "kinds": ["SWAMP"],
+      "name": "Quagmiris Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Chlorine Gas Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Locker",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [160.0, 274.0],
+      "start": true,
+      "sunlight": 30000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Metallic Biome"
+        },
+        {
+          "max": null,
+          "min": 6.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A small swampy world with a radioactive core.\n\nIrradiated Swamps have a high concentration of rare swampy and radioactive resources but are also chocked full of dangers.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Clay",
+        "Coal",
+        "Cobalt Ore",
+        "Dirt",
+        "Fertilizer",
+        "Gold Amalgam",
+        "Ice",
+        "Igneous Rock",
+        "Liquid Chlorine",
+        "Liquid Oxygen",
+        "Mud",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Rust",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": ["Carbon Dioxide Geyser", "Cobalt Volcano", "Gold Volcano"],
+      "id": "expansion1::worlds/SwampyLandingSite",
+      "kinds": ["SWAMP", "RADIOACTIVE"],
+      "name": "Irradiated Swampy Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Copper Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Minor Volcano",
+        "Natural Gas Geyser",
+        "Polluted Water Vent"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 30000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": 3.0,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Terrania Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A balanced variety of resources on a smaller sandstone world.\n\nTerrania Asteroids have everything needed to start a colony in a compact area. With a short distance to the surface, inter-world travel can be achieved quickly.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Salt",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Sulfur",
+        "Vacuum"
+      ],
+      "guaranteed": [
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Pincha Pepperplant",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed"
+      ],
+      "id": "expansion1::worlds/TerraMoonlet",
+      "kinds": ["TERRA"],
+      "name": "Terrania Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Chlorine Gas Vent",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Minor Volcano",
+        "Polluted Water Vent",
+        "Volcano"
+      ],
+      "size": [160.0, 274.0],
+      "start": true,
+      "sunlight": 20000.0,
+      "traits": [0.0, 0.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Skewed Asteroid",
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean",
+        "Terrania Cluster",
+        "Quagmiris Cluster",
+        "Arboria Cluster",
+        "Aridio Cluster",
+        "The Badlands Cluster",
+        "Verdante Cluster",
+        "Oasisse Cluster",
+        "Oceania Cluster",
+        "Terra Cluster",
+        "Rime Cluster",
+        "Squelchy Cluster",
+        "Volcanea Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Relica Minor Cluster",
+        "Marinea Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 250.0,
+      "description": "A small frozen planetoid with sub-zero temperatures.\n\nDuplicants that travel to Tundra Asteroids will need to wear protective gear due to its harsh environment.",
+      "elements": [
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Granite",
+        "Ice",
+        "Liquid Oxygen",
+        "Oxygen",
+        "Polluted Ice",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": ["Iron Volcano", "Temporal Tear Opener", "Vending Machine"],
+      "id": "expansion1::worlds/TundraMoonlet",
+      "kinds": ["TUNDRA"],
+      "name": "Tundra Asteroid",
+      "onlyHere": [],
+      "possible": [],
+      "size": [64.0, 128.0],
+      "start": false,
+      "sunlight": 10000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Arboria Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A location with a natural abundance of trees.\n\nColonizing Arboria will require careful planning right from the start. Because of its lack of metals, finding biological solutions to problems is a must.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fertilizer",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaArboria",
+      "kinds": ["FOREST"],
+      "name": "Arboria Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Aridio Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A location with oppressively hot temperatures.\n\nTemperatures on Aridio are much higher than expected. While resources are abundant, maintaining food and infrastructure could be difficult as our colony warms.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaAridio",
+      "kinds": ["FOREST"],
+      "name": "Aridio Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": 7.0,
+          "min": 2.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["The Badlands Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A barren location with an overabundance of mineral resources.\n\nThe rocky terrain of The Badlands poses no immediate threats, but sparse resource availability will make expansion and technological progress challenging.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Regolith",
+        "Rust",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaBadlands",
+      "kinds": ["TERRA"],
+      "name": "The Badlands Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Swampy Biome"
+        }
+      ],
+      "clusters": ["Verdante Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A lush location rich in wildlife and life-sustaining resources.\n\nEstablishing a foothold on Verdante will be challenging due to reduced food and oxygen options. However, abundant biological and mineral resources should afford excellent long-term growth.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fertilizer",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "expansion1::worlds/VanillaForestDefault",
+      "kinds": ["FOREST"],
+      "name": "Verdante Asteroid",
+      "onlyHere": [],
+      "possible": ["Chlorine Gas Vent"],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Oasisse Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A desolate location with a cache of life-sustaining water trapped beneath the surface.\n\nA wide underground desert will pose temperature threats and strain the resources of a colony on Oasisse. However, surviving the challenge should present great industrial opportunities.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaOasis",
+      "kinds": ["FOREST"],
+      "name": "Oasisse Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 10.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Oceania Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A location with vast quantities of unpotable salt water.\n\nOceania is quite stable and resource rich, but the majority of the area is covered in a saltwater ocean. Careful expansion and resource usage should lead to a successful colony.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fertilizer",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaOceania",
+      "kinds": ["WATER"],
+      "name": "Oceania Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Terra Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A promising location with a balanced variety of resources.\n\nTerra meets all the requirements for Duplicant life and holds no surprises. It's an ideal location for a first attempt at establishing a colony.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "expansion1::worlds/VanillaSandstoneDefault",
+      "kinds": ["TERRA"],
+      "name": "Terra Asteroid",
+      "onlyHere": [],
+      "possible": ["Chlorine Gas Vent", "Locker"],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [0.0, 0.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Rime Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A frigid location marked by inhospitably low temperatures throughout.\n\nRime's low temperatures will make finding water and establishing farms or ranches problematic. However, the wide spectrum of minerals and cool environment could lead to thriving industry.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Liquid Chlorine",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Solid Crude Oil",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaSandstoneFrozen",
+      "kinds": ["TUNDRA"],
+      "name": "Rime Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Volcano",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Squelchy Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A large, polluted swamp world.\n\nSquelchy Asteroids are a great mass of frozen slush and wasteland. With a short distance to the surface, inter-world travel can be achieved quickly.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fertilizer",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Mud",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Salt Slush Geyser",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter",
+        "Thimble Reed"
+      ],
+      "id": "expansion1::worlds/VanillaSwampDefault",
+      "kinds": ["SWAMP"],
+      "name": "Squelchy Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Aluminum Volcano",
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Cobalt Volcano",
+        "Copper Volcano",
+        "Gold Volcano",
+        "Hot Polluted Oxygen Vent",
+        "Hydrogen Vent",
+        "Infectious Polluted Oxygen Vent",
+        "Iron Volcano",
+        "Liquid Sulfur Geyser",
+        "Locker",
+        "Minor Volcano",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Steam Vent",
+        "Water Geyser"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": 4.0,
+          "min": 2.0,
+          "name": "Radioactive Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Volcanea Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 125.0,
+      "description": "A location rife with molten lava pockets and intense heat.\n\nVolcanea would be perfect if it wasn't for the volcanoes. Digging carefully and managing the temperatures in our colony will be essential to success.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Carbon Dioxide",
+        "Solid Chlorine",
+        "Sulfur",
+        "Uranium Ore",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Supply Teleporter Input",
+        "Supply Teleporter Output",
+        "Teleporter Receiver",
+        "Teleporter Transmitter"
+      ],
+      "id": "expansion1::worlds/VanillaVolcanic",
+      "kinds": ["MAGMA"],
+      "name": "Volcanea Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [240.0, 380.0],
+      "start": true,
+      "sunlight": 40000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Wasteland Biome"
+        }
+      ],
+      "clusters": ["Relica Minor Cluster", "Marinea Minor Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 187.5,
+      "description": "A mildly frozen world with an oily core.\n\nWhile Oily Sandy Swamp Asteroids are largely swampy, they also contain a great deal of wasteland.",
+      "elements": [
+        "Carbon Dioxide",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fertilizer",
+        "Fossil",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Mud",
+        "Obsidian",
+        "Oxygen",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Snow",
+        "Sulfur",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Liquid Sulfur Geyser",
+        "Oil Reservoir",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/WarpOilySandySwamp",
+      "kinds": ["SWAMP", "OILY"],
+      "name": "Oily Sandy Swamp Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Hydrogen Vent",
+        "Minor Volcano",
+        "Natural Gas Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Swampy Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Terrania Cluster"],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 187.5,
+      "description": "A partially frozen world with an oily core.\n\nWhile Oily Swamp Asteroids are largely swampy, they also contain a great deal of rust.",
+      "elements": [
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Dirt",
+        "Fertilizer",
+        "Fossil",
+        "Granite",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Mud",
+        "Obsidian",
+        "Oxygen",
+        "Phosphorite",
+        "Polluted Dirt",
+        "Polluted Ice",
+        "Polluted Mud",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Rust",
+        "Sedimentary Rock",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Liquid Sulfur Geyser",
+        "Oil Reservoir",
+        "Supply Teleporter Input",
+        "Supply Teleporter Output"
+      ],
+      "id": "expansion1::worlds/WarpOilySwamp",
+      "kinds": ["SWAMP", "OILY"],
+      "name": "Oily Swamp Asteroid",
+      "onlyHere": [],
+      "possible": [
+        "Carbon Dioxide Geyser",
+        "Carbon Dioxide Vent",
+        "Chlorine Gas Vent",
+        "Hydrogen Vent",
+        "Minor Volcano",
+        "Natural Gas Geyser"
+      ],
+      "size": [128.0, 153.0],
+      "start": false,
+      "sunlight": 35000.0,
+      "traits": [1.0, 2.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Aquatic Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": [
+        "Folia Cluster",
+        "Skewed Asteroid",
+        "Moonlet Cluster - The Desolands",
+        "Moonlet Cluster - Flipped",
+        "Moonlet Cluster - Frozen Forest",
+        "Moonlet Cluster - Metallic Swampy",
+        "Moonlet Cluster - Radioactive Ocean",
+        "Terrania Cluster",
+        "Quagmiris Cluster",
+        "Arboria Cluster",
+        "Aridio Cluster",
+        "The Badlands Cluster",
+        "Verdante Cluster",
+        "Oasisse Cluster",
+        "Oceania Cluster",
+        "Terra Cluster",
+        "Rime Cluster",
+        "Squelchy Cluster",
+        "Volcanea Cluster",
+        "Ceres Cluster",
+        "Blasted Ceres Cluster",
+        "Ceres Minor Cluster",
+        "Mini Cluster - Ceres Mantle",
+        "Relica Cluster",
+        "RelicAAAAAAAGHH Cluster",
+        "Relica Minor Cluster",
+        "Marinea Cluster",
+        "Marinea Minor Cluster"
+      ],
+      "content": "Spaced Out!",
+      "cosmicRadiation": 218.75,
+      "description": "A small, water-submerged world.\n\nWater Asteroids possess a variety of liquid resources and are a natural source of Graphite, but Duplicants should come prepared for a swim.",
+      "elements": [
+        "Carbon Dioxide",
+        "Coal",
+        "Granite",
+        "Graphite",
+        "Igneous Rock",
+        "Iron Ore",
+        "Obsidian",
+        "Oxygen",
+        "Vacuum",
+        "Water"
+      ],
+      "guaranteed": ["Locker"],
+      "id": "expansion1::worlds/WaterMoonlet",
+      "kinds": ["WATER"],
+      "name": "Water Asteroid",
+      "onlyHere": ["Graphite", "Water"],
+      "possible": [
+        "Arbor Tree",
+        "Cool Slush Geyser",
+        "Polluted Water Vent",
+        "Salt Water Geyser",
+        "Water Geyser"
+      ],
+      "size": [80.0, 174.0],
+      "start": false,
+      "sunlight": 60000.0,
+      "traits": [0.0, 1.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Barren Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["The Badlands"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A barren location with an overabundance of mineral resources.\n\nThe rocky terrain of The Badlands poses no immediate threats, but sparse resource availability will make expansion and technological progress challenging.",
+      "elements": [
+        "Algae",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Regolith",
+        "Rust",
+        "Sand",
+        "Sandstone",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [],
+      "id": "worlds/Badlands",
+      "kinds": [],
+      "name": "The Badlands",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Arboria"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A location with a natural abundance of trees.\n\nColonizing Arboria will require careful planning right from the start. Because of its lack of metals, finding biological solutions to problems is a must.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Coal",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [],
+      "id": "worlds/ForestDefault",
+      "kinds": [],
+      "name": "Arboria",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Aridio"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A location with oppressively hot temperatures.\n\nTemperatures on Aridio are much higher than expected. While resources are abundant, maintaining food and infrastructure could be difficult as our colony warms.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Slime",
+        "Sulfur",
+        "Vacuum"
+      ],
+      "guaranteed": [],
+      "id": "worlds/ForestHot",
+      "kinds": [],
+      "name": "Aridio",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Verdante"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A lush location rich in wildlife and life-sustaining resources.\n\nEstablishing a foothold on Verdante will be challenging due to reduced food and oxygen options. However, abundant biological and mineral resources should afford excellent long-term growth.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sedimentary Rock",
+        "Slime",
+        "Vacuum"
+      ],
+      "guaranteed": [],
+      "id": "worlds/ForestLush",
+      "kinds": [],
+      "name": "Verdante",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        }
+      ],
+      "clusters": ["Oasisse"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A desolate location with a cache of life-sustaining water trapped beneath the surface.\n\nA wide underground desert will pose temperature threats and strain the resources of a colony on Oasisse. However, surviving the challenge should present great industrial opportunities.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Vacuum"
+      ],
+      "guaranteed": [],
+      "id": "worlds/Oasis",
+      "kinds": [],
+      "name": "Oasisse",
+      "onlyHere": [],
+      "possible": [
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 10.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 4.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Oceania"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A location with vast quantities of undrinkable salt water.\n\nOceania is quite stable and resource rich, but the majority of the area is covered in a saltwater ocean. Careful expansion and resource usage should lead to a successful colony.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [],
+      "id": "worlds/Oceania",
+      "kinds": [],
+      "name": "Oceania",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Terra"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A promising location with a balanced variety of resources.\n\nTerra meets all the requirements for Duplicant life and holds no surprises. It's an ideal location for a first attempt at establishing a colony.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "worlds/SandstoneDefault",
+      "kinds": [],
+      "name": "Terra",
+      "onlyHere": [],
+      "possible": ["Chlorine Gas Vent", "Locker"],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [0.0, 0.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Forest Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Rust Biome"
+        },
+        {
+          "max": null,
+          "min": 3.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Rime"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A frigid location marked by inhospitably low temperatures throughout.\n\nRime's low temperatures will make finding water and establishing farms or ranches problematic. However, the wide spectrum of minerals and cool environment could lead to thriving industry.",
+      "elements": [
+        "Algae",
+        "Aluminum Ore",
+        "Bleach Stone",
+        "Brine",
+        "Brine Ice",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Rust",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Solid Crude Oil",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [],
+      "id": "worlds/SandstoneFrozen",
+      "kinds": [],
+      "name": "Rime",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Volcano",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Skewed Asteroid"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A tilted world, at once strange and...strangely familiar. Its singular terrain is consistent across all universes.\n\nThis resistance to the fluidity of temporal shifts has the cosmos buzzing, as individual colonies compare notes on successes, failures and the bizarre redistribution of resources.\n\nReleased for Klei Fest 2023.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [
+        "Anti Entropy Thermo-Nullifier",
+        "Cool Slush Geyser",
+        "Cool Steam Vent",
+        "Copper Volcano",
+        "Dusk Cap",
+        "Gold Volcano",
+        "Hydrogen Vent",
+        "Iron Volcano",
+        "Locker",
+        "Mealwood Seed",
+        "Morb",
+        "Natural Gas Geyser",
+        "Neural Vacillator",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Polluted Water Vent",
+        "Puft",
+        "Salt Water Geyser",
+        "Shine Bug",
+        "Thimble Reed",
+        "Volcano",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "id": "worlds/StrangeAsteroidKleiFest2023",
+      "kinds": [],
+      "name": "Skewed Asteroid",
+      "onlyHere": [],
+      "possible": [],
+      "size": [380.0, 240.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [0.0, 0.0]
+    },
+    {
+      "biomes": [
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Jungle Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Magma Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Marsh Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Ocean Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Oily Biome"
+        },
+        {
+          "max": null,
+          "min": 2.0,
+          "name": "Sandstone Biome"
+        },
+        {
+          "max": null,
+          "min": 0.0,
+          "name": "Space Biome"
+        },
+        {
+          "max": null,
+          "min": 5.0,
+          "name": "Tundra Biome"
+        }
+      ],
+      "clusters": ["Volcanea"],
+      "content": "Base game",
+      "cosmicRadiation": 250.0,
+      "description": "A location rife with molten lava pockets and intense heat.\n\nVolcanea would be perfect if it wasn't for the volcanoes. Digging carefully and managing the temperatures in our colony will be essential to success.",
+      "elements": [
+        "Algae",
+        "Bleach Stone",
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Clay",
+        "Coal",
+        "Copper Ore",
+        "Crude Oil",
+        "Dirt",
+        "Fossil",
+        "Gold Amalgam",
+        "Granite",
+        "Hydrogen Gas",
+        "Ice",
+        "Igneous Rock",
+        "Iron Ore",
+        "Lead",
+        "Mafic Rock",
+        "Magma",
+        "Neutronium",
+        "Obsidian",
+        "Oxygen",
+        "Oxylite",
+        "Phosphorite",
+        "Polluted Ice",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Regolith",
+        "Salt",
+        "Salt Water",
+        "Sand",
+        "Sandstone",
+        "Sedimentary Rock",
+        "Slime",
+        "Snow",
+        "Vacuum",
+        "Wolframite"
+      ],
+      "guaranteed": [],
+      "id": "worlds/Volcanic",
+      "kinds": ["MAGMA"],
+      "name": "Volcanea",
+      "onlyHere": [],
+      "possible": [
+        "Anti Entropy Thermo-Nullifier",
+        "Chlorine Gas Vent",
+        "Cool Steam Vent",
+        "Dusk Cap",
+        "Locker",
+        "Natural Gas Geyser",
+        "Oil Reservoir",
+        "Pincha Pepperplant",
+        "Salt Water Geyser",
+        "Thimble Reed",
+        "Waterweed",
+        "Waterweed Seed"
+      ],
+      "size": [256.0, 384.0],
+      "start": true,
+      "sunlight": 80000.0,
+      "traits": [2.0, 4.0]
+    }
+  ]
+}

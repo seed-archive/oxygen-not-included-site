@@ -1,5 +1,6 @@
 # Docs
 
+- [worlds.md](worlds.md) — the asteroids guide: each kind of asteroid, its biomes, traits and finds.
 - [crafting.md](crafting.md) — the Database's recipes, buildings and elements: the data, the pages, the limits.
 - [geysers.md](geysers.md) — the Database's geyser table: its data, columns and names.
 - [map.md](map.md) — the map: its address, data, what a cell and a place show, the limits.
