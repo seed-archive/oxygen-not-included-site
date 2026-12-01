@@ -20,6 +20,14 @@ export const MEALWOOD_DIRT = 10;
 // Generators burning a geyser's gas: kg/s for 800 W.
 export const GAS_GENERATOR = { burn: 0.09, watts: 800 };
 export const HYDROGEN_GENERATOR = { burn: 0.1, watts: 800 };
+// Demolior, the Prehistoric Planet Pack's impactor: cycles until impact by the
+// Demolior difficulty setting (default 200, from 500 to 100), 10 on the
+// shattered Prehistoric asteroid; its health, and what an Intracosmic
+// Blastshot takes off it.
+export const DEMOLIOR_CYCLES = { easiest: 500, default: 200, hardest: 100 };
+export const DEMOLIOR_SHATTERED_CYCLES = 10;
+export const DEMOLIOR_HEALTH = 1000;
+export const BLASTSHOT_DAMAGE = 10;
 
 const n = (v: number) => v.toLocaleString("en", { maximumFractionDigits: 2 });
 
@@ -43,4 +51,11 @@ export const TEXT_VALUES: Record<string, string> = {
   hydrogenBurn: n(HYDROGEN_GENERATOR.burn),
   hydrogenWatts: n(HYDROGEN_GENERATOR.watts),
   cycleSeconds: n(CYCLE_SECONDS),
+  demoliorCycles: n(DEMOLIOR_CYCLES.default),
+  demoliorCyclesEasiest: n(DEMOLIOR_CYCLES.easiest),
+  demoliorCyclesHardest: n(DEMOLIOR_CYCLES.hardest),
+  demoliorShatteredCycles: n(DEMOLIOR_SHATTERED_CYCLES),
+  demoliorHealth: n(DEMOLIOR_HEALTH),
+  blastshotDamage: n(BLASTSHOT_DAMAGE),
+  demoliorBlastshots: n(DEMOLIOR_HEALTH / BLASTSHOT_DAMAGE),
 };

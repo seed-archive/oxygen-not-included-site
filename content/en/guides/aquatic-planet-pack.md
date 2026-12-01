@@ -2,6 +2,10 @@
 
 **What does the Aquatic Planet Pack add?** Plants and critters that live under water, resources you dive deep to reach, and a new survivor, on its own ocean asteroid, Marinea, or mixed into the clusters you already play.
 
+## Minnow, the survivor
+
+Marinea is flooded, and one member of an earlier party is still alive on it: Minnow. She joins your colony once you prove it is worth joining, with three deliveries: Pearls to her in the Reef biome, Sushi in the Kelp Forest biome and Caviar in the Abyss biome. The reward is a Duplicant who goes long stretches without oxygen, the one you want in the deep water.
+
 ## Where you meet it
 
 You can start on Marinea, in the base game or in Spaced Out!. Or keep your usual start and mix the pack in: its asteroid in place of one of a cluster's, or its biomes into your own worlds.

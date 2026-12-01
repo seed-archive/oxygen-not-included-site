@@ -7,6 +7,7 @@ import {
   PACK_IDS,
 } from "@/lib/crafting";
 import { MENU } from "@/lib/menu";
+import { BLASTSHOT_DAMAGE, DEMOLIOR_HEALTH } from "@/lib/oni/constants";
 import { packById, PACKS } from "@/lib/oni/packs";
 
 const [SPACED_OUT, , BIONIC, , AQUATIC] = PACK_IDS;
@@ -58,5 +59,13 @@ describe("the packs' guides", () => {
     const page = await readPage("guides", href.split("/").pop()!, "en");
     expect(page.html.startsWith("<p><strong>")).toBe(true);
     expect(page.fact.length > 0).toBe(true);
+    // Every number of the text is filled from the game's values.
+    expect(page.html).not.toContain("{{");
+  });
+
+  it("counts the Blastshot hits Demolior takes from its health", async () => {
+    const page = await readPage("guides", "prehistoric-planet-pack", "en");
+    const hits = DEMOLIOR_HEALTH / BLASTSHOT_DAMAGE;
+    expect(page.html).toContain(`${hits} hits`);
   });
 });
