@@ -1,0 +1,2156 @@
+{
+  "plants": [
+    {
+      "atmospheres": [
+        "Carbon Dioxide",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Oxygen",
+        "Water"
+      ],
+      "biomes": ["Kelp Forest Biome", "Marsh Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -25.0,
+        "warningHigh": 37.0,
+        "warningLow": 22.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 2.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Reed Fiber"
+          }
+        ]
+      },
+      "description": null,
+      "fertilizer": [],
+      "id": "BasicFabricPlant",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 160.0
+        }
+      ],
+      "light": null,
+      "name": "Thimble Reed",
+      "pressure": -3.4028235e38,
+      "seed": "BasicFabricMaterialPlantSeed",
+      "worlds": [
+        "Aridio",
+        "Aridio Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Marshy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Barren Biome", "Forest Biome", "Sandstone Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -55.0,
+        "warningHigh": 30.0,
+        "warningLow": 10.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 3.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Meal Lice"
+          }
+        ]
+      },
+      "description": "Mealwoods produce Meal Lice, an oddly wriggly grain that can be harvested for Food.",
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 10.0
+        }
+      ],
+      "id": "BasicSingleHarvestPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Mealwood",
+      "pressure": 0.15,
+      "seed": "Mealwood Seed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Ceres Minor",
+        "Flipped Asteroid",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide"],
+      "biomes": ["Rust Biome"],
+      "celsius": {
+        "lethalHigh": 50.0,
+        "lethalLow": -75.0,
+        "warningHigh": 0.0,
+        "warningLow": -25.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 21.0,
+        "products": [
+          {
+            "count": 12,
+            "item": "Nosh Bean"
+          }
+        ]
+      },
+      "description": null,
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 5.0
+        }
+      ],
+      "id": "BeanPlant",
+      "irrigation": [
+        {
+          "item": "Ethanol",
+          "kg": 20.0
+        }
+      ],
+      "light": null,
+      "name": "Nosh Sprout",
+      "pressure": 0.025,
+      "seed": "Nosh Bean",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Folia Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oily Swamp Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Rusty Oil Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "Verdante",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide"],
+      "biomes": ["Ice Cave Biome"],
+      "celsius": {
+        "lethalHigh": 0.0,
+        "lethalLow": -80.0,
+        "warningHigh": 0.0,
+        "warningLow": -80.0
+      },
+      "content": "The Frosty Planet Pack",
+      "crop": {
+        "cycles": 2.0,
+        "products": [
+          {
+            "count": 36,
+            "item": "Oxylite"
+          }
+        ]
+      },
+      "description": null,
+      "fertilizer": [
+        {
+          "item": "Ice",
+          "kg": 20.0
+        }
+      ],
+      "id": "BlueGrass",
+      "irrigation": [],
+      "light": null,
+      "name": "Alveo Vera",
+      "pressure": 0,
+      "seed": "BlueGrassSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Mantle Asteroid",
+        "Ceres Minor"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Squid Ink",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Abyss Biome"],
+      "celsius": {
+        "lethalHigh": 110.0,
+        "lethalLow": 20.0,
+        "warningHigh": 80.0,
+        "warningLow": 40.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": null,
+      "description": "Bulblooms emit a bioluminescent Light that enhances Decor.",
+      "fertilizer": [],
+      "id": "Bulbloom",
+      "irrigation": [],
+      "light": null,
+      "name": "Bulbloom",
+      "pressure": -3.4028235e38,
+      "seed": "BulbloomSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": [
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Polluted Oxygen",
+        "Oxygen"
+      ],
+      "biomes": ["Garden Biome"],
+      "celsius": {
+        "lethalHigh": 80.0,
+        "lethalLow": -40.0,
+        "warningHigh": 45.0,
+        "warningLow": 10.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": {
+        "cycles": 5.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Mimika"
+          }
+        ]
+      },
+      "description": "Mimika Buds are self-harvesting plants that produce airborne Mimikas.\n\nMimikas boost growth for nearby Plants before hardening into Mimillet.",
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 10.0
+        }
+      ],
+      "id": "ButterflyPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Mimika Bud",
+      "pressure": 0.15,
+      "seed": "Mimillet",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Oily Biome"],
+      "celsius": {
+        "lethalHigh": 126.9,
+        "lethalLow": -73.1,
+        "warningHigh": 100.0,
+        "warningLow": 0.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Joyas are Decorative Plants that are colloquially said to make gardeners \"jump for joy\".",
+      "fertilizer": [],
+      "id": "CactusPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Jumping Joya",
+      "pressure": -3.4028235e38,
+      "seed": "CactusPlantSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Cool Pool Biome"],
+      "celsius": {
+        "lethalHigh": -4.0,
+        "lethalLow": -155.0,
+        "warningHigh": -14.0,
+        "warningLow": -55.0
+      },
+      "content": "The Frosty Planet Pack",
+      "crop": {
+        "cycles": 9.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Plume Squash"
+          }
+        ]
+      },
+      "description": "Plume Squashes are sweet, nutrient-rich tubers that can be harvested for Food.",
+      "fertilizer": [],
+      "id": "CarrotPlant",
+      "irrigation": [
+        {
+          "item": "Ethanol",
+          "kg": 15.0
+        }
+      ],
+      "light": null,
+      "name": "Plume Squash Plant",
+      "pressure": 0.15,
+      "seed": "CarrotPlantSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Mantle Asteroid",
+        "Ceres Minor"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Reef Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": 0.0,
+        "warningHigh": 45.0,
+        "warningLow": 25.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 8.0,
+        "products": [
+          {
+            "count": 50,
+            "item": "Pearl"
+          }
+        ]
+      },
+      "description": "Clampums are aquatic bivalves that transform Sand into Pearl.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
+      "fertilizer": [
+        {
+          "item": "Sand",
+          "kg": 35.0
+        }
+      ],
+      "id": "Clam",
+      "irrigation": [],
+      "light": null,
+      "name": "Clampum",
+      "pressure": -3.4028235e38,
+      "seed": "ClamSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": [],
+      "biomes": [
+        "Feather Biome",
+        "Radioactive Biome",
+        "Regolith Biome",
+        "Rust Biome",
+        "Tundra Biome"
+      ],
+      "celsius": {
+        "lethalHigh": 190.0,
+        "lethalLow": -90.0,
+        "warningHigh": 95.0,
+        "warningLow": -60.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Wheezeworts can be planted in Planter Boxes, Farm Tiles or Hydroponic Farms, and absorb Heat by respiring through their porous outer membranes.",
+      "fertilizer": [
+        {
+          "item": "Phosphorite",
+          "kg": 4.0
+        }
+      ],
+      "id": "ColdBreather",
+      "irrigation": [],
+      "light": null,
+      "name": "Wheezewort",
+      "pressure": null,
+      "seed": "ColdBreatherSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Mantle Asteroid",
+        "Ceres Minor",
+        "Flipped Asteroid",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Regolith Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rime",
+        "Rime Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Sweet Ceres Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "Tundra Asteroid",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Tundra Biome"],
+      "celsius": {
+        "lethalHigh": 85.0,
+        "lethalLow": -155.0,
+        "warningHigh": 5.0,
+        "warningLow": -55.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 18.0,
+        "products": [
+          {
+            "count": 18,
+            "item": "Sleet Wheat Grain"
+          }
+        ]
+      },
+      "description": "Sleet Wheat produces Sleet Wheat Grain, a chilly grain that can be processed into Food.",
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 5.0
+        }
+      ],
+      "id": "ColdWheat",
+      "irrigation": [
+        {
+          "item": "Water",
+          "kg": 20.0
+        }
+      ],
+      "light": null,
+      "name": "Sleet Wheat",
+      "pressure": 0.15,
+      "seed": "Sleet Wheat Grain",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Minor",
+        "Flipped Asteroid",
+        "Folia Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Sweet Ceres Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "Tundra Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Radioactive Biome"],
+      "celsius": {
+        "lethalHigh": 9.9,
+        "lethalLow": -100.1,
+        "warningHigh": -0.1,
+        "warningLow": -90.1
+      },
+      "content": "Spaced Out!",
+      "crop": {
+        "cycles": 30.0,
+        "products": [
+          {
+            "count": 10,
+            "item": "Plant Meat"
+          }
+        ]
+      },
+      "description": "Critter Traps are carnivorous plants that consume small-to-medium-sized critters and release Hydrogen Gas as waste.",
+      "fertilizer": [],
+      "id": "CritterTrapPlant",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 10.0
+        }
+      ],
+      "light": null,
+      "name": "Saturn Critter Trap",
+      "pressure": -3.4028235e38,
+      "seed": "CritterTrapPlantSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rime Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Wasteland Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": 15.0,
+        "warningHigh": 50.0,
+        "warningLow": 20.0
+      },
+      "content": "Spaced Out!",
+      "crop": null,
+      "description": "Bliss Bursts release an explosion of Decor into otherwise dull environments.",
+      "fertilizer": [],
+      "id": "Cylindrica",
+      "irrigation": [],
+      "light": null,
+      "name": "Bliss Burst",
+      "pressure": 0.15,
+      "seed": "CylindricaSeed",
+      "worlds": [
+        "Aridio Asteroid",
+        "Ceres Minor",
+        "Flipped Asteroid",
+        "Folia Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Oasisse Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Terra Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands Asteroid",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Feather Biome"],
+      "celsius": {
+        "lethalHigh": 35.0,
+        "lethalLow": -55.0,
+        "warningHigh": 5.0,
+        "warningLow": -35.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": {
+        "cycles": 2.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Dewdrip"
+          }
+        ]
+      },
+      "description": "Dew Drippers produce Dewdrips that can be crushed into Brackene.",
+      "fertilizer": [
+        {
+          "item": "Brine Ice",
+          "kg": 10.0
+        }
+      ],
+      "id": "DewDripperPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Dew Dripper",
+      "pressure": 0.25,
+      "seed": "DewDripperPlantSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Beach Biome"],
+      "celsius": {
+        "lethalHigh": 56.0,
+        "lethalLow": 16.0,
+        "warningHigh": 54.0,
+        "warningLow": 24.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 10.0,
+        "products": [
+          {
+            "count": 700,
+            "item": "Gum Wood"
+          }
+        ]
+      },
+      "description": "Gum Palms can be harvested for Gum Wood, which can be processed into Latex at the Plant Pulverizer.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
+      "fertilizer": [
+        {
+          "item": "Sulfur",
+          "kg": 20.0
+        }
+      ],
+      "id": "DewPalm",
+      "irrigation": [],
+      "light": null,
+      "name": "Gum Palm",
+      "pressure": 0.15,
+      "seed": "DewPalmSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Chlorine Gas"],
+      "biomes": ["Feather Biome"],
+      "celsius": {
+        "lethalHigh": 35.0,
+        "lethalLow": -55.0,
+        "warningHigh": 15.0,
+        "warningLow": -45.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": {
+        "cycles": 9.0,
+        "products": [
+          {
+            "count": 36,
+            "item": "Megafrond Grain"
+          }
+        ]
+      },
+      "description": "Megafronds produce Megafrond Grain, an ancient grain that can be processed into Food.",
+      "fertilizer": [],
+      "id": "Dinofern",
+      "irrigation": [],
+      "light": null,
+      "name": "Megafrond",
+      "pressure": 0.5,
+      "seed": "DinofernSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Reef Biome"],
+      "celsius": {
+        "lethalHigh": 38.0,
+        "lethalLow": 22.0,
+        "warningHigh": 42.0,
+        "warningLow": 26.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": null,
+      "description": "Petta Poufs are Decorative aquatic Plants.\n\nThe gentle touch of their blooms soothes passing Duplicants' nerves.",
+      "fertilizer": [],
+      "id": "FilamentPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Petta Pouf",
+      "pressure": -3.4028235e38,
+      "seed": "FilamentPlantSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Oxygen"],
+      "biomes": [],
+      "celsius": {
+        "lethalHigh": 170.0,
+        "lethalLow": -20.0,
+        "warningHigh": 110.0,
+        "warningLow": 20.0
+      },
+      "content": "Spaced Out!",
+      "crop": {
+        "cycles": 10.0,
+        "products": [
+          {
+            "count": 350,
+            "item": "Water"
+          }
+        ]
+      },
+      "description": "Hydrocacti act as natural Water filters when given access to Sand.",
+      "fertilizer": [
+        {
+          "item": "Sand",
+          "kg": 5.0
+        }
+      ],
+      "id": "FilterPlant",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 65.0
+        }
+      ],
+      "light": null,
+      "name": "Hydrocactus",
+      "pressure": 0.025,
+      "seed": "FilterPlantSeed",
+      "worlds": []
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Wetlands Biome"],
+      "celsius": {
+        "lethalHigh": 75.0,
+        "lethalLow": 0.0,
+        "warningHigh": 55.0,
+        "warningLow": 10.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": {
+        "cycles": 12.0,
+        "products": [
+          {
+            "count": 264,
+            "item": "Amber"
+          }
+        ]
+      },
+      "description": "Lura plants are carnivorous plants that trap flying critters, such as Gnits.\n\nTheir digestive processes produce harvestable Amber.",
+      "fertilizer": [],
+      "id": "FlyTrapPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Lura Plant",
+      "pressure": 0.15,
+      "seed": "FlyTrapPlantSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Barren Biome", "Forest Biome"],
+      "celsius": {
+        "lethalHigh": 175.0,
+        "lethalLow": -15.0,
+        "warningHigh": 40.0,
+        "warningLow": 15.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 4.5,
+        "products": [
+          {
+            "count": 300,
+            "item": "Wood"
+          }
+        ]
+      },
+      "description": null,
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 10.0
+        }
+      ],
+      "id": "ForestTree",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 70.0
+        }
+      ],
+      "light": null,
+      "name": "Arbor Tree",
+      "pressure": 0.15,
+      "seed": "ForestTreeSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Ceres Minor",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Verdante",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Garden Biome"],
+      "celsius": {
+        "lethalHigh": 50.0,
+        "lethalLow": -10.0,
+        "warningHigh": 40.0,
+        "warningLow": -5.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": null,
+      "description": "Ring Rosebushes are Decorative Plants that add a touch of whimsy wherever they are planted.",
+      "fertilizer": [],
+      "id": "GardenDecorPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Ring Rosebush",
+      "pressure": -3.4028235e38,
+      "seed": "GardenDecorPlantSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Garden Biome"],
+      "celsius": {
+        "lethalHigh": 50.0,
+        "lethalLow": -10.0,
+        "warningHigh": 40.0,
+        "warningLow": -5.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": {
+        "cycles": 3.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Sweatcorn"
+          }
+        ]
+      },
+      "description": "Sweatcorn Stalks produce Sweatcorn, a crisp vegetable that can be harvested for Food.",
+      "fertilizer": [
+        {
+          "item": "Peat",
+          "kg": 10.0
+        }
+      ],
+      "id": "GardenFoodPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Sweatcorn Stalk",
+      "pressure": 0.15,
+      "seed": "GardenFoodPlantSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Moo Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": -55.0,
+        "warningHigh": 75.0,
+        "warningLow": -273.2
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 4.0,
+        "products": [
+          {
+            "count": 400,
+            "item": "Plant Husk"
+          }
+        ]
+      },
+      "description": "Gas Grass is an alien lifeform tentatively categorized as a \"plant.\"\n\nIt can be harvested for Plant Husk or eaten as-is by Moos.",
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 25.0
+        }
+      ],
+      "id": "GasGrass",
+      "irrigation": [
+        {
+          "item": "Liquid Chlorine",
+          "kg": 0.5
+        }
+      ],
+      "light": "light",
+      "name": "Gas Grass",
+      "pressure": -3.4028235e38,
+      "seed": "GasGrassSeed",
+      "worlds": ["Moo Asteroid"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Ice Cave Biome"],
+      "celsius": {
+        "lethalHigh": -4.0,
+        "lethalLow": -155.0,
+        "warningHigh": -14.0,
+        "warningLow": -55.0
+      },
+      "content": "The Frosty Planet Pack",
+      "crop": {
+        "cycles": 3.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Pikeapple"
+          }
+        ]
+      },
+      "description": "Pikeapple bushes produce Pikeapple, a useful yet almost unbearably fragrant Food.",
+      "fertilizer": [
+        {
+          "item": "Phosphorite",
+          "kg": 5.0
+        }
+      ],
+      "id": "HardSkinBerryPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Pikeapple Bush",
+      "pressure": 0.15,
+      "seed": "HardSkinBerryPlantSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Mantle Asteroid",
+        "Ceres Minor"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Polluted Oxygen",
+        "Hydrogen Gas",
+        "Oxygen"
+      ],
+      "biomes": ["Ice Cave Biome", "Nectar Biome"],
+      "celsius": {
+        "lethalHigh": 45.0,
+        "lethalLow": -100.0,
+        "warningHigh": 5.0,
+        "warningLow": -70.0
+      },
+      "content": "The Frosty Planet Pack",
+      "crop": null,
+      "description": "Idyllas are Decorative Plants with soft, pompom-shaped blossoms.\n\nGazing dreamily at them has a positive effect on Morale.",
+      "fertilizer": [],
+      "id": "IceFlower",
+      "irrigation": [],
+      "light": null,
+      "name": "Idylla Flower",
+      "pressure": 0.15,
+      "seed": "IceFlowerSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Mantle Asteroid",
+        "Ceres Minor",
+        "Sweet Ceres Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Polluted Brine",
+        "Resin",
+        "Phyto Oil",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Wetlands Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": -20.0,
+        "warningHigh": 85.0,
+        "warningLow": -10.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": {
+        "cycles": 5.0,
+        "products": [
+          {
+            "count": 50,
+            "item": "Seakomb Leaf"
+          }
+        ]
+      },
+      "description": "Seakombs consume Polluted Dirt.\n\nTheir leaves can be processed to extract Phyto Oil.",
+      "fertilizer": [
+        {
+          "item": "Polluted Dirt",
+          "kg": 10.0
+        }
+      ],
+      "id": "KelpPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Seakomb",
+      "pressure": -3.4028235e38,
+      "seed": "KelpPlantSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": [
+        "Carbon Dioxide",
+        "Chlorine Gas",
+        "Polluted Oxygen",
+        "Hydrogen Gas",
+        "Oxygen"
+      ],
+      "biomes": ["Barren Biome", "Forest Biome", "Jungle Biome"],
+      "celsius": {
+        "lethalHigh": 99.9,
+        "lethalLow": 14.9,
+        "warningHigh": 50.0,
+        "warningLow": 20.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Mirth Leaves sport a calm green hue known for alleviating Stress and improving Morale.",
+      "fertilizer": [],
+      "id": "LeafyPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Mirth Leaf",
+      "pressure": 0.15,
+      "seed": "LeafyPlantSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Ceres Minor",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Marshy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terra Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide"],
+      "biomes": ["Marsh Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -45.0,
+        "warningHigh": 35.0,
+        "warningLow": 5.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 7.5,
+        "products": [
+          {
+            "count": 1,
+            "item": "Mushroom"
+          }
+        ]
+      },
+      "description": "Dusk Caps produce Mushrooms, fungal growths that can be harvested for Food.",
+      "fertilizer": [
+        {
+          "item": "Slime",
+          "kg": 4.0
+        }
+      ],
+      "id": "MushroomPlant",
+      "irrigation": [],
+      "light": "dark",
+      "name": "Dusk Cap",
+      "pressure": 0.15,
+      "seed": "Fungal Spore",
+      "worlds": [
+        "Aridio",
+        "Aridio Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marshy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Reef Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": -20.0,
+        "warningHigh": 45.0,
+        "warningLow": 25.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": null,
+      "description": "Flue Corals are aquatic organisms that use Light to produce Oxygen.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
+      "fertilizer": [
+        {
+          "item": "Lime",
+          "kg": 5.0
+        }
+      ],
+      "id": "OxyCoral",
+      "irrigation": [
+        {
+          "item": "Salt Water",
+          "kg": 20.0
+        }
+      ],
+      "light": null,
+      "name": "Flue Coral",
+      "pressure": -3.4028235e38,
+      "seed": "OxyCoralSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide"],
+      "biomes": ["Barren Biome", "Forest Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": -20.0,
+        "warningHigh": 40.0,
+        "warningLow": 0.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Oxyferns absorb Carbon Dioxide Gas and exude breathable Oxygen.",
+      "fertilizer": [
+        {
+          "item": "Dirt",
+          "kg": 4.0
+        }
+      ],
+      "id": "Oxyfern",
+      "irrigation": [
+        {
+          "item": "Water",
+          "kg": 19.0
+        }
+      ],
+      "light": null,
+      "name": "Oxyfern",
+      "pressure": 0.025,
+      "seed": "OxyfernSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Ceres Minor",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Verdante",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Reef Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": 0.0,
+        "warningHigh": 45.0,
+        "warningLow": 25.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 4.0,
+        "products": [
+          {
+            "count": 80,
+            "item": "Phosphorite"
+          }
+        ]
+      },
+      "description": "Starnacles are aquatic organisms that consume Coquina.\n\n Its Phosphorite build-up can be consumed by Beakons or harvested by Duplicants.",
+      "fertilizer": [
+        {
+          "item": "Coquina",
+          "kg": 20.0
+        }
+      ],
+      "id": "PlanktonCoral",
+      "irrigation": [],
+      "light": null,
+      "name": "Starnacle",
+      "pressure": -3.4028235e38,
+      "seed": "PlanktonCoralSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Sandstone Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -55.0,
+        "warningHigh": 30.0,
+        "warningLow": 10.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Bluff Briars exude pheromones causing critters to view them as especially beautiful.",
+      "fertilizer": [],
+      "id": "PrickleGrass",
+      "irrigation": [],
+      "light": null,
+      "name": "Bluff Briar",
+      "pressure": 0.15,
+      "seed": "PrickleGrassSeed",
+      "worlds": [
+        "Flipped Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Chlorine Gas"],
+      "biomes": ["Rust Biome"],
+      "celsius": {
+        "lethalHigh": 120.0,
+        "lethalLow": -75.0,
+        "warningHigh": 50.0,
+        "warningLow": -25.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 6.0,
+        "products": [
+          {
+            "count": 65,
+            "item": "Salt"
+          }
+        ]
+      },
+      "description": "Dasha Saltvines consume small amounts of Chlorine Gas and form sodium deposits as they grow, producing harvestable Salt.",
+      "fertilizer": [
+        {
+          "item": "Sand",
+          "kg": 7.0
+        }
+      ],
+      "id": "SaltPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Dasha Saltvine",
+      "pressure": 0.025,
+      "seed": "SaltPlantSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Folia Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oily Swamp Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Swamp Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rusty Oil Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "Verdante",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Beach Biome"],
+      "celsius": {
+        "lethalHigh": 45.0,
+        "lethalLow": 0.0,
+        "warningHigh": 40.0,
+        "warningLow": 10.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 4.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Salty Sticks"
+          }
+        ]
+      },
+      "description": "Sodicane produces Salty Sticks, a sodium-rich Food that leaves Duplicants feeling quite parched.",
+      "fertilizer": [
+        {
+          "item": "Salt",
+          "kg": 10.0
+        }
+      ],
+      "id": "SaltySticksPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Sodicane",
+      "pressure": 0.15,
+      "seed": "SaltySticksPlantSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Brine", "Salt Water", "Water"],
+      "biomes": ["Ocean Biome", "Reef Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -25.0,
+        "warningHigh": 65.0,
+        "warningLow": 22.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 12.0,
+        "products": [
+          {
+            "count": 12,
+            "item": "Lettuce"
+          }
+        ]
+      },
+      "description": "Waterweeds thrive in liquid environments and can be harvested for fresh, edible Lettuce.",
+      "fertilizer": [],
+      "id": "SeaLettuce",
+      "irrigation": [
+        {
+          "item": "Salt Water",
+          "kg": 20.0
+        }
+      ],
+      "light": null,
+      "name": "Waterweed",
+      "pressure": -3.4028235e38,
+      "seed": "Waterweed Seed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Irradiated Forest Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Kelp Forest Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -25.0,
+        "warningHigh": 37.0,
+        "warningLow": 22.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 3.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Kelpole"
+          }
+        ]
+      },
+      "description": "Tower Kelp is an aquatic plant that grows in temperate pools.\n\nIt can be harvested for Nori.",
+      "fertilizer": [
+        {
+          "item": "Polluted Dirt",
+          "kg": 40.0
+        }
+      ],
+      "id": "SeaTree",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 30.0
+        }
+      ],
+      "light": null,
+      "name": "Tower Kelp",
+      "pressure": -3.4028235e38,
+      "seed": "SeaTreeSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": [
+        "Carbon Dioxide",
+        "Polluted Oxygen",
+        "Oxygen",
+        "Snow",
+        "Vacuum"
+      ],
+      "biomes": ["Nectar Biome"],
+      "celsius": {
+        "lethalHigh": 20.0,
+        "lethalLow": -100.0,
+        "warningHigh": -15.0,
+        "warningLow": -75.0
+      },
+      "content": "The Frosty Planet Pack",
+      "crop": {
+        "cycles": 0.25,
+        "products": [
+          {
+            "count": 20,
+            "item": "Nectar"
+          }
+        ]
+      },
+      "description": "Bonbon Tree branches synthesize Light to produce Nectar.\n\nBranches can be harvested for Wood.\n\nBonbon Trees can shed most environmental debris, and rarely become entombed.",
+      "fertilizer": [
+        {
+          "item": "Snow",
+          "kg": 100.0
+        }
+      ],
+      "id": "SpaceTree",
+      "irrigation": [],
+      "light": null,
+      "name": "Bonbon Tree",
+      "pressure": -3.4028235e38,
+      "seed": "SpaceTreeSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Minor",
+        "Sweet Ceres Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [],
+      "biomes": ["Jungle Biome", "Ocean Biome"],
+      "celsius": {
+        "lethalHigh": 175.0,
+        "lethalLow": -15.0,
+        "warningHigh": 85.0,
+        "warningLow": 35.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 8.0,
+        "products": [
+          {
+            "count": 4,
+            "item": "Pincha Peppernut"
+          }
+        ]
+      },
+      "description": null,
+      "fertilizer": [
+        {
+          "item": "Phosphorite",
+          "kg": 1.0
+        }
+      ],
+      "id": "SpiceVine",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 35.0
+        }
+      ],
+      "light": null,
+      "name": "Pincha Pepperplant",
+      "pressure": 0.15,
+      "seed": "SpiceVineSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Folia Asteroid",
+        "Irradiated Forest Asteroid",
+        "Marshy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Terra Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": [],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": 0.0,
+        "warningHigh": 50.0,
+        "warningLow": 15.0
+      },
+      "content": "Spaced Out!",
+      "crop": {
+        "cycles": 8.0,
+        "products": [
+          {
+            "count": 8,
+            "item": "Grubfruit"
+          }
+        ]
+      },
+      "description": "A Grubfruit Plant that has flourished after being tended by a Divergent critter.\n\nIt will produce high quality Grubfruits.",
+      "fertilizer": [
+        {
+          "item": "Sulfur",
+          "kg": 10.0
+        }
+      ],
+      "id": "SuperWormPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Grubfruit Plant",
+      "pressure": 0.15,
+      "seed": "WormPlantSeed",
+      "worlds": []
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Swampy Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -55.0,
+        "warningHigh": 30.0,
+        "warningLow": 10.0
+      },
+      "content": "Spaced Out!",
+      "crop": {
+        "cycles": 6.6,
+        "products": [
+          {
+            "count": 1,
+            "item": "Bog Jelly"
+          }
+        ]
+      },
+      "description": "Bog Buckets produce juicy, sweet Bog Jellies for Food.",
+      "fertilizer": [],
+      "id": "SwampHarvestPlant",
+      "irrigation": [
+        {
+          "item": "Polluted Water",
+          "kg": 40.0
+        }
+      ],
+      "light": "dark",
+      "name": "Bog Bucket",
+      "pressure": 0.15,
+      "seed": "SwampHarvestPlantSeed",
+      "worlds": [
+        "Arboria Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Chlorine Gas"],
+      "biomes": ["Jungle Biome"],
+      "celsius": {
+        "lethalHigh": 175.0,
+        "lethalLow": -15.0,
+        "warningHigh": 85.0,
+        "warningLow": 35.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 12.0,
+        "products": [
+          {
+            "count": 2,
+            "item": "Balm Lily Flower"
+          }
+        ]
+      },
+      "description": "Balm Lilies produce Balm Lily Flower, a lovely bloom with medicinal properties.",
+      "fertilizer": [],
+      "id": "SwampLily",
+      "irrigation": [],
+      "light": null,
+      "name": "Balm Lily",
+      "pressure": 0.15,
+      "seed": "SwampLilySeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres Core Asteroid",
+        "Folia Asteroid",
+        "Marshy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Terra Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Radioactive Biome"],
+      "celsius": {
+        "lethalHigh": 9.9,
+        "lethalLow": -100.1,
+        "warningHigh": -0.1,
+        "warningLow": -90.1
+      },
+      "content": "Spaced Out!",
+      "crop": null,
+      "description": "Tranquil Toes improve Decor by giving their surroundings the visual equivalent of a foot rub.",
+      "fertilizer": [],
+      "id": "ToePlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Tranquil Toes",
+      "pressure": 0.15,
+      "seed": "ToePlantSeed",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rime Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Squid Ink",
+        "Polluted Brine",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Abyss Biome"],
+      "celsius": {
+        "lethalHigh": 130.0,
+        "lethalLow": 30.0,
+        "warningHigh": 110.0,
+        "warningLow": 50.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 8.0,
+        "products": [
+          {
+            "count": 200,
+            "item": "Plastic"
+          }
+        ]
+      },
+      "description": "Tublias are aquatic organisms that sprout in Hot liquid environments.\n\nThey can be harvested for Plastic.",
+      "fertilizer": [
+        {
+          "item": "Sulfur",
+          "kg": 20.0
+        }
+      ],
+      "id": "TubeWorm",
+      "irrigation": [
+        {
+          "item": "Polluted Brine",
+          "kg": 30.0
+        },
+        {
+          "item": "Brine",
+          "kg": 30.0
+        }
+      ],
+      "light": null,
+      "name": "Tublia",
+      "pressure": -3.4028235e38,
+      "seed": "TubeWormSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": [
+        "Brine",
+        "Polluted Water",
+        "Squid Ink",
+        "Polluted Brine",
+        "Salt Water"
+      ],
+      "biomes": ["Abyss Biome"],
+      "celsius": {
+        "lethalHigh": 110.0,
+        "lethalLow": 30.0,
+        "warningHigh": 80.0,
+        "warningLow": 40.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": {
+        "cycles": 16.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Pinpoki"
+          }
+        ]
+      },
+      "description": "Pinpokets produce Pinpoki, which can be processed into Uni or Diamond.",
+      "fertilizer": [
+        {
+          "item": "Refined Carbon",
+          "kg": 5.0
+        }
+      ],
+      "id": "UrchinPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Pinpoket",
+      "pressure": -3.4028235e38,
+      "seed": "UrchinPlantSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Garden Biome"],
+      "celsius": {
+        "lethalHigh": 105.0,
+        "lethalLow": 0.0,
+        "warningHigh": 45.0,
+        "warningLow": 25.0
+      },
+      "content": "The Prehistoric Planet Pack",
+      "crop": null,
+      "description": "Ovagro Nodes are trellis plants that spread onto nearby available surfaces.\n\nA single Ovagro Node can support several Ovagro Vines without any increase in its Water requirements.",
+      "fertilizer": [],
+      "id": "VineMother",
+      "irrigation": [
+        {
+          "item": "Water",
+          "kg": 90.0
+        }
+      ],
+      "light": null,
+      "name": "Ovagro Node",
+      "pressure": -3.4028235e38,
+      "seed": "VineMotherSeed",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Beach Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": 15.0,
+        "warningHigh": 50.0,
+        "warningLow": 20.0
+      },
+      "content": "The Aquatic Planet Pack",
+      "crop": null,
+      "description": "Husha Cups are Decorative Plants with a temper-cooling blue hue.\n\nTheir presence provides a Morale-boosting \"cup half-full\" energy.",
+      "fertilizer": [],
+      "id": "WaterCups",
+      "irrigation": [],
+      "light": null,
+      "name": "Husha Cups",
+      "pressure": 0.15,
+      "seed": "WaterCupsSeed",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Swampy Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -55.0,
+        "warningHigh": 30.0,
+        "warningLow": 10.0
+      },
+      "content": "Spaced Out!",
+      "crop": null,
+      "description": "Mellow Mallows heighten Decor and alleviate Stress with their calming color and cradle shape.",
+      "fertilizer": [],
+      "id": "WineCups",
+      "irrigation": [],
+      "light": null,
+      "name": "Mellow Mallow",
+      "pressure": 0.15,
+      "seed": "WineCupsSeed",
+      "worlds": [
+        "Arboria Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Wasteland Biome"],
+      "celsius": {
+        "lethalHigh": 100.0,
+        "lethalLow": 0.0,
+        "warningHigh": 50.0,
+        "warningLow": 15.0
+      },
+      "content": "Spaced Out!",
+      "crop": {
+        "cycles": 4.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Spindly Grubfruit"
+          }
+        ]
+      },
+      "description": "Spindly Grubfruit Plants produce Spindly Grubfruit for Food.\n\nIf it is tended by a Divergent critter, it will produce high quality fruits instead.",
+      "fertilizer": [
+        {
+          "item": "Sulfur",
+          "kg": 10.0
+        }
+      ],
+      "id": "WormPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Spindly Grubfruit Plant",
+      "pressure": 0.15,
+      "seed": "WormPlantSeed",
+      "worlds": [
+        "Aridio Asteroid",
+        "Ceres Minor",
+        "Flipped Asteroid",
+        "Folia Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Oasisse Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Terra Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands Asteroid",
+        "Volcanea Asteroid"
+      ]
+    }
+  ]
+}

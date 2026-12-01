@@ -1,0 +1,49 @@
+import { describe, expect, it } from "vitest";
+
+import { PLANTS } from "@/lib/oni/plants";
+
+const plant = (name: string) => {
+  const found = PLANTS.find((p) => p.name === name);
+  if (!found) {
+    throw new Error(`no plant ${name}`);
+  }
+  return found;
+};
+
+// The plants table, from the game's files and code the Oxygen Not Included
+// generator reads.
+describe("the plants table", () => {
+  it("gives a plant's temperatures in °C", () => {
+    // ExtendEntityToBasicPlant defaults, Mealwood's config: 283.15 K to 303.15 K,
+    // lethal at 218.15 K and 398.15 K.
+    expect(plant("Mealwood").celsius).toEqual({
+      lethalLow: -55,
+      warningLow: 10,
+      warningHigh: 30,
+      lethalHigh: 125,
+    });
+  });
+
+  it("gives what a plant needs a cycle", () => {
+    // Sleet Wheat: Water 0.0333 kg/s and Dirt 0.00833 kg/s, a cycle of 600 s.
+    const wheat = plant("Sleet Wheat");
+    expect(wheat.irrigation).toEqual([{ item: "Water", kg: 20 }]);
+    expect(wheat.fertilizer).toEqual([{ item: "Dirt", kg: 5 }]);
+  });
+
+  it("folds a branch's crop into its tree and lists the tree once", () => {
+    // ForestTreeBranch carries the Arbor Tree's wood.
+    const arbor = PLANTS.filter((p) => p.name === "Arbor Tree");
+    expect(arbor).toHaveLength(1);
+    expect(arbor[0].crop?.products[0].item).toEqual("Wood");
+  });
+
+  it("leaves out what is no plant a player grows", () => {
+    // BeeHive has neither seed nor crop.
+    expect(PLANTS.find((p) => p.id === "BeeHive")).toBeUndefined();
+  });
+
+  it("lists where a plant grows wild", () => {
+    expect(plant("Mealwood").biomes).toContain("Sandstone Biome");
+  });
+});

@@ -38,6 +38,16 @@ export const MENU: MenuItem[] = [
         line: "pages.database.geysers",
       },
       {
+        href: "/database/critters",
+        id: "archive.critters",
+        line: "pages.database.critters",
+      },
+      {
+        href: "/database/plants",
+        id: "archive.plants",
+        line: "pages.database.plants",
+      },
+      {
         href: "/database/world-traits",
         id: "archive.worldTraits",
         line: "pages.database.worldTraits",
