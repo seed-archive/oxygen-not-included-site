@@ -21,6 +21,7 @@
     "guides": "Guides",
     "quests": "Quests",
     "geysers": "Geysers",
+    "worldTraits": "World traits",
     "choosingASeed": "Choosing a seed",
     "firstCycles": "First cycles",
     "geysersGuide": "Geysers",
@@ -79,6 +80,19 @@
       "recipes": "<link>Recipes</link>: what every fabricator makes, from what, and what it takes from your asteroid down to the raw ore.",
       "buildings": "<link>Buildings</link>: what each building is made of, what research opens it, and what a converter turns into what every second.",
       "elements": "<link>Elements</link>: every element, and which recipe or converter makes it.",
+      "worldTraits": "<link>World traits</link>: every trait an asteroid can draw, and what it adds, scales or rules out.",
+      "traitTable": {
+        "lead": "<b>What can a world trait do to an asteroid?</b> Each trait the seed may draw, with the biomes it adds, the ores it makes richer or poorer, the finds it places and the traits it rules out.",
+        "name": "Trait",
+        "description": "In the game's words",
+        "content": "Needs",
+        "contentCell": "{forbidden, select, none {{content}} other {{content}, not with {forbidden}}}",
+        "changes": "What it changes",
+        "excludes": "Never with",
+        "biomes": "Adds: {list}",
+        "finds": "Places: {list}",
+        "element": "{element} ×{band} bands, ×{mass} mass"
+      },
       "crafting": {
         "construction": "Construction",
         "radbolt": "Radbolt",

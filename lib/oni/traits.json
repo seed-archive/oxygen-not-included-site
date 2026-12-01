@@ -1,0 +1,382 @@
+{
+  "traits": [
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Huge boulders make digging through this world more difficult",
+      "elements": [],
+      "excludes": ["Mixed Boulders"],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/BouldersLarge",
+      "name": "Large Boulders"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Mid-sized boulders make digging through this world more difficult",
+      "elements": [],
+      "excludes": ["Large Boulders"],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/BouldersMedium",
+      "name": "Medium Boulders"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Boulders of various sizes make digging through this world more difficult",
+      "elements": [],
+      "excludes": ["Small Boulders"],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/BouldersMixed",
+      "name": "Mixed Boulders"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Tiny boulders make digging through this world more difficult",
+      "elements": [],
+      "excludes": ["Medium Boulders"],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/BouldersSmall",
+      "name": "Small Boulders"
+    },
+    {
+      "biomes": ["Oily Biome"],
+      "content": "Base game",
+      "description": "Most of the Oil in this world will need to be extracted with Oil Wells",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/DeepOil",
+      "name": "Trapped Oil"
+    },
+    {
+      "biomes": ["Tundra Biome"],
+      "content": "Base game",
+      "description": "This world has a chilly core of solid Ice",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/FrozenCore",
+      "name": "Frozen Core"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "This world has more Geysers and Vents than usual",
+      "elements": [],
+      "excludes": ["Geodormant"],
+      "finds": ["Random geyser"],
+      "forbidden": [],
+      "id": "traits/GeoActive",
+      "name": "Geoactive"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Large geodes containing rare material caches are deposited across this world",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/Geodes",
+      "name": "Geodes"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "This world has fewer Geysers and Vents than usual",
+      "elements": [],
+      "excludes": ["Geoactive"],
+      "finds": ["Random geyser"],
+      "forbidden": [],
+      "id": "traits/GeoDormant",
+      "name": "Geodormant"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Huge chunks of primordial Ice are scattered across this world",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/GlaciersLarge",
+      "name": "Large Glaciers"
+    },
+    {
+      "biomes": ["Oily Biome"],
+      "content": "Base game",
+      "description": "The Oil on this asteroid is anything but regular!",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": ["Spaced Out!"],
+      "id": "traits/IrregularOil",
+      "name": "Irregular Oil"
+    },
+    {
+      "biomes": ["Magma Biome"],
+      "content": "Base game",
+      "description": "The Magma from this world's core has leaked into the mantle and crust",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/MagmaVents",
+      "name": "Magma Channels"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "There is a reduced amount of Metal Ore on this world, proceed with caution!",
+      "elements": [
+        {
+          "band": 0.800000011920929,
+          "element": "Copper Ore",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Iron Ore",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Wolframite",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Aluminum Ore",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Gold Amalgam",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Cobalt Ore",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Cinnabar Ore",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Nickel Ore",
+          "mass": 0.800000011920929
+        },
+        {
+          "band": 0.800000011920929,
+          "element": "Zinc Ore",
+          "mass": 0.800000011920929
+        }
+      ],
+      "excludes": ["Metal Rich"],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/MetalPoor",
+      "name": "Metal Poor"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "This asteroid is an abundant source of Metal Ore",
+      "elements": [
+        {
+          "band": 1.5,
+          "element": "Copper Ore",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Iron Ore",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Wolframite",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Aluminum Ore",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Gold Amalgam",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Cobalt Ore",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Cinnabar Ore",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Nickel Ore",
+          "mass": 2.0
+        },
+        {
+          "band": 1.5,
+          "element": "Zinc Ore",
+          "mass": 2.0
+        }
+      ],
+      "excludes": ["Metal Poor"],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/MetalRich",
+      "name": "Metal Rich"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "The Printing Pod didn't end up in the asteroid's exact center this time... but it's still nowhere near the surface",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/MisalignedStart",
+      "name": "Alternate Pod Location"
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Sickly Slime growths have crept all over this world",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "traits/SlimeSplats",
+      "name": "Slime Molds"
+    },
+    {
+      "biomes": ["Ocean Biome"],
+      "content": "Base game",
+      "description": "Below the crust of this world is a Salt Water sea",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": ["Spaced Out!"],
+      "id": "traits/SubsurfaceOcean",
+      "name": "Subsurface Ocean"
+    },
+    {
+      "biomes": ["Magma Biome"],
+      "content": "Base game",
+      "description": "Several active Volcanoes have been detected in this world",
+      "elements": [],
+      "excludes": [],
+      "finds": ["Volcano"],
+      "forbidden": ["Spaced Out!"],
+      "id": "traits/Volcanoes",
+      "name": "Volcanic Activity"
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": "This world contains crashed radioactive satellites",
+      "elements": [],
+      "excludes": [],
+      "finds": ["Crashed Satellite", "Wrecked Satellite"],
+      "forbidden": [],
+      "id": "expansion1::traits/CrashedSatellites",
+      "name": "Crashed Satellites"
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": "This world contains a frozen friend from a long time ago",
+      "elements": [],
+      "excludes": [],
+      "finds": ["Cryotank 3000"],
+      "forbidden": [],
+      "id": "expansion1::traits/DistressSignal",
+      "name": "Frozen Friend"
+    },
+    {
+      "biomes": ["Oily Biome"],
+      "content": "Spaced Out!",
+      "description": "The Oil on this asteroid is anything but regular!",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "expansion1::traits/IrregularOil",
+      "name": "Irregular Oil"
+    },
+    {
+      "biomes": ["Forest Biome"],
+      "content": "Spaced Out!",
+      "description": "This world has a lush forest core",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "expansion1::traits/LushCore",
+      "name": "Lush Core"
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": "This world has caves of metal ore",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "expansion1::traits/MetalCaves",
+      "name": "Metallic Caves"
+    },
+    {
+      "biomes": ["Space Biome"],
+      "content": "Spaced Out!",
+      "description": "Deposits of Uranium Ore are found in this world's crust",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "expansion1::traits/RadioactiveCrust",
+      "name": "Radioactive Crust"
+    },
+    {
+      "biomes": ["Ocean Biome"],
+      "content": "Spaced Out!",
+      "description": "Below the crust of this world is a Salt Water sea",
+      "elements": [],
+      "excludes": [],
+      "finds": [],
+      "forbidden": [],
+      "id": "expansion1::traits/SubsurfaceOcean",
+      "name": "Subsurface Ocean"
+    },
+    {
+      "biomes": ["Magma Biome"],
+      "content": "Spaced Out!",
+      "description": "Several active Volcanoes have been detected in this world",
+      "elements": [],
+      "excludes": [],
+      "finds": ["Volcano"],
+      "forbidden": [],
+      "id": "expansion1::traits/Volcanoes",
+      "name": "Volcanic Activity"
+    }
+  ]
+}
