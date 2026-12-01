@@ -1,5 +1,7 @@
 # Docs
 
+- [plants.md](plants.md) — the Database's plants table: where they grow, what they need, what they yield.
+- [critters.md](critters.md) — the Database's critters table: families, where they live, diets, eggs and morphs.
 - [world-traits.md](world-traits.md) — the Database's world traits table: its data, columns and names.
 - [worlds.md](worlds.md) — the asteroids guide: each kind of asteroid, its biomes, traits and finds.
 - [crafting.md](crafting.md) — the Database's recipes, buildings and elements: the data, the pages, the limits.

@@ -1,0 +1,2109 @@
+{
+  "critters": [
+    {
+      "biomes": [],
+      "content": "The Prehistoric Planet Pack",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Bristle Berry", "Ovagro Fig"],
+          "makes": "Algae"
+        }
+      ],
+      "eggCycles": 120.00001,
+      "eggs": [
+        {
+          "critter": "Lumb",
+          "weight": 0.35
+        },
+        {
+          "critter": "Blum Lumb",
+          "weight": 0.65
+        }
+      ],
+      "family": "Lumb",
+      "favoured": ["Dwells in Carbon Dioxide"],
+      "id": "AlgaeStego",
+      "name": "Blum Lumb",
+      "worlds": []
+    },
+    {
+      "biomes": ["Feather Biome"],
+      "content": "The Prehistoric Planet Pack",
+      "description": "Dartles are non-hostile critters who eat Dewdrips and excrete Bleach Stone and Chlorine Gas.\n\nThey are preyed on by Rhexes.",
+      "diet": [
+        {
+          "eats": ["Dewdrip"],
+          "makes": "Bleach Stone"
+        }
+      ],
+      "eggCycles": 30.000002,
+      "eggs": [
+        {
+          "critter": "Dartle",
+          "weight": 0.98
+        }
+      ],
+      "family": "Dartle",
+      "favoured": [],
+      "id": "Chameleon",
+      "name": "Dartle",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "biomes": ["Beach Biome", "Ocean Biome"],
+      "content": "Base game",
+      "description": "Pokeshells are nonhostile critters unless their eggs are nearby.\n\nThey eat Polluted Dirt and Rot Piles.\n\nThe shells they leave behind after molting can be crushed into Lime.",
+      "diet": [
+        {
+          "eats": ["Polluted Dirt", "Rot Pile"],
+          "makes": "Sand"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Pokeshell",
+          "weight": 0.97
+        },
+        {
+          "critter": "Oakshell",
+          "weight": 0.02
+        }
+      ],
+      "family": "Pokeshell",
+      "favoured": [],
+      "id": "Crab",
+      "name": "Pokeshell",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Irradiated Forest Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Polluted Dirt", "Rot Pile", "Slime"],
+          "makes": "Sand"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Pokeshell",
+          "weight": 0.32
+        },
+        {
+          "critter": "Oakshell",
+          "weight": 0.65
+        }
+      ],
+      "family": "Pokeshell",
+      "favoured": ["Dwells in Ethanol"],
+      "id": "CrabWood",
+      "name": "Oakshell",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Husky Moos are extraterrestrial critters that feed on Plant Husk and Gas Grass, and excrete Carbon Dioxide.\n\nWhen domesticated and fed, they can be milked for Biodiesel.",
+      "diet": [
+        {
+          "eats": ["Gas Grass", "Plant Husk"],
+          "makes": "Carbon Dioxide"
+        }
+      ],
+      "eggCycles": null,
+      "eggs": [],
+      "family": "Husky Moo",
+      "favoured": [],
+      "id": "DieselMoo",
+      "name": "Husky Moo",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Sulfur"],
+          "makes": "Sucrose"
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Sweetle",
+          "weight": 0.98
+        },
+        {
+          "critter": "Grubgrub",
+          "weight": 0.02
+        }
+      ],
+      "family": "Sweetle",
+      "favoured": [],
+      "id": "DivergentBeetle",
+      "name": "Sweetle",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Sucrose", "Sulfur"],
+          "makes": "Mud"
+        }
+      ],
+      "eggCycles": 90,
+      "eggs": [
+        {
+          "critter": "Sweetle",
+          "weight": 0.33
+        },
+        {
+          "critter": "Grubgrub",
+          "weight": 0.67
+        }
+      ],
+      "family": "Sweetle",
+      "favoured": ["Tends to: Spindly Grubfruit Plant, Grubfruit Plant"],
+      "id": "DivergentWorm",
+      "name": "Grubgrub",
+      "worlds": []
+    },
+    {
+      "biomes": ["Jungle Biome", "Rust Biome"],
+      "content": "Base game",
+      "description": "Dreckos are nonhostile critters that graze on Pincha Pepperplants, Balm Lily or Mealwood Plants.\n\nTheir backsides are covered in thick woolly fibers that only grow in Hydrogen climates.",
+      "diet": [
+        {
+          "eats": ["Balm Lily", "Mealwood", "Pincha Pepperplant"],
+          "makes": "Phosphorite"
+        }
+      ],
+      "eggCycles": 90,
+      "eggs": [
+        {
+          "critter": "Drecko",
+          "weight": 0.98
+        },
+        {
+          "critter": "Glossy Drecko",
+          "weight": 0.02
+        }
+      ],
+      "family": "Drecko",
+      "favoured": [],
+      "id": "Drecko",
+      "name": "Drecko",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Folia Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Marshy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Terra Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Bristle Blossom", "Mealwood"],
+          "makes": "Phosphorite"
+        }
+      ],
+      "eggCycles": 90,
+      "eggs": [
+        {
+          "critter": "Drecko",
+          "weight": 0.35
+        },
+        {
+          "critter": "Glossy Drecko",
+          "weight": 0.65
+        }
+      ],
+      "family": "Drecko",
+      "favoured": ["Eats: Mealwood"],
+      "id": "DreckoPlastic",
+      "name": "Glossy Drecko",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "The Frosty Planet Pack",
+      "description": "Shatter Floxes are nonhostile critters that can subsist on Bristle Blossom and Pikeapple Bush.\n\nTheir shearable Glass antlers grow only when they are fed Abyssalite.",
+      "diet": [
+        {
+          "eats": [
+            "Abyssalite",
+            "Bristle Berry",
+            "Bristle Blossom",
+            "Pikeapple",
+            "Pikeapple Bush"
+          ],
+          "makes": "Dirt"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Flox",
+          "weight": 0.35
+        },
+        {
+          "critter": "Shatter Flox",
+          "weight": 0.65
+        }
+      ],
+      "family": "Flox",
+      "favoured": ["Dwells in an area with a Decor value of +100 or higher"],
+      "id": "GlassDeer",
+      "name": "Shatter Flox",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "The Frosty Planet Pack",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Nosh Bean",
+            "Nosh Sprout",
+            "Plume Squash",
+            "Plume Squash Plant",
+            "Squash Fries"
+          ],
+          "makes": "Bammoth Patty"
+        }
+      ],
+      "eggCycles": 120.00001,
+      "eggs": [
+        {
+          "critter": "Bammoth",
+          "weight": 0.02
+        },
+        {
+          "critter": "Regal Bammoth",
+          "weight": 0.98
+        }
+      ],
+      "family": "Bammoth",
+      "favoured": ["Eats: Squash Fries"],
+      "id": "GoldBelly",
+      "name": "Regal Bammoth",
+      "worlds": []
+    },
+    {
+      "biomes": ["Sandstone Biome"],
+      "content": "Base game",
+      "description": "Hatches excrete solid Coal as waste and may be uncovered by digging up Buried Objects.",
+      "diet": [
+        {
+          "eats": [
+            "Barbeque",
+            "Berry Sludge",
+            "Bristle Berry",
+            "Calamari",
+            "Clay",
+            "Cooked Seafood",
+            "Coquina",
+            "Crushed Rock",
+            "Curried Beans",
+            "Deep Fried Steak",
+            "Dirt",
+            "Edamame",
+            "Fish Fillet",
+            "Fish Taco",
+            "Fried Mushroom",
+            "Frost Bun",
+            "Frost Burger",
+            "Gamma Mush",
+            "Gristle Berry",
+            "Hexalent Fruit",
+            "Jawbo Fillet",
+            "Lettuce",
+            "Liceloaf",
+            "Meal Lice",
+            "Meat",
+            "Muckroot",
+            "Mush Bar",
+            "Mush Fry",
+            "Mushroom",
+            "Mushroom Quiche",
+            "Mushroom Wrap",
+            "Mussel Tongue",
+            "Nigiri",
+            "Nosh Noms",
+            "Nutrient Bar",
+            "Omelette",
+            "Ovagro Fig",
+            "Pemmican",
+            "Pepper Bread",
+            "Pickled Meal",
+            "Pikeapple",
+            "Pikeapple Skewer",
+            "Plume Squash",
+            "Raw Egg",
+            "Raw Shellfish",
+            "Salty Sticks",
+            "Sand",
+            "Sandstone",
+            "Sedimentary Rock",
+            "Shale",
+            "Shellfish Tempura",
+            "Sherberry",
+            "Siltstone",
+            "Smoked Fish",
+            "Snac Fruit",
+            "Soufflé Pancakes",
+            "Spicy Tofu",
+            "Squash Fries",
+            "Stuffed Berry",
+            "Surf'n'Turf",
+            "Sushi Roll",
+            "Sweatcorn",
+            "Tender Brisket",
+            "Toasted Mimillet",
+            "Tofu",
+            "Uni",
+            "Veggie Poppers"
+          ],
+          "makes": "Coal"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Hatch",
+          "weight": 0.98
+        },
+        {
+          "critter": "Stone Hatch",
+          "weight": 0.02
+        },
+        {
+          "critter": "Sage Hatch",
+          "weight": 0.02
+        }
+      ],
+      "family": "Hatch",
+      "favoured": [],
+      "id": "Hatch",
+      "name": "Hatch",
+      "worlds": [
+        "Flipped Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Sweet Ceres Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Aluminum Ore",
+            "Basalt",
+            "Cinnabar Ore",
+            "Cobalt Ore",
+            "Copper Ore",
+            "Gold Amalgam",
+            "Granite",
+            "Igneous Rock",
+            "Iron Ore",
+            "Nickel Ore",
+            "Obsidian",
+            "Sedimentary Rock",
+            "Wolframite",
+            "Zinc Ore"
+          ],
+          "makes": "Coal"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Hatch",
+          "weight": 0.32
+        },
+        {
+          "critter": "Stone Hatch",
+          "weight": 0.65
+        },
+        {
+          "critter": "Smooth Hatch",
+          "weight": 0.02
+        }
+      ],
+      "family": "Hatch",
+      "favoured": ["Eats: Sedimentary Rock"],
+      "id": "HatchHard",
+      "name": "Stone Hatch",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Zinc Ore"],
+          "makes": "Zinc"
+        },
+        {
+          "eats": ["Copper Ore"],
+          "makes": "Copper"
+        },
+        {
+          "eats": ["Cobalt Ore"],
+          "makes": "Cobalt"
+        },
+        {
+          "eats": ["Aluminum Ore"],
+          "makes": "Aluminum"
+        },
+        {
+          "eats": ["Nickel Ore"],
+          "makes": "Nickel"
+        },
+        {
+          "eats": ["Cinnabar Ore"],
+          "makes": "Mercury"
+        },
+        {
+          "eats": ["Iron Ore"],
+          "makes": "Iron"
+        },
+        {
+          "eats": ["Gold Amalgam"],
+          "makes": "Gold"
+        },
+        {
+          "eats": ["Wolframite"],
+          "makes": "Tungsten"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Hatch",
+          "weight": 0.11
+        },
+        {
+          "critter": "Stone Hatch",
+          "weight": 0.22
+        },
+        {
+          "critter": "Smooth Hatch",
+          "weight": 0.67
+        }
+      ],
+      "family": "Hatch",
+      "favoured": [
+        "Eats: Zinc Ore, Copper Ore, Cobalt Ore, Aluminum Ore, Nickel Ore, Cinnabar Ore, Iron Ore, Gold Amalgam, Wolframite"
+      ],
+      "id": "HatchMetal",
+      "name": "Smooth Hatch",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Algae",
+            "Barbeque",
+            "Berry Sludge",
+            "Bristle Berry",
+            "Calamari",
+            "Cooked Seafood",
+            "Corallium",
+            "Curried Beans",
+            "Deep Fried Steak",
+            "Dirt",
+            "Edamame",
+            "Fertilizer",
+            "Fish Fillet",
+            "Fish Taco",
+            "Fried Mushroom",
+            "Frost Bun",
+            "Frost Burger",
+            "Gamma Mush",
+            "Gristle Berry",
+            "Hexalent Fruit",
+            "Jawbo Fillet",
+            "Lettuce",
+            "Liceloaf",
+            "Meal Lice",
+            "Meat",
+            "Muckroot",
+            "Mush Bar",
+            "Mush Fry",
+            "Mushroom",
+            "Mushroom Quiche",
+            "Mushroom Wrap",
+            "Mussel Tongue",
+            "Nigiri",
+            "Nosh Noms",
+            "Nutrient Bar",
+            "Omelette",
+            "Ovagro Fig",
+            "Pemmican",
+            "Pepper Bread",
+            "Pickled Meal",
+            "Pikeapple",
+            "Pikeapple Skewer",
+            "Plume Squash",
+            "Polluted Dirt",
+            "Polluted Mud",
+            "Raw Egg",
+            "Raw Shellfish",
+            "Salty Sticks",
+            "Shellfish Tempura",
+            "Sherberry",
+            "Slime",
+            "Smoked Fish",
+            "Snac Fruit",
+            "Soufflé Pancakes",
+            "Spicy Tofu",
+            "Squash Fries",
+            "Stuffed Berry",
+            "Surf'n'Turf",
+            "Sushi Roll",
+            "Sweatcorn",
+            "Tender Brisket",
+            "Toasted Mimillet",
+            "Tofu",
+            "Uni",
+            "Veggie Poppers"
+          ],
+          "makes": "Coal"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Hatch",
+          "weight": 0.33
+        },
+        {
+          "critter": "Sage Hatch",
+          "weight": 0.67
+        }
+      ],
+      "family": "Hatch",
+      "favoured": ["Eats: Dirt"],
+      "id": "HatchVeggie",
+      "name": "Sage Hatch",
+      "worlds": []
+    },
+    {
+      "biomes": ["Cool Pool Biome"],
+      "content": "The Frosty Planet Pack",
+      "description": "Bammoths are lumbering, nonhostile creatures that subsist on Plume Squash, Nosh Beans and Squash Fries.\n\nTheir thick overcoats can be shorn for Reed Fiber used in Clothing production.",
+      "diet": [
+        {
+          "eats": [
+            "Nosh Bean",
+            "Nosh Sprout",
+            "Plume Squash",
+            "Plume Squash Plant",
+            "Squash Fries"
+          ],
+          "makes": "Bammoth Patty"
+        }
+      ],
+      "eggCycles": 120.00001,
+      "eggs": [
+        {
+          "critter": "Bammoth",
+          "weight": 1
+        },
+        {
+          "critter": "Regal Bammoth",
+          "weight": 0
+        }
+      ],
+      "family": "Bammoth",
+      "favoured": [],
+      "id": "IceBelly",
+      "name": "Bammoth",
+      "worlds": ["Ceres", "Ceres Asteroid", "Ceres Minor"]
+    },
+    {
+      "biomes": [
+        "Forest Biome",
+        "Nectar Biome",
+        "Radioactive Biome",
+        "Sandstone Biome"
+      ],
+      "content": "Base game",
+      "description": "Shine Bugs emit a soft Light when Happy, in hopes of attracting more of their kind for company.\n\nTheir eggs contain small amounts of Resin that can be harvested when cracked at the Egg Cracker.",
+      "diet": [
+        {
+          "eats": [
+            "Bristle Berry",
+            "Gristle Berry",
+            "Phosphorite",
+            "Pikeapple",
+            "Pikeapple Skewer"
+          ],
+          "makes": null
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Shine Bug",
+          "weight": 0.98
+        },
+        {
+          "critter": "Sun Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": [],
+      "id": "LightBug",
+      "name": "Shine Bug",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Ceres Minor",
+        "Flipped Asteroid",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Sweet Ceres Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Abyssalite",
+            "Barbeque",
+            "Meat",
+            "Refined Phosphorus",
+            "Stuffed Berry"
+          ],
+          "makes": null
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Azure Bug",
+          "weight": 0.33
+        },
+        {
+          "critter": "Abyss Bug",
+          "weight": 0.66
+        },
+        {
+          "critter": "Radiant Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": ["Eats: Refined Phosphorus"],
+      "id": "LightBugBlack",
+      "name": "Abyss Bug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Pepper Bread",
+            "Phosphorite",
+            "Refined Phosphorus",
+            "Stuffed Berry"
+          ],
+          "makes": null
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Coral Bug",
+          "weight": 0.33
+        },
+        {
+          "critter": "Azure Bug",
+          "weight": 0.66
+        },
+        {
+          "critter": "Abyss Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": ["Eats: Stuffed Berry"],
+      "id": "LightBugBlue",
+      "name": "Azure Bug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Barbeque", "Diamond"],
+          "makes": null
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Radiant Bug",
+          "weight": 0.98
+        },
+        {
+          "critter": "Shine Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": ["Eats: Barbeque"],
+      "id": "LightBugCrystal",
+      "name": "Radiant Bug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Fried Mushroom",
+            "Gristle Berry",
+            "Mushroom",
+            "Phosphorite",
+            "Pikeapple Skewer"
+          ],
+          "makes": null
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Shine Bug",
+          "weight": 0.33
+        },
+        {
+          "critter": "Sun Bug",
+          "weight": 0.66
+        },
+        {
+          "critter": "Royal Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": ["Eats: Gristle Berry"],
+      "id": "LightBugOrange",
+      "name": "Sun Bug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Bristle Berry",
+            "Fried Mushroom",
+            "Gristle Berry",
+            "Pepper Bread",
+            "Phosphorite",
+            "Pikeapple Skewer",
+            "Stuffed Berry"
+          ],
+          "makes": null
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Royal Bug",
+          "weight": 0.33
+        },
+        {
+          "critter": "Coral Bug",
+          "weight": 0.66
+        },
+        {
+          "critter": "Azure Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": ["Eats: Pepper Bread"],
+      "id": "LightBugPink",
+      "name": "Coral Bug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Fried Mushroom",
+            "Gristle Berry",
+            "Pepper Bread",
+            "Phosphorite",
+            "Pikeapple Skewer",
+            "Pincha Peppernut"
+          ],
+          "makes": null
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Sun Bug",
+          "weight": 0.33
+        },
+        {
+          "critter": "Royal Bug",
+          "weight": 0.66
+        },
+        {
+          "critter": "Coral Bug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shine Bug",
+      "favoured": ["Eats: Fried Mushroom"],
+      "id": "LightBugPurple",
+      "name": "Royal Bug",
+      "worlds": []
+    },
+    {
+      "biomes": ["Regolith Biome", "Space Biome"],
+      "content": "Base game",
+      "description": "Shove Voles are burrowing critters that eat the Regolith collected on terrestrial surfaces.\n\nThey cannot burrow through Refined Metals.",
+      "diet": [
+        {
+          "eats": ["Regolith"],
+          "makes": "Regolith"
+        },
+        {
+          "eats": ["Dirt"],
+          "makes": "Dirt"
+        },
+        {
+          "eats": ["Iron Ore"],
+          "makes": "Iron Ore"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Shove Vole",
+          "weight": 0.98
+        },
+        {
+          "critter": "Delecta Vole",
+          "weight": 0.02
+        }
+      ],
+      "family": "Shove Vole",
+      "favoured": [],
+      "id": "Mole",
+      "name": "Shove Vole",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Regolith Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Regolith"],
+          "makes": "Regolith"
+        },
+        {
+          "eats": ["Dirt"],
+          "makes": "Dirt"
+        },
+        {
+          "eats": ["Iron Ore"],
+          "makes": "Iron Ore"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Shove Vole",
+          "weight": 0.32
+        },
+        {
+          "critter": "Delecta Vole",
+          "weight": 0.65
+        }
+      ],
+      "family": "Shove Vole",
+      "favoured": ["Body temperature: Between 60 ºC and 100 ºC"],
+      "id": "MoleDelicacy",
+      "name": "Delecta Vole",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": "Moos are extraterrestrial critters that feed on Gas Grass and excrete Natural Gas.\n\nWhen domesticated and fed, they can be milked for Brackene.",
+      "diet": [
+        {
+          "eats": ["Gas Grass", "Plant Husk"],
+          "makes": "Natural Gas"
+        }
+      ],
+      "eggCycles": null,
+      "eggs": [],
+      "family": "Gassy Moo",
+      "favoured": [],
+      "id": "Moo",
+      "name": "Gassy Moo",
+      "worlds": []
+    },
+    {
+      "biomes": ["Wetlands Biome"],
+      "content": "The Prehistoric Planet Pack",
+      "description": "Gnits are hostile airborne critters primarily bred as food for the carnivorous Lura Plants to produce Amber.\n\nTheir offspring must be exposed to Liquid in order to survive.",
+      "diet": [],
+      "eggCycles": 4.5,
+      "eggs": [
+        {
+          "critter": "Gnit",
+          "weight": 1
+        }
+      ],
+      "family": "Gnit",
+      "favoured": [],
+      "id": "Mosquito",
+      "name": "Gnit",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "biomes": ["Oily Biome"],
+      "content": "Base game",
+      "description": "Slicksters are slimy critters that consume Carbon Dioxide and exude Crude Oil.",
+      "diet": [
+        {
+          "eats": ["Carbon Dioxide"],
+          "makes": "Crude Oil"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Slickster",
+          "weight": 0.98
+        },
+        {
+          "critter": "Molten Slickster",
+          "weight": 0.02
+        },
+        {
+          "critter": "Longhair Slickster",
+          "weight": 0.02
+        }
+      ],
+      "family": "Slickster",
+      "favoured": [],
+      "id": "Oilfloater",
+      "name": "Slickster",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Oxygen"],
+          "makes": null
+        }
+      ],
+      "eggCycles": 90,
+      "eggs": [
+        {
+          "critter": "Slickster",
+          "weight": 0.33
+        },
+        {
+          "critter": "Molten Slickster",
+          "weight": 0.02
+        },
+        {
+          "critter": "Longhair Slickster",
+          "weight": 0.66
+        }
+      ],
+      "family": "Slickster",
+      "favoured": ["Body temperature: Between 20 ºC and 60 ºC"],
+      "id": "OilfloaterDecor",
+      "name": "Longhair Slickster",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Carbon Dioxide"],
+          "makes": "Petroleum"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Slickster",
+          "weight": 0.33
+        },
+        {
+          "critter": "Molten Slickster",
+          "weight": 0.66
+        },
+        {
+          "critter": "Longhair Slickster",
+          "weight": 0.02
+        }
+      ],
+      "family": "Slickster",
+      "favoured": ["Body temperature: Between 100 ºC and 250 ºC"],
+      "id": "OilfloaterHighTemp",
+      "name": "Molten Slickster",
+      "worlds": []
+    },
+    {
+      "biomes": ["Reef Biome"],
+      "content": "The Aquatic Planet Pack",
+      "description": "Beakons are aquatic critters who feast on Phosphorite and Starnacle, and excrete Lime.\n\nThey produce Light when Happy, and enjoy consuming Oxygen.",
+      "diet": [
+        {
+          "eats": ["Phosphorite", "Starnacle"],
+          "makes": "Lime"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Beakon",
+          "weight": 1
+        }
+      ],
+      "family": "Beakon",
+      "favoured": [],
+      "id": "ParrotFish",
+      "name": "Beakon",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "biomes": ["Wetlands Biome"],
+      "content": "The Prehistoric Planet Pack",
+      "description": "Jawbos are carnivorous aquatic critters that feed on Pacus and produce Rust.\n\nThey pose no danger to Duplicants.",
+      "diet": [
+        {
+          "eats": [
+            "Beakon",
+            "Blowter",
+            "Cooked Seafood",
+            "Fish Fillet",
+            "Merpip",
+            "Pacu",
+            "PacuCleaner",
+            "PacuTropical"
+          ],
+          "makes": "Rust"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Jawbo",
+          "weight": 1
+        }
+      ],
+      "family": "Jawbo",
+      "favoured": [],
+      "id": "PrehistoricPacu",
+      "name": "Jawbo",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "biomes": ["Reef Biome"],
+      "content": "The Aquatic Planet Pack",
+      "description": "Blowters are aquatic critters who produce Oxygen after eating leaves from Waterweed plants.",
+      "diet": [
+        {
+          "eats": ["Lettuce", "Waterweed"],
+          "makes": "Oxygen"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Blowter",
+          "weight": 1
+        }
+      ],
+      "family": "Blowter",
+      "favoured": [],
+      "id": "PufferFish",
+      "name": "Blowter",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "biomes": ["Marsh Biome"],
+      "content": "Base game",
+      "description": "Pufts are non-aggressive critters that excrete lumps of Slime with each breath.",
+      "diet": [
+        {
+          "eats": ["Polluted Oxygen"],
+          "makes": "Slime"
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Puft",
+          "weight": 0.98
+        },
+        {
+          "critter": "Puft Prince",
+          "weight": 0.02
+        },
+        {
+          "critter": "Dense Puft",
+          "weight": 0.02
+        },
+        {
+          "critter": "Squeaky Puft",
+          "weight": 0.02
+        }
+      ],
+      "family": "Puft",
+      "favoured": [],
+      "id": "Puft",
+      "name": "Puft",
+      "worlds": [
+        "Aridio",
+        "Aridio Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marshy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Polluted Oxygen"],
+          "makes": "Slime"
+        },
+        {
+          "eats": ["Chlorine Gas"],
+          "makes": "Bleach Stone"
+        },
+        {
+          "eats": ["Oxygen"],
+          "makes": "Oxylite"
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Puft",
+          "weight": 0.98
+        },
+        {
+          "critter": "Puft Prince",
+          "weight": 0.02
+        }
+      ],
+      "family": "Puft",
+      "favoured": ["Not penned with: Puft Prince"],
+      "id": "PuftAlpha",
+      "name": "Puft Prince",
+      "worlds": []
+    },
+    {
+      "biomes": ["Rust Biome"],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Chlorine Gas"],
+          "makes": "Bleach Stone"
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Puft",
+          "weight": 0.31
+        },
+        {
+          "critter": "Puft Prince",
+          "weight": 0.02
+        },
+        {
+          "critter": "Squeaky Puft",
+          "weight": 0.67
+        }
+      ],
+      "family": "Puft",
+      "favoured": ["Penned with: Puft Prince"],
+      "id": "PuftBleachstone",
+      "name": "Squeaky Puft",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Folia Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oily Swamp Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Swamp Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rusty Oil Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "Verdante",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Oxygen"],
+          "makes": "Oxylite"
+        }
+      ],
+      "eggCycles": 45,
+      "eggs": [
+        {
+          "critter": "Puft",
+          "weight": 0.31
+        },
+        {
+          "critter": "Puft Prince",
+          "weight": 0.02
+        },
+        {
+          "critter": "Dense Puft",
+          "weight": 0.67
+        }
+      ],
+      "family": "Puft",
+      "favoured": ["Penned with: Puft Prince"],
+      "id": "PuftOxylite",
+      "name": "Dense Puft",
+      "worlds": []
+    },
+    {
+      "biomes": ["Feather Biome"],
+      "content": "The Prehistoric Planet Pack",
+      "description": "Rhexes are carnivorous critters that feed on smaller Critters and produce Brine Ice.\n\nTheir tailfeathers can be shorn for Feather Fiber used in Clothing production.",
+      "diet": [
+        {
+          "eats": [
+            "AlgaeStegoBaby",
+            "ChameleonBaby",
+            "Cuddle Pip",
+            "Dartle",
+            "Delecta Vole",
+            "Drecko",
+            "DreckoBaby",
+            "DreckoPlasticBaby",
+            "Flox",
+            "Gildgo",
+            "GlassDeerBaby",
+            "Glossy Drecko",
+            "GoldBellyBaby",
+            "Hatch",
+            "HatchBaby",
+            "HatchHardBaby",
+            "HatchMetalBaby",
+            "HatchVeggieBaby",
+            "IceBellyBaby",
+            "Longhair Slickster",
+            "Meat",
+            "MoleBaby",
+            "MoleDelicacyBaby",
+            "Molten Slickster",
+            "OilfloaterBaby",
+            "OilfloaterDecorBaby",
+            "OilfloaterHighTempBaby",
+            "Pip",
+            "Sage Hatch",
+            "Shatter Flox",
+            "Shove Vole",
+            "Slickster",
+            "Slogo",
+            "Smooth Hatch",
+            "SnailBaby",
+            "SnailIronBaby",
+            "SquirrelBaby",
+            "SquirrelHugBaby",
+            "StegoBaby",
+            "Stone Hatch",
+            "Tough Meat",
+            "WoodDeerBaby"
+          ],
+          "makes": "Brine Ice"
+        }
+      ],
+      "eggCycles": 120.00001,
+      "eggs": [
+        {
+          "critter": "Rhex",
+          "weight": 1
+        }
+      ],
+      "family": "Rhex",
+      "favoured": [],
+      "id": "Raptor",
+      "name": "Rhex",
+      "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "biomes": ["Reef Biome"],
+      "content": "The Aquatic Planet Pack",
+      "description": "Seaquines are aquatic critters that live in liquid pools.\n\nThey feed on Pearl and produce Ovolene at the Aquatic Milking Station when Happy.",
+      "diet": [
+        {
+          "eats": ["Pearl"],
+          "makes": "Slime"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Seaquine",
+          "weight": 1
+        }
+      ],
+      "family": "Seaquine",
+      "favoured": [],
+      "id": "SeaHorse",
+      "name": "Seaquine",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "biomes": ["Kelp Forest Biome"],
+      "content": "The Aquatic Planet Pack",
+      "description": "Orehulls are shy aquatic critters that eat Kelpoles and excrete Polluted Mud.\n\nThey can be sheared for Iron Ore.",
+      "diet": [
+        {
+          "eats": ["Kelpole", "Nori"],
+          "makes": "Polluted Mud"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Orehull",
+          "weight": 1
+        }
+      ],
+      "family": "Orehull",
+      "favoured": [],
+      "id": "SeaTurtle",
+      "name": "Orehull",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "biomes": ["Nectar Biome"],
+      "content": "The Frosty Planet Pack",
+      "description": "Spigot Seals are charismatic creatures who produce Ethanol.\n\nThey eat Sucrose, and drink Nectar straight from the Bonbon Tree.",
+      "diet": [
+        {
+          "eats": ["Bonbon Tree", "Sucrose"],
+          "makes": "Ethanol"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Spigot Seal",
+          "weight": 1
+        }
+      ],
+      "family": "Spigot Seal",
+      "favoured": [],
+      "id": "Seal",
+      "name": "Spigot Seal",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Minor",
+        "Sweet Ceres Asteroid"
+      ]
+    },
+    {
+      "biomes": ["Beach Biome"],
+      "content": "The Aquatic Planet Pack",
+      "description": "Slogos are nonhostile critters that consume Salt and excrete Dirt.\n\nThe shells they leave behind after molting can be crushed into Lime.\n\nThey also leave large amounts of Mucin in their wake.",
+      "diet": [
+        {
+          "eats": ["Salt"],
+          "makes": "Dirt"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Slogo",
+          "weight": 0.99
+        },
+        {
+          "critter": "Gildgo",
+          "weight": 0.01
+        }
+      ],
+      "family": "Slogo",
+      "favoured": [],
+      "id": "Snail",
+      "name": "Slogo",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "biomes": [],
+      "content": "The Aquatic Planet Pack",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Sulfur"],
+          "makes": "Obsidian"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Slogo",
+          "weight": 0.35
+        },
+        {
+          "critter": "Gildgo",
+          "weight": 0.65
+        }
+      ],
+      "family": "Slogo",
+      "favoured": ["Body temperature: Between 60 ºC and 140 ºC"],
+      "id": "SnailIron",
+      "name": "Gildgo",
+      "worlds": []
+    },
+    {
+      "biomes": ["Abyss Biome"],
+      "content": "The Aquatic Planet Pack",
+      "description": "Glo Squids are nonhostile critters unless their eggs are nearby.\n\nThey eat Tublia and excrete Abyssalite .\n\nThey can be milked for Squid Ink.",
+      "diet": [
+        {
+          "eats": ["Tublia"],
+          "makes": "Abyssalite"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Glo Squid",
+          "weight": 1
+        }
+      ],
+      "family": "Glo Squid",
+      "favoured": [],
+      "id": "Squid",
+      "name": "Glo Squid",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "biomes": ["Barren Biome", "Forest Biome"],
+      "content": "Base game",
+      "description": "Pips are pesky, nonhostile critters that subsist on Thimble Reeds and Arbor Tree branches.\n\nThey are known to bury Seeds in the ground whenever they can find a suitable area with enough space.",
+      "diet": [
+        {
+          "eats": [
+            "Arbor Tree",
+            "Bonbon Tree",
+            "Caviar",
+            "Gum Palm",
+            "Thimble Reed"
+          ],
+          "makes": "Dirt"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Pip",
+          "weight": 0.98
+        },
+        {
+          "critter": "Cuddle Pip",
+          "weight": 0.02
+        },
+        {
+          "critter": "Merpip",
+          "weight": 0
+        }
+      ],
+      "family": "Pip",
+      "favoured": [],
+      "id": "Squirrel",
+      "name": "Pip",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Core Asteroid",
+        "Ceres Minor",
+        "Folia Asteroid",
+        "Frozen Forest Asteroid",
+        "Glowood Wasteland Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Verdante",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "The Aquatic Planet Pack",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Caviar",
+            "Gildgo Molt",
+            "Oakshell Molt",
+            "Pokeshell Molt",
+            "Slogo Molt"
+          ],
+          "makes": "Coquina"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Merpip",
+          "weight": 1
+        }
+      ],
+      "family": "Pip",
+      "favoured": ["Eats: Caviar"],
+      "id": "SquirrelAquatic",
+      "name": "Merpip",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Arbor Tree",
+            "Bonbon Tree",
+            "Caviar",
+            "Gum Palm",
+            "Thimble Reed"
+          ],
+          "makes": "Dirt"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Pip",
+          "weight": 0.35
+        },
+        {
+          "critter": "Cuddle Pip",
+          "weight": 0.65
+        },
+        {
+          "critter": "Merpip",
+          "weight": 0
+        }
+      ],
+      "family": "Pip",
+      "favoured": ["Eats: Thimble Reed"],
+      "id": "SquirrelHug",
+      "name": "Cuddle Pip",
+      "worlds": []
+    },
+    {
+      "biomes": ["Swampy Biome"],
+      "content": "Spaced Out!",
+      "description": "Plug Slugs are dynamic creatures that generate electrical Power during the night.\n\nTheir power can be harnessed by leaving an exposed wire near areas where they like to sleep.",
+      "diet": [
+        {
+          "eats": [
+            "Aluminum",
+            "Aluminum Ore",
+            "Cinnabar Ore",
+            "Cobalt",
+            "Cobalt Ore",
+            "Copper",
+            "Copper Ore",
+            "Depleted Uranium",
+            "Galena",
+            "Gold",
+            "Gold Amalgam",
+            "Iridium",
+            "Iron",
+            "Iron Ore",
+            "Lead",
+            "Mercury",
+            "Nickel",
+            "Nickel Ore",
+            "Tungsten",
+            "Zinc",
+            "Zinc Ore"
+          ],
+          "makes": "Hydrogen Gas"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Plug Slug",
+          "weight": 0.98
+        },
+        {
+          "critter": "Smog Slug",
+          "weight": 0.02
+        },
+        {
+          "critter": "Sponge Slug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Plug Slug",
+      "favoured": [],
+      "id": "Staterpillar",
+      "name": "Plug Slug",
+      "worlds": [
+        "Arboria Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Stinko Swamp Asteroid",
+        "Verdante Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Aluminum",
+            "Aluminum Ore",
+            "Cinnabar Ore",
+            "Cobalt",
+            "Cobalt Ore",
+            "Copper",
+            "Copper Ore",
+            "Depleted Uranium",
+            "Galena",
+            "Gold",
+            "Gold Amalgam",
+            "Iridium",
+            "Iron",
+            "Iron Ore",
+            "Lead",
+            "Mercury",
+            "Nickel",
+            "Nickel Ore",
+            "Tungsten",
+            "Zinc",
+            "Zinc Ore"
+          ],
+          "makes": "Hydrogen Gas"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Plug Slug",
+          "weight": 0.32
+        },
+        {
+          "critter": "Smog Slug",
+          "weight": 0.66
+        },
+        {
+          "critter": "Sponge Slug",
+          "weight": 0.02
+        }
+      ],
+      "family": "Plug Slug",
+      "favoured": ["Dwells in unbreathableGas"],
+      "id": "StaterpillarGas",
+      "name": "Smog Slug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "Spaced Out!",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Aluminum",
+            "Aluminum Ore",
+            "Cinnabar Ore",
+            "Cobalt",
+            "Cobalt Ore",
+            "Copper",
+            "Copper Ore",
+            "Depleted Uranium",
+            "Galena",
+            "Gold",
+            "Gold Amalgam",
+            "Iridium",
+            "Iron",
+            "Iron Ore",
+            "Lead",
+            "Mercury",
+            "Nickel",
+            "Nickel Ore",
+            "Tungsten",
+            "Zinc",
+            "Zinc Ore"
+          ],
+          "makes": "Hydrogen Gas"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Plug Slug",
+          "weight": 0.32
+        },
+        {
+          "critter": "Smog Slug",
+          "weight": 0.02
+        },
+        {
+          "critter": "Sponge Slug",
+          "weight": 0.66
+        }
+      ],
+      "family": "Plug Slug",
+      "favoured": ["Dwells in Liquid"],
+      "id": "StaterpillarLiquid",
+      "name": "Sponge Slug",
+      "worlds": []
+    },
+    {
+      "biomes": [],
+      "content": "The Prehistoric Planet Pack",
+      "description": "Lumbs are non-hostile critters that subsist on Ovagro vines and excrete Peat.\n\nWhen they stomp heavily near plants, the commotion causes harvestable items to fall to the ground.",
+      "diet": [
+        {
+          "eats": ["Bristle Berry", "Ovagro Fig"],
+          "makes": "Peat"
+        }
+      ],
+      "eggCycles": 120.00001,
+      "eggs": [
+        {
+          "critter": "Lumb",
+          "weight": 0.98
+        },
+        {
+          "critter": "Blum Lumb",
+          "weight": 0.02
+        }
+      ],
+      "family": "Lumb",
+      "favoured": [],
+      "id": "Stego",
+      "name": "Lumb",
+      "worlds": []
+    },
+    {
+      "biomes": ["Ice Cave Biome"],
+      "content": "The Frosty Planet Pack",
+      "description": "Floxes are nonhostile critters that graze on Bristle Blossoms and Pikeapples.\n\nWhen Flox antlers are fully grown, they harden into shearable Wood.",
+      "diet": [
+        {
+          "eats": [
+            "Bristle Berry",
+            "Bristle Blossom",
+            "Pikeapple",
+            "Pikeapple Bush"
+          ],
+          "makes": "Dirt"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Flox",
+          "weight": 0.98
+        },
+        {
+          "critter": "Shatter Flox",
+          "weight": 0.02
+        }
+      ],
+      "family": "Flox",
+      "favoured": [],
+      "id": "WoodDeer",
+      "name": "Flox",
+      "worlds": [
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Ceres Mantle Asteroid",
+        "Ceres Minor"
+      ]
+    }
+  ]
+}
