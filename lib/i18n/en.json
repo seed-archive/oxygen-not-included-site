@@ -138,9 +138,9 @@
       "recipes": "Recipes it adds",
       "recipe": "{item} at the {at}",
       "removed": "Base-game buildings it takes away",
-      "critters": "Critters it adds to the Database",
-      "plants": "Plants it adds to the Database",
-      "materials": "Materials it adds to the Database"
+      "critters": "Critters it adds",
+      "plants": "Plants it adds",
+      "materials": "Materials it adds"
     },
     "quests": {
       "storyTraits": "<link>Story traits</link>: the Gravitas stories a world can hold, and where they come from."

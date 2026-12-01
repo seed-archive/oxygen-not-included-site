@@ -22,8 +22,8 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
 - `lib/oni/packs.json`, written by the Oxygen Not Included generator (`lib/oni/packs.ts` → `PACKS`, `packById`): per
   pack its name, the game's one-line description, its clusters (prefix and name), the asteroid and biomes it lets a
   player mix into another cluster, and the critters, plants and materials it adds to the game's encyclopedia, all in
-  the game's English. The encyclopedia's entries are what the pack adds to the Database pages, which is not always a
-  new species: an entry can describe a base-game critter.
+  the game's English. The critters and plants are the encyclopedia's entries that need the pack, less any whose title
+  is a base-game species (one whose game config needs no content): an entry can describe a base-game critter.
 - `lib/oni/crafting.json` through `lib/crafting.ts`: `buildingsOfPack`, `recipesOfPack` (a recipe as its first
   product and where it is made, `pages.packs.recipe`) and `buildingsWithoutSpacedOut` (the base game's buildings that
   forbid Spaced Out!, shown on its page only). A record needing several packs belongs to the last of `PACK_IDS`
