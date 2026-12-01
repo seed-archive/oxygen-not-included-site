@@ -11,10 +11,13 @@ import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
 
+import FormControlLabel from "@mui/material/FormControlLabel";
+import Switch from "@mui/material/Switch";
 import {
   readAddress,
-  type Switch,
+  type Switch as LayerSwitch,
   withSeed,
+  withSwitches,
   withWorld,
 } from "@seed-archive/map/address";
 import type { Card } from "@seed-archive/map/card";
@@ -40,6 +43,7 @@ import {
   mapPalette,
   SPACE,
   STRUCTURES,
+  xrayPalette,
 } from "@/lib/oni/palette";
 import {
   CYCLE_SECONDS,
@@ -69,12 +73,18 @@ const MAX_NATIVE_ZOOM = 0;
 // choice).
 const FOCUS_ZOOM = 2;
 
-// No overlays and no switchable layers yet. Kept as constants: the viewer
-// rebuilds its tiles whenever it gets a new array or object.
-const NO_OVERLAYS: Overlay[] = [];
-const ALL_VISIBLE: Record<string, boolean> = {};
-// No layer switches yet, so the address holds none.
-const NO_SWITCHES: Switch[] = [];
+// The x-ray: the generator's overlay layer 1, the cells every building already
+// on the asteroid covers. Off by default; the address holds the switch. Kept
+// as constants: the viewer rebuilds its tiles whenever it gets a new array or
+// object.
+const XRAY = "xray";
+const XRAY_LAYER = 1;
+const OVERLAYS: Overlay[] = [
+  { id: XRAY, layer: XRAY_LAYER, palette: xrayPalette() },
+];
+const SWITCHES: LayerSwitch[] = [{ id: XRAY, on: false }];
+const XRAY_ON: Record<string, boolean> = { [XRAY]: true };
+const XRAY_OFF: Record<string, boolean> = { [XRAY]: false };
 
 // What a geyser's average feeds, by its type (only types whose output a
 // building takes as it is).
@@ -156,7 +166,8 @@ export function MapScreen() {
   const pathname = usePathname();
   const params = useSearchParams();
   // The archive's one map address: seed, asteroid, and a cell to centre on.
-  const address = readAddress(params, NO_SWITCHES);
+  const address = readAddress(params, SWITCHES);
+  const xray = Object.hasOwn(address.on, XRAY);
   const seed = address.seed ?? SEEDS[0] ?? null;
   const index = address.world;
   // The viewer compares the focus by content, so a new object each render is
@@ -168,7 +179,8 @@ export function MapScreen() {
   const [worlds, setWorlds] = useState<World[]>([]);
   const [markers, setMarkers] = useState<Marker[]>([]);
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
-  const palette = useMemo(() => mapPalette(), []);
+  // With the x-ray on, the rock is dimmed so the buildings under it show.
+  const palette = useMemo(() => mapPalette(xray), [xray]);
 
   useEffect(() => {
     const c = new MapClient(moduleUrl());
@@ -275,8 +287,8 @@ export function MapScreen() {
           world={world}
           palette={palette}
           background={SPACE}
-          overlays={NO_OVERLAYS}
-          visible={ALL_VISIBLE}
+          overlays={OVERLAYS}
+          visible={xray ? XRAY_ON : XRAY_OFF}
           markers={markers}
           describe={describe}
           ruler={false}
@@ -315,6 +327,28 @@ export function MapScreen() {
                 </MenuItem>
               ))}
             </TextField>
+            <FormControlLabel
+              control={
+                <Switch
+                  size="small"
+                  checked={xray}
+                  onChange={(e) =>
+                    go(
+                      withSwitches(
+                        params,
+                        SWITCHES,
+                        e.target.checked ? { [XRAY]: {} } : {},
+                      ),
+                    )
+                  }
+                />
+              }
+              label={
+                <Typography variant="body2">
+                  <FormattedMessage id="pages.map.xray" />
+                </Typography>
+              }
+            />
             {client && seed && worlds.length === 0 ? (
               <Typography variant="caption" color="text.secondary">
                 <FormattedMessage id="pages.map.unknownSeed" />

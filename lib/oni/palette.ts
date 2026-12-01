@@ -28,10 +28,36 @@ const STRUCTURE_COLOUR: Record<string, [number, number, number]> = {
 // 256 RGBA entries for the tile's bytes: 0 is vacuum or space (transparent, so
 // the background shows), n is element n − 1, then the built classes. Every
 // entry is opaque: a canvas would zero the colour of a transparent pixel.
-export function mapPalette(): Uint8ClampedArray {
+// With the x-ray on, a solid's colour keeps this share of its brightness, so
+// the buildings under the rock stand out (our own choice).
+const XRAY_DIM = 0.35;
+
+// Which elements are solid, in the tile's order.
+const SOLID: boolean[] = generator.solid;
+
+// The x-ray layer's classes (overlay layer 1's bytes 1, 2, …) and the colour
+// of each: our own choice, bright against the dimmed rock.
+export const XRAY_CLASSES: string[] = generator.xray;
+const XRAY_COLOUR: Record<string, [number, number, number]> = {
+  place: [255, 193, 7],
+  building: [255, 82, 82],
+  structure: [224, 224, 224],
+};
+
+// The x-ray overlay's palette: 0 transparent, each class opaque.
+export function xrayPalette(): Uint8ClampedArray {
+  const p = new Uint8ClampedArray(256 * 4);
+  XRAY_CLASSES.forEach((key, i) => {
+    p.set([...(XRAY_COLOUR[key] ?? UNKNOWN), 255], (i + 1) * 4);
+  });
+  return p;
+}
+
+export function mapPalette(xray = false): Uint8ClampedArray {
   const p = new Uint8ClampedArray(256 * 4);
   ELEMENT_COLOUR.forEach(([r, g, b], i) => {
-    p.set([r, g, b, 255], (i + 1) * 4);
+    const k = xray && SOLID[i] ? XRAY_DIM : 1;
+    p.set([r * k, g * k, b * k, 255], (i + 1) * 4);
   });
   STRUCTURES.forEach((key, i) => {
     p.set(
