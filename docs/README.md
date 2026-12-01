@@ -3,5 +3,6 @@
 - [crafting.md](crafting.md) — the Database's recipes, buildings and elements: the data, the pages, the limits.
 - [geysers.md](geysers.md) — the Database's geyser table: its data, columns and names.
 - [map.md](map.md) — the map: its address, data, what a cell and a place show, the limits.
+- [packs.md](packs.md) — the guides on Spaced Out! and the packs: their text, their lists from the game's data.
 - [menu.md](menu.md) — the menu: one list in `lib/menu.ts`, the shared header and the index pages built from it.
 - [seo.md](seo.md) — the section's semantic core, menu and link map.
