@@ -1,0 +1,4837 @@
+{
+  "comets": {
+    "AlgaeComet": {
+      "element": "Algae",
+      "elementName": "Algae",
+      "fallingC": [37.0, 50.0],
+      "landsC": [37.0, 50.0],
+      "loose": [2, 4],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": 125.0,
+      "name": "Algae Meteor",
+      "specificHeat": 0.20000000298023224,
+      "tiles": 0
+    },
+    "BleachStoneComet": {
+      "element": "BleachStone",
+      "elementName": "Bleach Stone",
+      "fallingC": [37.0, 50.0],
+      "landsC": [37.0, 50.0],
+      "loose": [2, 4],
+      "mass": [160, 240.00002],
+      "material": true,
+      "meltsC": 668.8499755859375,
+      "name": "Bleach Stone Meteor",
+      "specificHeat": 0.5,
+      "tiles": 1
+    },
+    "CopperCometConfig": {
+      "element": "Cuprite",
+      "elementName": "Copper Ore",
+      "fallingC": [50.0, 150.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [2, 4],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": 1083.8499755859375,
+      "name": "Copper Meteor",
+      "specificHeat": 0.38600000739097595,
+      "tiles": 0
+    },
+    "DieselMooComet": {
+      "element": "Creature",
+      "elementName": "Genetic Ooze",
+      "fallingC": [23.0, 45.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [0, 0],
+      "mass": [100, 200],
+      "material": false,
+      "meltsC": 9726.849609375,
+      "name": "Husky Mooteor",
+      "specificHeat": 3.4700000286102295,
+      "tiles": 0
+    },
+    "DustComet": {
+      "element": "Regolith",
+      "elementName": "Regolith",
+      "fallingC": [-49.99999999999997, -19.99999999999997],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [0, 0],
+      "mass": [0.2, 0.5],
+      "material": true,
+      "meltsC": 1409.8499755859375,
+      "name": "Dust Meteor",
+      "specificHeat": 0.20000000298023224,
+      "tiles": 0
+    },
+    "FoodComet": {
+      "element": "Creature",
+      "elementName": "Genetic Ooze",
+      "fallingC": [25.0, 30.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [0, 0],
+      "mass": [0.2, 0.5],
+      "material": false,
+      "meltsC": 9726.849609375,
+      "name": "Snack Bomb",
+      "specificHeat": 3.4700000286102295,
+      "tiles": 0
+    },
+    "FullereneComet": {
+      "element": "Fullerene",
+      "elementName": "Fullerene",
+      "fallingC": [50.0, 150.0],
+      "landsC": [50.0, 150.0],
+      "loose": [2, 4],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": 3926.85009765625,
+      "name": "Fullerene Meteor",
+      "specificHeat": 0.949999988079071,
+      "tiles": 0
+    },
+    "GassyMoo": {
+      "element": "Creature",
+      "elementName": "Genetic Ooze",
+      "fallingC": [23.0, 45.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [0, 0],
+      "mass": [100, 200],
+      "material": false,
+      "meltsC": 9726.849609375,
+      "name": "Gassy Mooteor",
+      "specificHeat": 3.4700000286102295,
+      "tiles": 0
+    },
+    "GoldComet": {
+      "element": "GoldAmalgam",
+      "elementName": "Gold Amalgam",
+      "fallingC": [50.0, 150.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [2, 4],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": 1063.8499755859375,
+      "name": "Gold Meteor",
+      "specificHeat": 0.15000000596046448,
+      "tiles": 0
+    },
+    "HardIceComet": {
+      "element": "CrushedIce",
+      "elementName": "Crushed Ice",
+      "fallingC": [-99.99999999999997, -24.99999999999997],
+      "landsC": [-99.99999999999997, -24.99999999999997],
+      "loose": [0, 0],
+      "mass": [48, 72],
+      "material": true,
+      "meltsC": -0.649993896484375,
+      "name": "Ice Meteor",
+      "specificHeat": 2.049999952316284,
+      "tiles": 6
+    },
+    "IridiumComet": {
+      "element": "Iridium",
+      "elementName": "Iridium",
+      "fallingC": [200.0, 275.0],
+      "landsC": [200.0, 275.0],
+      "loose": [2, 4],
+      "mass": [10, 100],
+      "material": true,
+      "meltsC": 2445.85009765625,
+      "name": "Iridium Meteor",
+      "specificHeat": 0.13099999725818634,
+      "tiles": 0
+    },
+    "IronComet": {
+      "element": "Iron",
+      "elementName": "Iron",
+      "fallingC": [50.0, 150.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [2, 4],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": 1534.8499755859375,
+      "name": "Iron Meteor",
+      "specificHeat": 0.4490000009536743,
+      "tiles": 0
+    },
+    "LightDustComet": {
+      "element": "Regolith",
+      "elementName": "Regolith",
+      "fallingC": [-49.99999999999997, -19.99999999999997],
+      "landsC": [-49.99999999999997, -19.99999999999997],
+      "loose": [1, 2],
+      "mass": [10, 14],
+      "material": true,
+      "meltsC": 1409.8499755859375,
+      "name": "Dust Fluff Meteor",
+      "specificHeat": 0.20000000298023224,
+      "tiles": 0
+    },
+    "NuclearWasteComet": {
+      "element": "Corium",
+      "elementName": "Corium",
+      "fallingC": [200.0, 300.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [0, 0],
+      "mass": [1, 1],
+      "material": true,
+      "meltsC": 626.8499755859375,
+      "name": "Radioactive Meteor",
+      "specificHeat": 7.440000057220459,
+      "tiles": 1
+    },
+    "OxyliteComet": {
+      "element": "OxyRock",
+      "elementName": "Oxylite",
+      "fallingC": [37.0, 50.0],
+      "landsC": [37.0, 50.0],
+      "loose": [0, 0],
+      "mass": [960, 1440.0001],
+      "material": true,
+      "meltsC": 1409.8499755859375,
+      "name": "Oxylite Meteor",
+      "specificHeat": 1.0,
+      "tiles": 6
+    },
+    "PhosphoricComet": {
+      "element": "Phosphorite",
+      "elementName": "Phosphorite",
+      "fallingC": [37.0, 50.0],
+      "landsC": [37.0, 50.0],
+      "loose": [1, 2],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": 243.85000610351562,
+      "name": "Phosphoric Meteor",
+      "specificHeat": 0.15000000596046448,
+      "tiles": 0
+    },
+    "RockComet": {
+      "element": "Regolith",
+      "elementName": "Regolith",
+      "fallingC": [50.0, 150.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [0, 0],
+      "mass": [4800, 7200],
+      "material": true,
+      "meltsC": 1409.8499755859375,
+      "name": "Rock Meteor",
+      "specificHeat": 0.20000000298023224,
+      "tiles": 6
+    },
+    "SatelliteCometComet": {
+      "element": "Aluminum",
+      "elementName": "Aluminum",
+      "fallingC": [200.0, 300.0],
+      "landsC": [226.85000000000002, 426.85],
+      "loose": [8, 8],
+      "mass": [100, 200],
+      "material": true,
+      "meltsC": 660.300048828125,
+      "name": "Defunct Satellite",
+      "specificHeat": 0.9100000262260437,
+      "tiles": 0
+    },
+    "SlimeComet": {
+      "element": "SlimeMold",
+      "elementName": "Slime",
+      "fallingC": [37.0, 50.0],
+      "landsC": [37.0, 50.0],
+      "loose": [1, 2],
+      "mass": [320, 480.00003],
+      "material": true,
+      "meltsC": 125.0,
+      "name": "Slime Meteor",
+      "specificHeat": 0.20000000298023224,
+      "tiles": 2
+    },
+    "SnowballComet": {
+      "element": "Snow",
+      "elementName": "Snow",
+      "fallingC": [-19.99999999999997, -10.0],
+      "landsC": [-19.99999999999997, -10.0],
+      "loose": [0, 0],
+      "mass": [3, 20],
+      "material": true,
+      "meltsC": -0.649993896484375,
+      "name": "Snow Meteor",
+      "specificHeat": 2.049999952316284,
+      "tiles": 3
+    },
+    "SpaceTreeSeedComet": {
+      "element": "Snow",
+      "elementName": "Snow",
+      "fallingC": [-19.99999999999997, -10.0],
+      "landsC": [-19.99999999999997, -10.0],
+      "loose": [0, 0],
+      "mass": [50, 100],
+      "material": true,
+      "meltsC": -0.649993896484375,
+      "name": "Bonbon Meteor",
+      "specificHeat": 2.049999952316284,
+      "tiles": 3
+    },
+    "UraniumComet": {
+      "element": "UraniumOre",
+      "elementName": "Uranium Ore",
+      "fallingC": [50.0, 130.0],
+      "landsC": [50.0, 130.0],
+      "loose": [1, 2],
+      "mass": [480, 720.00006],
+      "material": true,
+      "meltsC": 132.85000610351562,
+      "name": "Uranium Meteor",
+      "specificHeat": 1.0,
+      "tiles": 6
+    }
+  },
+  "events": {
+    "ClusterBiologicalShower": {
+      "cycles": 0.5,
+      "minutes": 5.0
+    },
+    "ClusterCopperShower": {
+      "cycles": 0.25,
+      "minutes": 2.5
+    },
+    "ClusterGoldShower": {
+      "cycles": 0.125,
+      "minutes": 1.25
+    },
+    "ClusterIceAndTreesShower": {
+      "cycles": 0.5,
+      "minutes": 5.0
+    },
+    "ClusterIceShower": {
+      "cycles": 0.5,
+      "minutes": 5.0
+    },
+    "ClusterIronShower": {
+      "cycles": 0.5,
+      "minutes": 5.0
+    },
+    "ClusterOxyliteShower": {
+      "cycles": 0.5,
+      "minutes": 5.0
+    },
+    "ClusterSnowShower": {
+      "cycles": 1.0,
+      "minutes": 10.0
+    },
+    "ClusterUraniumShower": {
+      "cycles": 0.25,
+      "minutes": 2.5
+    },
+    "GassyMooteorEvent": {
+      "cycles": 0.02500000037252903,
+      "minutes": 0.25
+    },
+    "MeteorShowerCopperEvent": {
+      "cycles": 7.0,
+      "minutes": 70.0
+    },
+    "MeteorShowerDustEvent": {
+      "cycles": 15.0,
+      "minutes": 150.0
+    },
+    "MeteorShowerGoldEvent": {
+      "cycles": 5.0,
+      "minutes": 50.0
+    },
+    "MeteorShowerIronEvent": {
+      "cycles": 10.0,
+      "minutes": 100.0
+    }
+  },
+  "magma": {
+    "defaultC": 1726.8499755859375,
+    "name": "Magma",
+    "specificHeat": 1.0
+  },
+  "referenceC": 20.0,
+  "worlds": [
+    {
+      "id": "dlc2::worlds/CeresBaseGameAsteroid",
+      "kdtuPerCycle": -18783.85546875,
+      "kgPerCycle": 192.0,
+      "seasons": [
+        {
+          "fromCycle": 10,
+          "period": 20.0,
+          "season": "CeresMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 214.2857208251953,
+                "drops": [
+                  {
+                    "comet": "SpaceTreeSeedComet",
+                    "count": 8.571429252624512,
+                    "kdtu": -46125.0,
+                    "kg": 642.857177734375
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 17.142858505249023,
+                    "kdtu": -173957.15625,
+                    "kg": 1028.571533203125
+                  },
+                  {
+                    "comet": "SnowballComet",
+                    "count": 188.57142639160156,
+                    "kdtu": -155594.984375,
+                    "kg": 2168.5712890625
+                  }
+                ],
+                "kdtu": -375677.125,
+                "kg": 3840.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceAndTreesShower"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "dlc2::worlds/CeresBaseGameShatteredAsteroid",
+      "kdtuPerCycle": -18783.85546875,
+      "kgPerCycle": 192.0,
+      "seasons": [
+        {
+          "fromCycle": 10,
+          "period": 20.0,
+          "season": "CeresMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 214.2857208251953,
+                "drops": [
+                  {
+                    "comet": "SpaceTreeSeedComet",
+                    "count": 8.571429252624512,
+                    "kdtu": -46125.0,
+                    "kg": 642.857177734375
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 17.142858505249023,
+                    "kdtu": -173957.15625,
+                    "kg": 1028.571533203125
+                  },
+                  {
+                    "comet": "SnowballComet",
+                    "count": 188.57142639160156,
+                    "kdtu": -155594.984375,
+                    "kg": 2168.5712890625
+                  }
+                ],
+                "kdtu": -375677.125,
+                "kg": 3840.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceAndTreesShower"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "dlc2::worlds/CeresClassicAsteroid",
+      "kdtuPerCycle": -17609.865234375,
+      "kgPerCycle": 180.0,
+      "seasons": [
+        {
+          "fromCycle": 10,
+          "period": 20.0,
+          "season": "CeresMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SpaceTreeSeedComet",
+                    "count": 8.035714149475098,
+                    "kdtu": -43242.1875,
+                    "kg": 602.6785888671875
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 16.071428298950195,
+                    "kdtu": -163084.8125,
+                    "kg": 964.2857055664062
+                  },
+                  {
+                    "comet": "SnowballComet",
+                    "count": 176.78570556640625,
+                    "kdtu": -145870.3125,
+                    "kg": 2033.03564453125
+                  }
+                ],
+                "kdtu": -352197.3125,
+                "kg": 3600.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceAndTreesShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "dlc2::worlds/CeresClassicShatteredAsteroid",
+      "kdtuPerCycle": -17609.865234375,
+      "kgPerCycle": 180.0,
+      "seasons": [
+        {
+          "fromCycle": 10,
+          "period": 20.0,
+          "season": "CeresMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SpaceTreeSeedComet",
+                    "count": 8.035714149475098,
+                    "kdtu": -43242.1875,
+                    "kg": 602.6785888671875
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 16.071428298950195,
+                    "kdtu": -163084.8125,
+                    "kg": 964.2857055664062
+                  },
+                  {
+                    "comet": "SnowballComet",
+                    "count": 176.78570556640625,
+                    "kdtu": -145870.3125,
+                    "kg": 2033.03564453125
+                  }
+                ],
+                "kdtu": -352197.3125,
+                "kg": 3600.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceAndTreesShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "dlc2::worlds/CeresSpacedOutAsteroid",
+      "kdtuPerCycle": -11739.9111328125,
+      "kgPerCycle": 120.0,
+      "seasons": [
+        {
+          "fromCycle": 10,
+          "period": 20.0,
+          "season": "CeresMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 133.92857360839844,
+                "drops": [
+                  {
+                    "comet": "SpaceTreeSeedComet",
+                    "count": 5.357142925262451,
+                    "kdtu": -28828.125,
+                    "kg": 401.78570556640625
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 10.714285850524902,
+                    "kdtu": -108723.21875,
+                    "kg": 642.857177734375
+                  },
+                  {
+                    "comet": "SnowballComet",
+                    "count": 117.85714721679688,
+                    "kdtu": -97246.875,
+                    "kg": 1355.357177734375
+                  }
+                ],
+                "kdtu": -234798.21875,
+                "kg": 2400.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceAndTreesShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "dlc2::worlds/MiniShatteredStartAsteroid",
+      "kdtuPerCycle": 11671.6669921875,
+      "kgPerCycle": 597.2916259765625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniCeresStartShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            },
+            {
+              "drops": {
+                "comets": 100.0,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 66.66666412353516,
+                    "kdtu": -55008.328125,
+                    "kg": 766.6666259765625
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 33.33333206176758,
+                    "kdtu": -4400.0,
+                    "kg": 400.0
+                  }
+                ],
+                "kdtu": -59408.328125,
+                "kg": 1166.6666259765625,
+                "seconds": 600.0
+              },
+              "event": "ClusterSnowShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "dlc2::worlds/MiniShatteredWarpAsteroid",
+      "kdtuPerCycle": -9391.927734375,
+      "kgPerCycle": 96.0,
+      "seasons": [
+        {
+          "fromCycle": 10,
+          "period": 20.0,
+          "season": "CeresMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SpaceTreeSeedComet",
+                    "count": 4.285714626312256,
+                    "kdtu": -23062.5,
+                    "kg": 321.4285888671875
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 8.571429252624512,
+                    "kdtu": -86978.578125,
+                    "kg": 514.2857666015625
+                  },
+                  {
+                    "comet": "SnowballComet",
+                    "count": 94.28571319580078,
+                    "kdtu": -77797.4921875,
+                    "kg": 1084.28564453125
+                  }
+                ],
+                "kdtu": -187838.5625,
+                "kg": 1920.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceAndTreesShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "dlc4::worlds/PrehistoricBaseGameAsteroid",
+      "kdtuPerCycle": 76280.0234375,
+      "kgPerCycle": 1241.104736328125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 50.0,
+          "season": "PrehistoricMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 60.0,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 40.0,
+                    "kdtu": 54484.28515625,
+                    "kg": 460.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 20.0,
+                    "kdtu": 7364400.0,
+                    "kg": 120000.0
+                  }
+                ],
+                "kdtu": 7418884.5,
+                "kg": 120460.0,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 66.66666412353516,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 38.095237731933594,
+                    "kdtu": 60358.859375,
+                    "kg": 438.0952453613281
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 9.523809432983398,
+                    "kdtu": 204.56668090820312,
+                    "kg": 3.3333332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 19.047618865966797,
+                    "kdtu": -2514.285888671875,
+                    "kg": 228.57142639160156
+                  }
+                ],
+                "kdtu": 58049.140625,
+                "kg": 670.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 75.0,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 42.85714340209961,
+                    "kdtu": 22684.982421875,
+                    "kg": 492.8571472167969
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.714285850524902,
+                    "kdtu": 3945214.5,
+                    "kg": 64285.71484375
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 21.428571701049805,
+                    "kdtu": -2828.5712890625,
+                    "kg": 257.1428527832031
+                  }
+                ],
+                "kdtu": 3965071.0,
+                "kg": 65035.71484375,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "dlc4::worlds/PrehistoricClassicAsteroid",
+      "kdtuPerCycle": 71512.5234375,
+      "kgPerCycle": 1163.53564453125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 50.0,
+          "season": "PrehistoricMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 62.499996185302734,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 35.71428298950195,
+                    "kdtu": 56586.42578125,
+                    "kg": 410.7142639160156
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 8.928570747375488,
+                    "kdtu": 191.78123474121094,
+                    "kg": 3.124999761581421
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 17.857141494750977,
+                    "kdtu": -2357.142822265625,
+                    "kg": 214.28570556640625
+                  }
+                ],
+                "kdtu": 54421.0625,
+                "kg": 628.125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 70.3125,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 40.17856979370117,
+                    "kdtu": 21267.171875,
+                    "kg": 462.0535583496094
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.044642448425293,
+                    "kdtu": 3698638.5,
+                    "kg": 60267.85546875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 20.089284896850586,
+                    "kdtu": -2651.78564453125,
+                    "kg": 241.0714111328125
+                  }
+                ],
+                "kdtu": 3717254.0,
+                "kg": 60970.98046875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "dlc4::worlds/PrehistoricShatteredBaseGameAsteroid",
+      "kdtuPerCycle": 76280.0234375,
+      "kgPerCycle": 1241.104736328125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 50.0,
+          "season": "PrehistoricMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 60.0,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 40.0,
+                    "kdtu": 54484.28515625,
+                    "kg": 460.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 20.0,
+                    "kdtu": 7364400.0,
+                    "kg": 120000.0
+                  }
+                ],
+                "kdtu": 7418884.5,
+                "kg": 120460.0,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 66.66666412353516,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 38.095237731933594,
+                    "kdtu": 60358.859375,
+                    "kg": 438.0952453613281
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 9.523809432983398,
+                    "kdtu": 204.56668090820312,
+                    "kg": 3.3333332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 19.047618865966797,
+                    "kdtu": -2514.285888671875,
+                    "kg": 228.57142639160156
+                  }
+                ],
+                "kdtu": 58049.140625,
+                "kg": 670.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 75.0,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 42.85714340209961,
+                    "kdtu": 22684.982421875,
+                    "kg": 492.8571472167969
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.714285850524902,
+                    "kdtu": 3945214.5,
+                    "kg": 64285.71484375
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 21.428571701049805,
+                    "kdtu": -2828.5712890625,
+                    "kg": 257.1428527832031
+                  }
+                ],
+                "kdtu": 3965071.0,
+                "kg": 65035.71484375,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "dlc4::worlds/PrehistoricShatteredClassicAsteroid",
+      "kdtuPerCycle": 71512.5234375,
+      "kgPerCycle": 1163.53564453125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 50.0,
+          "season": "PrehistoricMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 62.499996185302734,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 35.71428298950195,
+                    "kdtu": 56586.42578125,
+                    "kg": 410.7142639160156
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 8.928570747375488,
+                    "kdtu": 191.78123474121094,
+                    "kg": 3.124999761581421
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 17.857141494750977,
+                    "kdtu": -2357.142822265625,
+                    "kg": 214.28570556640625
+                  }
+                ],
+                "kdtu": 54421.0625,
+                "kg": 628.125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 70.3125,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 40.17856979370117,
+                    "kdtu": 21267.171875,
+                    "kg": 462.0535583496094
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.044642448425293,
+                    "kdtu": 3698638.5,
+                    "kg": 60267.85546875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 20.089284896850586,
+                    "kdtu": -2651.78564453125,
+                    "kg": 241.0714111328125
+                  }
+                ],
+                "kdtu": 3717254.0,
+                "kg": 60970.98046875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "dlc4::worlds/PrehistoricSpacedOutAsteroid",
+      "kdtuPerCycle": 47675.015625,
+      "kgPerCycle": 775.6905517578125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 50.0,
+          "season": "PrehistoricMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 25.0,
+                    "kdtu": 34052.6796875,
+                    "kg": 287.5
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 12.5,
+                    "kdtu": 4602750.0,
+                    "kg": 75000.0
+                  }
+                ],
+                "kdtu": 4636802.5,
+                "kg": 75287.5,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "dlc5::worlds/AquaticBaseGameAsteroid",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "dlc5::worlds/AquaticClassicAsteroid",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/IdealLandingSite",
+      "kdtuPerCycle": 26313.75,
+      "kgPerCycle": 1136.25,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "SpacedOutStyleRocketMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MediumForestyRadioactiveVanillaWarpPlanet",
+      "kdtuPerCycle": 62861.2578125,
+      "kgPerCycle": 1026.65185546875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/MediumForestyWasteland",
+      "kdtuPerCycle": 62861.2578125,
+      "kgPerCycle": 1026.65185546875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/MediumRadioactiveVanillaWarpPlanet",
+      "kdtuPerCycle": 62861.2578125,
+      "kgPerCycle": 1026.65185546875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/MediumSandyRadioactiveVanillaWarpPlanet",
+      "kdtuPerCycle": 62861.2578125,
+      "kgPerCycle": 1026.65185546875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/MediumSandySwamp",
+      "kdtuPerCycle": 62861.2578125,
+      "kgPerCycle": 1026.65185546875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/MediumSwampy",
+      "kdtuPerCycle": 62861.2578125,
+      "kgPerCycle": 1026.65185546875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 46.875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 26.785715103149414,
+                    "kdtu": 14178.115234375,
+                    "kg": 308.0357360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 6.6964287757873535,
+                    "kdtu": 2465759.25,
+                    "kg": 40178.57421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 13.392857551574707,
+                    "kdtu": -1767.8572998046875,
+                    "kg": 160.71429443359375
+                  }
+                ],
+                "kdtu": 2478169.5,
+                "kg": 40647.32421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/MetalHeavyLandingSite",
+      "kdtuPerCycle": 26313.75,
+      "kgPerCycle": 1136.25,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "SpacedOutStyleRocketMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniBadlands",
+      "kdtuPerCycle": -7749.73193359375,
+      "kgPerCycle": 78.92857360839844,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniBadlandsMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 100.0,
+                    "kdtu": -82512.5,
+                    "kg": 1150.0
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 7.142857551574707,
+                    "kdtu": -72482.140625,
+                    "kg": 428.5714416503906
+                  }
+                ],
+                "kdtu": -154994.640625,
+                "kg": 1578.5714111328125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniBadlandsStart",
+      "kdtuPerCycle": -7749.73193359375,
+      "kgPerCycle": 78.92857360839844,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniBadlandsMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 100.0,
+                    "kdtu": -82512.5,
+                    "kg": 1150.0
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 7.142857551574707,
+                    "kdtu": -72482.140625,
+                    "kg": 428.5714416503906
+                  }
+                ],
+                "kdtu": -154994.640625,
+                "kg": 1578.5714111328125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniBadlandsWarp",
+      "kdtuPerCycle": -7749.73193359375,
+      "kgPerCycle": 78.92857360839844,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniBadlandsMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 100.0,
+                    "kdtu": -82512.5,
+                    "kg": 1150.0
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 7.142857551574707,
+                    "kdtu": -72482.140625,
+                    "kg": 428.5714416503906
+                  }
+                ],
+                "kdtu": -154994.640625,
+                "kg": 1578.5714111328125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniForestFrozen",
+      "kdtuPerCycle": 26313.75,
+      "kgPerCycle": 1136.25,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniForestFrozenMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniForestFrozenStart",
+      "kdtuPerCycle": 26313.75,
+      "kgPerCycle": 1136.25,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniForestFrozenMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniForestFrozenWarp",
+      "kdtuPerCycle": 26313.75,
+      "kgPerCycle": 1136.25,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniForestFrozenMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniMetallicSwampy",
+      "kdtuPerCycle": 50767.9453125,
+      "kgPerCycle": 1070.134033203125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniMetallicSwampyMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 50.0,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 25.0,
+                    "kdtu": 47000.0,
+                    "kg": 10000.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 12.5,
+                    "kdtu": 675.625,
+                    "kg": 143.75
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 12.5,
+                    "kdtu": 506.71875,
+                    "kg": 143.75
+                  }
+                ],
+                "kdtu": 48182.34375,
+                "kg": 10287.5,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            },
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 21.428571701049805,
+                    "kdtu": 11342.4912109375,
+                    "kg": 246.42857360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 5.357142925262451,
+                    "kdtu": 1972607.25,
+                    "kg": 32142.857421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 10.714285850524902,
+                    "kdtu": -1414.28564453125,
+                    "kg": 128.57142639160156
+                  }
+                ],
+                "kdtu": 1982535.5,
+                "kg": 32517.857421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniMetallicSwampyStart",
+      "kdtuPerCycle": 50767.9453125,
+      "kgPerCycle": 1070.134033203125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniMetallicSwampyMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 50.0,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 25.0,
+                    "kdtu": 47000.0,
+                    "kg": 10000.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 12.5,
+                    "kdtu": 675.625,
+                    "kg": 143.75
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 12.5,
+                    "kdtu": 506.71875,
+                    "kg": 143.75
+                  }
+                ],
+                "kdtu": 48182.34375,
+                "kg": 10287.5,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            },
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 21.428571701049805,
+                    "kdtu": 11342.4912109375,
+                    "kg": 246.42857360839844
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 5.357142925262451,
+                    "kdtu": 1972607.25,
+                    "kg": 32142.857421875
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 10.714285850524902,
+                    "kdtu": -1414.28564453125,
+                    "kg": 128.57142639160156
+                  }
+                ],
+                "kdtu": 1982535.5,
+                "kg": 32517.857421875,
+                "seconds": 75.0
+              },
+              "event": "ClusterGoldShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniRadioactiveOcean",
+      "kdtuPerCycle": 15872.34375,
+      "kgPerCycle": 230.9620819091797,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniRadioactiveOceanMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 16.66666603088379,
+                "drops": [
+                  {
+                    "comet": "UraniumComet",
+                    "count": 7.575757026672363,
+                    "kdtu": 318181.78125,
+                    "kg": 4545.4541015625
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 3.0303030014038086,
+                    "kdtu": 65.08939361572266,
+                    "kg": 1.0606060028076172
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 6.060606002807617,
+                    "kdtu": -800.0,
+                    "kg": 72.7272720336914
+                  }
+                ],
+                "kdtu": 317446.875,
+                "kg": 4619.24169921875,
+                "seconds": 150.0
+              },
+              "event": "ClusterUraniumShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniRadioactiveOceanStart",
+      "kdtuPerCycle": 15872.34375,
+      "kgPerCycle": 230.9620819091797,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniRadioactiveOceanMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 16.66666603088379,
+                "drops": [
+                  {
+                    "comet": "UraniumComet",
+                    "count": 7.575757026672363,
+                    "kdtu": 318181.78125,
+                    "kg": 4545.4541015625
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 3.0303030014038086,
+                    "kdtu": 65.08939361572266,
+                    "kg": 1.0606060028076172
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 6.060606002807617,
+                    "kdtu": -800.0,
+                    "kg": 72.7272720336914
+                  }
+                ],
+                "kdtu": 317446.875,
+                "kg": 4619.24169921875,
+                "seconds": 150.0
+              },
+              "event": "ClusterUraniumShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniRadioactiveOceanWarp",
+      "kdtuPerCycle": 15872.34375,
+      "kgPerCycle": 230.9620819091797,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "MiniRadioactiveOceanMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 16.66666603088379,
+                "drops": [
+                  {
+                    "comet": "UraniumComet",
+                    "count": 7.575757026672363,
+                    "kdtu": 318181.78125,
+                    "kg": 4545.4541015625
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 3.0303030014038086,
+                    "kdtu": 65.08939361572266,
+                    "kg": 1.0606060028076172
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 6.060606002807617,
+                    "kdtu": -800.0,
+                    "kg": 72.7272720336914
+                  }
+                ],
+                "kdtu": 317446.875,
+                "kg": 4619.24169921875,
+                "seconds": 150.0
+              },
+              "event": "ClusterUraniumShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/MiniRegolithMoonlet",
+      "kdtuPerCycle": 590414.75,
+      "kgPerCycle": 9670.15234375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "RegolithMoonMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 675.0,
+                "drops": [
+                  {
+                    "comet": "RockComet",
+                    "count": 96.42857360839844,
+                    "kdtu": 35506932.0,
+                    "kg": 578571.4375
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 578.5714111328125,
+                    "kdtu": 12427.423828125,
+                    "kg": 202.49998474121094
+                  }
+                ],
+                "kdtu": 35519360.0,
+                "kg": 578773.9375,
+                "seconds": 2250.0
+              },
+              "event": "MeteorShowerDustEvent"
+            },
+            {
+              "drops": {
+                "comets": 25.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 14.285714149475098,
+                    "kdtu": 22634.5703125,
+                    "kg": 164.28570556640625
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 3.5714285373687744,
+                    "kdtu": 76.7125015258789,
+                    "kg": 1.25
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 7.142857074737549,
+                    "kdtu": -942.8572387695312,
+                    "kg": 85.71428680419922
+                  }
+                ],
+                "kdtu": 21768.42578125,
+                "kg": 251.25,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 80.35713958740234,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 75.0,
+                    "kdtu": -61884.375,
+                    "kg": 862.5
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 5.357142448425293,
+                    "kdtu": -54361.60546875,
+                    "kg": 321.4285583496094
+                  }
+                ],
+                "kdtu": -116245.984375,
+                "kg": 1183.9285888671875,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            }
+          ]
+        }
+      ],
+      "width": 96.0
+    },
+    {
+      "id": "expansion1::worlds/MooMoonlet",
+      "kdtuPerCycle": 0.0,
+      "kgPerCycle": 0.0,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "GassyMooteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1.8000000715255737,
+                "drops": [
+                  {
+                    "comet": "GassyMoo",
+                    "count": 1.8000000715255737,
+                    "kdtu": 0.0,
+                    "kg": 0.0
+                  }
+                ],
+                "kdtu": 0.0,
+                "kg": 0.0,
+                "seconds": 15.0
+              },
+              "event": "GassyMooteorEvent"
+            }
+          ]
+        }
+      ],
+      "width": 96.0
+    },
+    {
+      "id": "expansion1::worlds/OilRichWarpTarget",
+      "kdtuPerCycle": 60043.83203125,
+      "kgPerCycle": 1201.6011962890625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "SpacedOutStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 30.0,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 20.0,
+                    "kdtu": 27242.142578125,
+                    "kg": 230.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.0,
+                    "kdtu": 3682200.0,
+                    "kg": 60000.0
+                  }
+                ],
+                "kdtu": 3709442.25,
+                "kg": 60230.0,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 100.0,
+                    "kdtu": -82512.5,
+                    "kg": 1150.0
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 7.142857551574707,
+                    "kdtu": -72482.140625,
+                    "kg": 428.5714416503906
+                  }
+                ],
+                "kdtu": -154994.640625,
+                "kg": 1578.5714111328125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 50.0,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 25.0,
+                    "kdtu": 47000.0,
+                    "kg": 10000.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 12.5,
+                    "kdtu": 675.625,
+                    "kg": 143.75
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 12.5,
+                    "kdtu": 506.71875,
+                    "kg": 143.75
+                  }
+                ],
+                "kdtu": 48182.34375,
+                "kg": 10287.5,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/RegolithMoonlet",
+      "kdtuPerCycle": 984024.375,
+      "kgPerCycle": 16116.9189453125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "RegolithMoonMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1125.0,
+                "drops": [
+                  {
+                    "comet": "RockComet",
+                    "count": 160.7142791748047,
+                    "kdtu": 59178216.0,
+                    "kg": 964285.6875
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 964.2857055664062,
+                    "kdtu": 20712.375,
+                    "kg": 337.5
+                  }
+                ],
+                "kdtu": 59198928.0,
+                "kg": 964623.1875,
+                "seconds": 2250.0
+              },
+              "event": "MeteorShowerDustEvent"
+            },
+            {
+              "drops": {
+                "comets": 41.66666793823242,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 23.809524536132812,
+                    "kdtu": 37724.2890625,
+                    "kg": 273.8095397949219
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 5.952381134033203,
+                    "kdtu": 127.85416412353516,
+                    "kg": 2.0833332538604736
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 11.904762268066406,
+                    "kdtu": -1571.4287109375,
+                    "kg": 142.85714721679688
+                  }
+                ],
+                "kdtu": 36280.71484375,
+                "kg": 418.7500305175781,
+                "seconds": 300.0
+              },
+              "event": "ClusterIronShower"
+            },
+            {
+              "drops": {
+                "comets": 133.92857360839844,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 125.0,
+                    "kdtu": -103140.625,
+                    "kg": 1437.5
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 8.928571701049805,
+                    "kdtu": -90602.671875,
+                    "kg": 535.7142944335938
+                  }
+                ],
+                "kdtu": -193743.296875,
+                "kg": 1973.21435546875,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            }
+          ]
+        }
+      ],
+      "width": 160.0
+    },
+    {
+      "id": "expansion1::worlds/StrangeAsteroidKleiFest2023Cluster",
+      "kdtuPerCycle": 178255.109375,
+      "kgPerCycle": 3567.25341796875,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 89.0625,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 59.375,
+                    "kdtu": 80875.1171875,
+                    "kg": 682.8125
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 29.6875,
+                    "kdtu": 10931531.0,
+                    "kg": 178125.0
+                  }
+                ],
+                "kdtu": 11012406.0,
+                "kg": 178807.8125,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 318.08038330078125,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 296.8750305175781,
+                    "kdtu": -244959.0,
+                    "kg": 3414.062744140625
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 21.205358505249023,
+                    "kdtu": -215181.375,
+                    "kg": 1272.321533203125
+                  }
+                ],
+                "kdtu": -460140.375,
+                "kg": 4686.38427734375,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 148.4375,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 74.21875,
+                    "kdtu": 139531.25,
+                    "kg": 29687.5
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 37.109375,
+                    "kdtu": 2005.76171875,
+                    "kg": 426.7578125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 37.109375,
+                    "kdtu": 1504.3212890625,
+                    "kg": 426.7578125
+                  }
+                ],
+                "kdtu": 143041.34375,
+                "kg": 30541.015625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 380.0
+    },
+    {
+      "id": "expansion1::worlds/SwampyLandingSite",
+      "kdtuPerCycle": 26313.75,
+      "kgPerCycle": 1136.25,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "SpacedOutStyleRocketMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 37.5,
+                "drops": [
+                  {
+                    "comet": "OxyliteComet",
+                    "count": 18.75,
+                    "kdtu": 528750.0,
+                    "kg": 22500.0
+                  },
+                  {
+                    "comet": "LightDustComet",
+                    "count": 18.75,
+                    "kdtu": -2475.0,
+                    "kg": 225.0
+                  }
+                ],
+                "kdtu": 526275.0,
+                "kg": 22725.0,
+                "seconds": 300.0
+              },
+              "event": "ClusterOxyliteShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaArboria",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaAridio",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaBadlands",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaForestDefault",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaOasis",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaOceania",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaSandstoneDefault",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaSandstoneFrozen",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaSwampDefault",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/VanillaVolcanic",
+      "kdtuPerCycle": 112582.1875,
+      "kgPerCycle": 2253.002197265625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "ClassicStyleStartMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 56.25,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 37.5,
+                    "kdtu": 51079.0234375,
+                    "kg": 431.25
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 18.75,
+                    "kdtu": 6904125.0,
+                    "kg": 112500.0
+                  }
+                ],
+                "kdtu": 6955204.0,
+                "kg": 112931.25,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 200.89285278320312,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 187.5,
+                    "kdtu": -154710.9375,
+                    "kg": 2156.25
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 13.39285659790039,
+                    "kdtu": -135904.015625,
+                    "kg": 803.5714111328125
+                  }
+                ],
+                "kdtu": -290614.9375,
+                "kg": 2959.8212890625,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 93.75,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 46.875,
+                    "kdtu": 88125.0,
+                    "kg": 18750.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 23.4375,
+                    "kdtu": 1266.796875,
+                    "kg": 269.53125
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 23.4375,
+                    "kdtu": 950.09765625,
+                    "kg": 269.53125
+                  }
+                ],
+                "kdtu": 90341.890625,
+                "kg": 19289.0625,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 240.0
+    },
+    {
+      "id": "expansion1::worlds/WarpOilySandySwamp",
+      "kdtuPerCycle": 60043.83203125,
+      "kgPerCycle": 1201.6011962890625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "SpacedOutStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 30.0,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 20.0,
+                    "kdtu": 27242.142578125,
+                    "kg": 230.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.0,
+                    "kdtu": 3682200.0,
+                    "kg": 60000.0
+                  }
+                ],
+                "kdtu": 3709442.25,
+                "kg": 60230.0,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 100.0,
+                    "kdtu": -82512.5,
+                    "kg": 1150.0
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 7.142857551574707,
+                    "kdtu": -72482.140625,
+                    "kg": 428.5714416503906
+                  }
+                ],
+                "kdtu": -154994.640625,
+                "kg": 1578.5714111328125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 50.0,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 25.0,
+                    "kdtu": 47000.0,
+                    "kg": 10000.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 12.5,
+                    "kdtu": 675.625,
+                    "kg": 143.75
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 12.5,
+                    "kdtu": 506.71875,
+                    "kg": 143.75
+                  }
+                ],
+                "kdtu": 48182.34375,
+                "kg": 10287.5,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "expansion1::worlds/WarpOilySwamp",
+      "kdtuPerCycle": 60043.83203125,
+      "kgPerCycle": 1201.6011962890625,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 20.0,
+          "season": "SpacedOutStyleWarpMeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 30.0,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 20.0,
+                    "kdtu": 27242.142578125,
+                    "kg": 230.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 10.0,
+                    "kdtu": 3682200.0,
+                    "kg": 60000.0
+                  }
+                ],
+                "kdtu": 3709442.25,
+                "kg": 60230.0,
+                "seconds": 150.0
+              },
+              "event": "ClusterCopperShower"
+            },
+            {
+              "drops": {
+                "comets": 107.14286041259766,
+                "drops": [
+                  {
+                    "comet": "SnowballComet",
+                    "count": 100.0,
+                    "kdtu": -82512.5,
+                    "kg": 1150.0
+                  },
+                  {
+                    "comet": "HardIceComet",
+                    "count": 7.142857551574707,
+                    "kdtu": -72482.140625,
+                    "kg": 428.5714416503906
+                  }
+                ],
+                "kdtu": -154994.640625,
+                "kg": 1578.5714111328125,
+                "seconds": 300.0
+              },
+              "event": "ClusterIceShower"
+            },
+            {
+              "drops": {
+                "comets": 50.0,
+                "drops": [
+                  {
+                    "comet": "SlimeComet",
+                    "count": 25.0,
+                    "kdtu": 47000.0,
+                    "kg": 10000.0
+                  },
+                  {
+                    "comet": "AlgaeComet",
+                    "count": 12.5,
+                    "kdtu": 675.625,
+                    "kg": 143.75
+                  },
+                  {
+                    "comet": "PhosphoricComet",
+                    "count": 12.5,
+                    "kdtu": 506.71875,
+                    "kg": 143.75
+                  }
+                ],
+                "kdtu": 48182.34375,
+                "kg": 10287.5,
+                "seconds": 300.0
+              },
+              "event": "ClusterBiologicalShower"
+            }
+          ]
+        }
+      ],
+      "width": 128.0
+    },
+    {
+      "id": "worlds/Badlands",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/ForestDefault",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/ForestHot",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/ForestLush",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/Oasis",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/Oceania",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/SandstoneDefault",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/SandstoneFrozen",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    },
+    {
+      "id": "worlds/StrangeAsteroidKleiFest2023",
+      "kdtuPerCycle": 5616744.5,
+      "kgPerCycle": 91424.828125,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1781.25,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 222.65625,
+                    "kdtu": 352781.03125,
+                    "kg": 2560.546875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 445.3125,
+                    "kdtu": 163972976.0,
+                    "kg": 2671875.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 1113.28125,
+                    "kdtu": 23912.724609375,
+                    "kg": 389.6484375
+                  }
+                ],
+                "kdtu": 164349680.0,
+                "kg": 2674825.25,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 776.707763671875,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 207.1220703125,
+                    "kdtu": 109633.0859375,
+                    "kg": 2381.90380859375
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 51.780517578125,
+                    "kdtu": 19066622.0,
+                    "kg": 310683.09375
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 517.80517578125,
+                    "kdtu": 11122.197265625,
+                    "kg": 181.2318115234375
+                  }
+                ],
+                "kdtu": 19187378.0,
+                "kg": 313246.21875,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 283.38067626953125,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 141.69033813476562,
+                    "kdtu": 192997.421875,
+                    "kg": 1629.4388427734375
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 141.69033813476562,
+                    "kdtu": 52173216.0,
+                    "kg": 850142.0
+                  }
+                ],
+                "kdtu": 52366212.0,
+                "kg": 851771.4375,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 380.0
+    },
+    {
+      "id": "worlds/Volcanic",
+      "kdtuPerCycle": 3783912.0,
+      "kgPerCycle": 61591.46484375,
+      "seasons": [
+        {
+          "fromCycle": 0,
+          "period": 14.0,
+          "season": "MeteorShowers",
+          "showers": [
+            {
+              "drops": {
+                "comets": 1200.0,
+                "drops": [
+                  {
+                    "comet": "IronComet",
+                    "count": 150.0,
+                    "kdtu": 237663.015625,
+                    "kg": 1725.0
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 300.0,
+                    "kdtu": 110466000.0,
+                    "kg": 1800000.0
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 750.0,
+                    "kdtu": 16109.625,
+                    "kg": 262.5
+                  }
+                ],
+                "kdtu": 110719776.0,
+                "kg": 1801987.5,
+                "seconds": 1500.0
+              },
+              "event": "MeteorShowerIronEvent"
+            },
+            {
+              "drops": {
+                "comets": 523.2557983398438,
+                "drops": [
+                  {
+                    "comet": "GoldComet",
+                    "count": 139.53488159179688,
+                    "kdtu": 73858.0859375,
+                    "kg": 1604.651123046875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 34.88372039794922,
+                    "kdtu": 12844884.0,
+                    "kg": 209302.328125
+                  },
+                  {
+                    "comet": "DustComet",
+                    "count": 348.83721923828125,
+                    "kdtu": 7492.84912109375,
+                    "kg": 122.09302520751953
+                  }
+                ],
+                "kdtu": 12926235.0,
+                "kg": 211029.078125,
+                "seconds": 209.3023223876953
+              },
+              "event": "MeteorShowerGoldEvent"
+            },
+            {
+              "drops": {
+                "comets": 190.90908813476562,
+                "drops": [
+                  {
+                    "comet": "CopperCometConfig",
+                    "count": 95.45454406738281,
+                    "kdtu": 130019.328125,
+                    "kg": 1097.727294921875
+                  },
+                  {
+                    "comet": "RockComet",
+                    "count": 95.45454406738281,
+                    "kdtu": 35148272.0,
+                    "kg": 572727.25
+                  }
+                ],
+                "kdtu": 35278292.0,
+                "kg": 573825.0,
+                "seconds": 1050.0
+              },
+              "event": "MeteorShowerCopperEvent"
+            }
+          ]
+        }
+      ],
+      "width": 256.0
+    }
+  ]
+}

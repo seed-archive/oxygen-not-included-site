@@ -94,6 +94,11 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.asteroids",
       },
       {
+        href: "/guides/meteor-showers",
+        id: "archive.meteorShowers",
+        line: "pages.guides.meteorShowers",
+      },
+      {
         href: "/guides/spaced-out",
         id: "archive.spacedOut",
         line: "pages.guides.spacedOut",
