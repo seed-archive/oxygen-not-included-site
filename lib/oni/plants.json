@@ -241,6 +241,59 @@
     },
     {
       "atmospheres": [
+        "Carbon Dioxide",
+        "Polluted Oxygen",
+        "Polluted Water",
+        "Oxygen",
+        "Salt Water",
+        "Water"
+      ],
+      "biomes": ["Kelp Forest Biome", "Marsh Biome"],
+      "celsius": {
+        "lethalHigh": 60.0,
+        "lethalLow": 14.9,
+        "warningHigh": 40.0,
+        "warningLow": 20.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Buddy Buds are leafy plants that have a positive effect on Morale, much like a friend.",
+      "fertilizer": [],
+      "id": "BulbPlant",
+      "irrigation": [],
+      "light": null,
+      "name": "Buddy Bud",
+      "pressure": 0.15,
+      "seed": "BulbPlantSeed",
+      "worlds": [
+        "Aridio",
+        "Aridio Asteroid",
+        "Irradiated Marsh Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Marshy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "atmospheres": [
         "Brine",
         "Polluted Water",
         "Squid Ink",
@@ -762,6 +815,58 @@
       "pressure": 0.5,
       "seed": "DinofernSeed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide"],
+      "biomes": ["Oily Biome"],
+      "celsius": {
+        "lethalHigh": 290.0,
+        "lethalLow": -105.0,
+        "warningHigh": 240.0,
+        "warningLow": -15.0
+      },
+      "content": "Base game",
+      "crop": null,
+      "description": "Sporechids have an eerily alluring appearance to mask the fact that they host particularly nasty strain of brain fungus.",
+      "fertilizer": [],
+      "id": "EvilFlower",
+      "irrigation": [],
+      "light": null,
+      "name": "Sporechid",
+      "pressure": 0.15,
+      "seed": "EvilFlowerSeed",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Blasted Ceres",
+        "Ceres",
+        "Ceres Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
     },
     {
       "atmospheres": [
@@ -1390,6 +1495,61 @@
       "pressure": -3.4028235e38,
       "seed": "PlanktonCoralSeed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
+      "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
+      "biomes": ["Sandstone Biome"],
+      "celsius": {
+        "lethalHigh": 125.0,
+        "lethalLow": -55.0,
+        "warningHigh": 30.0,
+        "warningLow": 5.0
+      },
+      "content": "Base game",
+      "crop": {
+        "cycles": 6.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Bristle Berry"
+          }
+        ]
+      },
+      "description": "Bristle Blossoms produce Bristle Berry, a prickly edible bud.",
+      "fertilizer": [],
+      "id": "PrickleFlower",
+      "irrigation": [
+        {
+          "item": "Water",
+          "kg": 20.0
+        }
+      ],
+      "light": "light",
+      "name": "Bristle Blossom",
+      "pressure": 0.15,
+      "seed": "Blossom Seed",
+      "worlds": [
+        "Flipped Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Radioactive Terra Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "The Badlands",
+        "The Badlands Asteroid",
+        "The Desolands Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
     },
     {
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],

@@ -69,6 +69,10 @@
         {
           "critter": "Oakshell",
           "weight": 0.02
+        },
+        {
+          "critter": "Sanishell",
+          "weight": 0.01
         }
       ],
       "family": "Pokeshell",
@@ -109,6 +113,37 @@
       ]
     },
     {
+      "biomes": ["Reef Biome"],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": ["Polluted Dirt", "Rot Pile", "Slime"],
+          "makes": "Sand"
+        }
+      ],
+      "eggCycles": 60.000004,
+      "eggs": [
+        {
+          "critter": "Pokeshell",
+          "weight": 0.32
+        },
+        {
+          "critter": "Oakshell",
+          "weight": 0.02
+        },
+        {
+          "critter": "Sanishell",
+          "weight": 0.65
+        }
+      ],
+      "family": "Pokeshell",
+      "favoured": ["Dwells in Water"],
+      "id": "CrabFreshWater",
+      "name": "Sanishell",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
       "biomes": [],
       "content": "Base game",
       "description": null,
@@ -127,6 +162,10 @@
         {
           "critter": "Oakshell",
           "weight": 0.65
+        },
+        {
+          "critter": "Sanishell",
+          "weight": 0.02
         }
       ],
       "family": "Pokeshell",
