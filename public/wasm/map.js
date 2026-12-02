@@ -1,7 +1,9 @@
 /**
  * A layer over the map, `size`² bytes as [`tile`] lays them out. Layer 1 is the x-ray of the buildings already on
  * the asteroid (`terrain::map::XRAY_*`): 1 a veil over solid rock, then each cell a placed building or entity covers
- * by its class, 0 elsewhere. Every other layer is empty.
+ * by its class, 0 elsewhere. Layer 2 is each cell's biome index plus one (as [`point`]'s), 0 outside. Layer 3 is
+ * the ground masks' variation slot of each cell's bottom-left corner (`terrain::map::MapWorld::slot_at`). Every
+ * other layer is empty.
  * @param {string} seed
  * @param {number} world
  * @param {number} layer
