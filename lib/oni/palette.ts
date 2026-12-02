@@ -1,6 +1,7 @@
 import { BASE_PATH } from "@/lib/site";
 
 import generator from "./generator.json";
+import masks from "./masks.json";
 import textures from "./textures.json";
 
 // A built class the table lacks is grey.
@@ -56,7 +57,34 @@ export function xrayPalette(): Uint8ClampedArray {
 // and gases, the built classes).
 const TEXTURE_CELLS: (number | null)[] = textures.cells;
 
-export function mapTextures(): { urls: (string | null)[]; cells: number[] } {
+// The overlay layers the Oxygen Not Included generator writes for the ground's
+// edges: each cell's biome (plus one) and the shape variation of its
+// bottom-left corner.
+const BIOME_LAYER = 2;
+const SLOT_LAYER = 3;
+
+// The game's rounded edges where elements meet: the edge shapes' sheet, a box
+// per biome, shape and variation, and each palette index's stacking order (a
+// higher one draws over a lower; −1 for the flat indices). All written by the
+// Oxygen Not Included generator from the game's own shapes.
+function edgeMasks() {
+  const order: number[] = Array(256).fill(-1);
+  masks.substance.forEach((s, i) => {
+    if (s !== null && TEXTURE_CELLS[i] !== null) {
+      order[i + 1] = s;
+    }
+  });
+  return {
+    atlas: `${BASE_PATH}/textures/masks.png`,
+    boxes: masks.boxes,
+    slots: masks.slots,
+    biomeLayer: BIOME_LAYER,
+    slotLayer: SLOT_LAYER,
+    order,
+  };
+}
+
+export function mapTextures() {
   const urls: (string | null)[] = Array(256).fill(null);
   const cells: number[] = Array(256).fill(0);
   TEXTURE_CELLS.forEach((c, i) => {
@@ -65,7 +93,7 @@ export function mapTextures(): { urls: (string | null)[]; cells: number[] } {
       cells[i + 1] = c;
     }
   });
-  return { urls, cells };
+  return { urls, cells, masks: edgeMasks() };
 }
 
 // 256 RGBA entries for the tile's bytes: 0 is vacuum or space (transparent, so
