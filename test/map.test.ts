@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+
 import { describe, expect, it } from "vitest";
 
 import { serverIntl } from "@/lib/i18n/server";
@@ -5,6 +7,7 @@ import { GEYSER_NAMES, KINDS, SEEDS } from "@/lib/oni/generator";
 import {
   ELEMENTS,
   mapPalette,
+  mapTextures,
   XRAY_CLASSES,
   xrayPalette,
 } from "@/lib/oni/palette";
@@ -46,6 +49,21 @@ describe("the map of any seed", () => {
       expect(id in intl.messages).toEqual(true);
     },
   );
+
+  it("gives every textured element its picture and repeat, and leaves vacuum and liquids flat", () => {
+    const { urls, cells } = mapTextures();
+    const index = (id: string) => ELEMENTS.indexOf(id) + 1;
+    // Sandstone and Granite are solids the game textures; Water is a liquid.
+    for (const id of ["SandStone", "Granite"]) {
+      expect(urls[index(id)]).toEqual(
+        `/oxygen-not-included/textures/${id}.png`,
+      );
+      expect(existsSync(`public/textures/${id}.png`)).toEqual(true);
+      expect(cells[index(id)]).toBeGreaterThan(0);
+    }
+    expect(urls[0]).toEqual(null);
+    expect(urls[index("Water")]).toEqual(null);
+  });
 
   it("offers the recorded clusters as examples", () => {
     expect(SEEDS).toContain("SNDST-A-0-0-0-0");

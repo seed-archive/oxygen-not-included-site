@@ -41,6 +41,7 @@ import {
   BIOMES,
   ELEMENTS,
   mapPalette,
+  mapTextures,
   SPACE,
   STRUCTURES,
   xrayPalette,
@@ -83,6 +84,9 @@ const OVERLAYS: Overlay[] = [
   { id: XRAY, layer: XRAY_LAYER, palette: xrayPalette() },
 ];
 const SWITCHES: Switch[] = [{ id: XRAY, on: false }];
+// The game's tile textures: each element drawn as the game draws it, above
+// the zoom where a cell is big enough to show one.
+const TEXTURES = mapTextures();
 const XRAY_ON: Record<string, boolean> = { [XRAY]: true };
 const XRAY_OFF: Record<string, boolean> = { [XRAY]: false };
 
@@ -290,6 +294,7 @@ export function MapScreen() {
           seed={seed}
           world={world}
           palette={palette}
+          textures={TEXTURES}
           background={SPACE}
           overlays={OVERLAYS}
           visible={xray ? XRAY_ON : XRAY_OFF}

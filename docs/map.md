@@ -34,6 +34,11 @@ pack's biomes in a world's mixing slots.
 ## What it shows
 
 - Tiles: one palette index a cell, at zoom 0 one pixel a cell; above `MAX_NATIVE_ZOOM` the viewer enlarges cells.
+  Closer in, each solid is drawn with the game's own tile texture (`public/textures/<element>.png`, written by the
+  Oxygen Not Included generator, and `lib/oni/textures.json`, the cells one repeat covers): `mapTextures()` passes
+  the viewer one URL and one repeat a palette index (`textures`, `@seed-archive/map` 1.9.0), null for vacuum, the
+  liquids and gases and the built classes, which keep their colour. The viewer fetches a texture the first time a
+  cell needs it and keeps the flat colour while a cell is small on screen.
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
 - A click on a cell: its element by the game's name (or Vacuum), its biome, and what is built there.
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
@@ -47,8 +52,8 @@ pack's biomes in a world's mixing slots.
 
 ## Limits
 
-- Cells are coloured by each element's average colour; the game's own tile textures are an open task of the
-  generator.
+- Far out, cells are coloured by each element's average colour; liquids and gases stay flat at every zoom. The game
+  also blends textures where two elements meet and lights them; the map does neither.
 - Names are English on every language's page: the generator writes English only.
 - The map shows the world before the game's settle simulation (native code, not ported): liquids and gases sit where
   the world generation put them.

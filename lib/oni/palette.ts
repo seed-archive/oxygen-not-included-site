@@ -1,4 +1,7 @@
+import { BASE_PATH } from "@/lib/site";
+
 import generator from "./generator.json";
+import textures from "./textures.json";
 
 // A built class the table lacks is grey.
 const UNKNOWN: [number, number, number] = [128, 128, 128];
@@ -45,6 +48,24 @@ export function xrayPalette(): Uint8ClampedArray {
     p.set(XRAY_COLOUR[key] ?? [...UNKNOWN, 255], (i + 1) * 4);
   });
   return p;
+}
+
+// Each element's tile texture as the game draws it (`public/textures/`, by
+// the Oxygen Not Included generator) and the cells one repeat covers, one
+// entry a palette index: null keeps the index's colour (vacuum, the liquids
+// and gases, the built classes).
+const TEXTURE_CELLS: (number | null)[] = textures.cells;
+
+export function mapTextures(): { urls: (string | null)[]; cells: number[] } {
+  const urls: (string | null)[] = Array(256).fill(null);
+  const cells: number[] = Array(256).fill(0);
+  TEXTURE_CELLS.forEach((c, i) => {
+    if (c !== null) {
+      urls[i + 1] = `${BASE_PATH}/textures/${ELEMENTS[i]}.png`;
+      cells[i + 1] = c;
+    }
+  });
+  return { urls, cells };
 }
 
 // 256 RGBA entries for the tile's bytes: 0 is vacuum or space (transparent, so
