@@ -20,10 +20,10 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
   the biomes, the built classes, every kind of place and of world the map can return, the example seeds, the geyser
   types, and the game's names (`names.elements`, `names.geysers`). It must come from the same generator build as
   `public/wasm/`: the tile's bytes and the kinds index these lists.
-  It also holds `solid` (one flag an element, in the same order) and `xray` (the x-ray's classes in byte order).
+  It also holds `xray`, the names of the x-ray layer's bytes from 1 on: the veil, then the building classes.
 - `lib/oni/palette.ts`: the palette from those colours (`ELEMENTS`, `BIOMES`, `STRUCTURES`, `SPACE`);
-  `mapPalette(true)` dims every solid element to `XRAY_DIM` of its colour; `xrayPalette()` colours the x-ray's
-  classes (`XRAY_CLASSES`), 0 transparent. Both colour sets are our own choice.
+  `xrayPalette()` for the x-ray layer (`XRAY_CLASSES`): 0 transparent, the veil black at `VEIL_ALPHA`, each class
+  opaque. The colours are our own choice.
 - `lib/oni/generator.ts`: the places decoder (`decodePlaces`, ten numbers a place), the module URL, the names
   (`ELEMENT_NAMES`, `GEYSER_NAMES`).
 
@@ -35,9 +35,11 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
   rolled average, eruption and rest, and, for water, natural gas and hydrogen, what its average feeds (Electrolyzers,
   generators). Other places are named by react-intl messages (`pages.map.places.*`).
-- X-ray: with the switch on, the rock is dimmed and every cell a building already on the asteroid covers is drawn
-  over it from the generator's overlay layer 1: gold a geyser or device, red another building of a ruin, light grey
-  a wall, tile, door, ladder, wire or pipe. The page passes the viewer one overlay (`xray`) and its visibility.
+- X-ray: a layer of its own over the tiles, the generator's overlay layer 1. With the switch on, a dark veil lies
+  on solid rock, and every cell a building already on the asteroid covers is drawn over it: gold a geyser or
+  device, red another building of a ruin, light grey a wall, tile, door, ladder, wire or pipe. Liquids, gases and
+  vacuum stay uncovered. The page passes the viewer one overlay (`xray`) and its visibility; the tile palette never
+  changes, so the switch only shows or hides the layer.
 
 ## Limits
 
@@ -50,5 +52,5 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
 ## Tests
 
 `test/map.test.ts`: every kind of place the map can return has a name, the palette holds every element and the built
-classes in one byte, the x-ray dims solids only and colours its every class, its switch is named, the recorded
+classes in one byte, the x-ray's veil is half-transparent and its every building class opaque, its switch is named, the recorded
 clusters are offered as examples.

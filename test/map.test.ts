@@ -28,23 +28,15 @@ describe("the map of any seed", () => {
     expect(palette[ELEMENTS.length * 4 + 3]).toEqual(255);
   });
 
-  it("dims the rock under the x-ray and nothing else", () => {
-    const plain = mapPalette();
-    const xray = mapPalette(true);
-    // Sand is solid, water is a liquid (the game's element table).
-    const sand = (ELEMENTS.indexOf("Sand") + 1) * 4;
-    const water = (ELEMENTS.indexOf("Water") + 1) * 4;
-    expect(xray[sand]).toBeLessThan(plain[sand]);
-    expect(xray[sand + 3]).toEqual(255);
-    expect(xray.slice(water, water + 4)).toEqual(plain.slice(water, water + 4));
-  });
-
-  it("colours every x-ray class and leaves 0 transparent", () => {
+  it("veils the rock half-through and draws every building class opaque", () => {
     const palette = xrayPalette();
-    expect(XRAY_CLASSES).toEqual(["place", "building", "structure"]);
+    expect(XRAY_CLASSES).toEqual(["veil", "place", "building", "structure"]);
+    // 0 is transparent: liquids, gases and vacuum show as they are.
     expect(palette[3]).toEqual(0);
     const alphas = XRAY_CLASSES.map((_, i) => palette[(i + 1) * 4 + 3]);
-    expect(alphas).toEqual([255, 255, 255]);
+    expect(alphas[0]).toBeGreaterThan(0);
+    expect(alphas[0]).toBeLessThan(255);
+    expect(alphas.slice(1)).toEqual([255, 255, 255]);
   });
 
   it("names the x-ray switch", () => {
