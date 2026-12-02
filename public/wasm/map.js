@@ -1,7 +1,7 @@
 /**
  * A layer over the map, `size`² bytes as [`tile`] lays them out. Layer 1 is the x-ray of the buildings already on
- * the asteroid: each cell a placed building or entity covers, by class (`terrain::map::XRAY_*`), 0 elsewhere. Every
- * other layer is empty.
+ * the asteroid (`terrain::map::XRAY_*`): 1 a veil over solid rock, then each cell a placed building or entity covers
+ * by its class, 0 elsewhere. Every other layer is empty.
  * @param {string} seed
  * @param {number} world
  * @param {number} layer

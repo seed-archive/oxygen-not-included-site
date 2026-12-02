@@ -179,8 +179,7 @@ export function MapScreen() {
   const [worlds, setWorlds] = useState<World[]>([]);
   const [markers, setMarkers] = useState<Marker[]>([]);
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
-  // With the x-ray on, the rock is dimmed so the buildings under it show.
-  const palette = useMemo(() => mapPalette(xray), [xray]);
+  const palette = useMemo(() => mapPalette(), []);
 
   useEffect(() => {
     const c = new MapClient(moduleUrl());
