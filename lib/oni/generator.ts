@@ -55,12 +55,10 @@ export function decodePlaces(raw: Float32Array): Place[] {
   return out;
 }
 
-// A world's name from its game path ("dlc5::worlds/AquaticBaseGameAsteroid"): the last part split into words,
-// until the game's own names are written by the generator.
-export function worldName(path: string | undefined): string | undefined {
-  return path
-    ?.split("/")
-    .pop()
-    ?.replace(/([a-z])([A-Z])/g, "$1 $2");
-}
+// Each kind of world's English name as the game's destination screen shows it,
+// in `WORLD_KINDS` order.
+export const WORLD_NAMES: string[] = generator.names.worlds;
+// Every world trait's English name, in the order the map's `traits` call
+// numbers them.
+export const TRAIT_NAMES: string[] = generator.names.traits;
 export const DEVICES: string[] = generator.devices;

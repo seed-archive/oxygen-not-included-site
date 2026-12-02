@@ -267,6 +267,18 @@
       "seedInvalid": "That is not a seed: it reads like SNDST-A-1234-0-0-0.",
       "unknownSeed": "This seed names no cluster the map knows, or guarantees a mix the cluster has no room for, so the game would not make it either.",
       "cursor": "x {x}, y {y}",
+      "settings": {
+        "title": "This seed's settings",
+        "cluster": "Cluster",
+        "survival": "Survival chance",
+        "stories": "Story traits",
+        "mixing": "Mixed in",
+        "game": "Game settings",
+        "asteroids": "Asteroids and their world traits",
+        "none": "None",
+        "noTraits": "no traits",
+        "allDefault": "All default"
+      },
       "xrayShow": "X-ray: show the buildings buried in the rock",
       "xrayHide": "Hide the x-ray",
       "pin": "Your pin",

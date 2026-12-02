@@ -30,6 +30,180 @@
     "RocketInterior",
     "Unknown"
   ],
+  "clusters": {
+    "AQU-A": {
+      "name": "Marinea",
+      "survival": 3
+    },
+    "AQU-C": {
+      "name": "Marinea Minor Cluster",
+      "survival": 3
+    },
+    "BAD-A": {
+      "name": "The Badlands",
+      "survival": 4
+    },
+    "CER-A": {
+      "name": "Ceres",
+      "survival": 3
+    },
+    "CER-C": {
+      "name": "Ceres Minor Cluster",
+      "survival": 3
+    },
+    "CERS-A": {
+      "name": "Blasted Ceres",
+      "survival": 5
+    },
+    "FRST-A": {
+      "name": "Arboria",
+      "survival": 3
+    },
+    "FRST-C": {
+      "name": "Folia Cluster",
+      "survival": 0
+    },
+    "HTFST-A": {
+      "name": "Aridio",
+      "survival": 5
+    },
+    "KF23-A": {
+      "name": "Skewed Asteroid",
+      "survival": 0
+    },
+    "KF23-C": {
+      "name": "Skewed Asteroid",
+      "survival": 0
+    },
+    "LUSH-A": {
+      "name": "Verdante",
+      "survival": 2
+    },
+    "M-BAD-C": {
+      "name": "Moonlet Cluster - The Desolands",
+      "survival": 3
+    },
+    "M-CERS-C": {
+      "name": "Mini Cluster - Ceres Mantle",
+      "survival": 5
+    },
+    "M-FLIP-C": {
+      "name": "Moonlet Cluster - Flipped",
+      "survival": 5
+    },
+    "M-FRZ-C": {
+      "name": "Moonlet Cluster - Frozen Forest",
+      "survival": 3
+    },
+    "M-RAD-C": {
+      "name": "Moonlet Cluster - Radioactive Ocean",
+      "survival": 5
+    },
+    "M-SWMP-C": {
+      "name": "Moonlet Cluster - Metallic Swampy",
+      "survival": 2
+    },
+    "OASIS-A": {
+      "name": "Oasisse",
+      "survival": 5
+    },
+    "OCAN-A": {
+      "name": "Oceania",
+      "survival": 1
+    },
+    "PRE-A": {
+      "name": "Relica",
+      "survival": 3
+    },
+    "PRE-C": {
+      "name": "Relica Minor Cluster",
+      "survival": 3
+    },
+    "PRES-A": {
+      "name": "RelicAAAAAAAGHH",
+      "survival": 5
+    },
+    "S-FRZ": {
+      "name": "Rime",
+      "survival": 2
+    },
+    "SNDST-A": {
+      "name": "Terra",
+      "survival": 0
+    },
+    "SNDST-C": {
+      "name": "Terrania Cluster",
+      "survival": 0
+    },
+    "SWMP-C": {
+      "name": "Quagmiris Cluster",
+      "survival": 0
+    },
+    "V-AQU-C": {
+      "name": "Marinea Cluster",
+      "survival": 3
+    },
+    "V-BAD-C": {
+      "name": "The Badlands Cluster",
+      "survival": 4
+    },
+    "V-CER-C": {
+      "name": "Ceres Cluster",
+      "survival": 3
+    },
+    "V-CERS-C": {
+      "name": "Blasted Ceres Cluster",
+      "survival": 5
+    },
+    "V-FRST-C": {
+      "name": "Arboria Cluster",
+      "survival": 3
+    },
+    "V-HTFST-C": {
+      "name": "Aridio Cluster",
+      "survival": 5
+    },
+    "V-LUSH-C": {
+      "name": "Verdante Cluster",
+      "survival": 2
+    },
+    "V-OASIS-C": {
+      "name": "Oasisse Cluster",
+      "survival": 5
+    },
+    "V-OCAN-C": {
+      "name": "Oceania Cluster",
+      "survival": 1
+    },
+    "V-PRE-C": {
+      "name": "Relica Cluster",
+      "survival": 3
+    },
+    "V-PRES-C": {
+      "name": "RelicAAAAAAAGHH Cluster",
+      "survival": 5
+    },
+    "V-SFRZ-C": {
+      "name": "Rime Cluster",
+      "survival": 2
+    },
+    "V-SNDST-C": {
+      "name": "Terra Cluster",
+      "survival": 0
+    },
+    "V-SWMP-C": {
+      "name": "Squelchy Cluster",
+      "survival": 2
+    },
+    "V-VOLCA-C": {
+      "name": "Volcanea Cluster",
+      "survival": 3
+    },
+    "VOLCA": {
+      "name": "Volcanea",
+      "survival": 3
+    }
+  },
   "colours": [
     [97, 130, 62, 255],
     [97, 130, 62, 255],
@@ -871,6 +1045,111 @@
     "small_volcano",
     "steam"
   ],
+  "mixing": [
+    {
+      "id": "DLC2_ID",
+      "kind": "Dlc",
+      "label": "The Frosty Planet Pack",
+      "levels": ["Disabled", "Enabled"]
+    },
+    {
+      "id": "IceCavesMixing",
+      "kind": "Subworld",
+      "label": "Ice Cave Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "CarrotQuarryMixing",
+      "kind": "Subworld",
+      "label": "Cool Pool Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "SugarWoodsMixing",
+      "kind": "Subworld",
+      "label": "Nectar Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "CeresAsteroidMixing",
+      "kind": "World",
+      "label": "Ceres Fragment",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "DLC3_ID",
+      "kind": "Dlc",
+      "label": "The Bionic Booster Pack",
+      "levels": ["Disabled", "Enabled"]
+    },
+    {
+      "id": "DLC4_ID",
+      "kind": "Dlc",
+      "label": "The Prehistoric Planet Pack",
+      "levels": ["Disabled", "Enabled"]
+    },
+    {
+      "id": "GardenMixing",
+      "kind": "Subworld",
+      "label": "Garden Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "RaptorMixing",
+      "kind": "Subworld",
+      "label": "Feather Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "WetlandsMixing",
+      "kind": "Subworld",
+      "label": "Wetlands Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "PrehistoricAsteroidMixing",
+      "kind": "World",
+      "label": "Relica Fragment",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "DLC5_ID",
+      "kind": "Dlc",
+      "label": "The Aquatic Planet Pack",
+      "levels": ["Disabled", "Enabled"]
+    },
+    {
+      "id": "BeachMixing",
+      "kind": "Subworld",
+      "label": "Beach Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "ReefMixing",
+      "kind": "Subworld",
+      "label": "Reef Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "KelpForestMixing",
+      "kind": "Subworld",
+      "label": "Kelp Forest Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "AbyssMixing",
+      "kind": "Subworld",
+      "label": "Abyss Biome",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    },
+    {
+      "id": "AquaticAsteroidMixing",
+      "kind": "World",
+      "label": "Marinea Fragment",
+      "levels": ["Disabled", "Likely", "Guaranteed"]
+    }
+  ],
+  "mixingRange": 5,
   "names": {
     "elements": {
       "Aerogel": "Aerogel",
@@ -1122,8 +1401,575 @@
       "LonelyMinion": "Mysterious Hermit",
       "MegaBrainTank": "Somnium Synthesizer",
       "MorbRoverMaker": "Biobot Builder"
-    }
+    },
+    "traits": [
+      "Crashed Satellites",
+      "Frozen Friend",
+      "Irregular Oil",
+      "Lush Core",
+      "Metallic Caves",
+      "Radioactive Crust",
+      "Subsurface Ocean",
+      "Volcanic Activity",
+      "Large Boulders",
+      "Medium Boulders",
+      "Mixed Boulders",
+      "Small Boulders",
+      "Trapped Oil",
+      "Frozen Core",
+      "Geoactive",
+      "Geodormant",
+      "Geodes",
+      "Large Glaciers",
+      "Irregular Oil",
+      "Magma Channels",
+      "Metal Poor",
+      "Metal Rich",
+      "Alternate Pod Location",
+      "Slime Molds",
+      "Subsurface Ocean",
+      "Volcanic Activity"
+    ],
+    "worlds": [
+      "Ceres",
+      "Blasted Ceres",
+      "Ceres Asteroid",
+      "Blasted Ceres",
+      "Ceres Minor",
+      "Ceres Core Asteroid",
+      "Ceres Mantle Asteroid",
+      "Sweet Ceres Asteroid",
+      "Ceres Fragment",
+      "Relica Fragment",
+      "Relica",
+      "Relica Asteroid",
+      "RelicAAAAAAAGHH",
+      "RelicAAAAAAAGHH",
+      "Relica Minor",
+      "Marinea",
+      "Marinea Asteroid",
+      "Marinea Minor",
+      "Marinea Fragment",
+      "Folia Asteroid",
+      "Irradiated Forest Asteroid",
+      "Marshy Asteroid",
+      "Radioactive Forest Asteroid",
+      "Glowood Wasteland Asteroid",
+      "Radioactive Swamp Asteroid",
+      "Radioactive Terra Asteroid",
+      "Radioactive Terrabog Asteroid",
+      "Stinko Swamp Asteroid",
+      "Irradiated Marsh Asteroid",
+      "The Desolands Asteroid",
+      "The Desolands Asteroid",
+      "The Desolands Asteroid",
+      "Flipped Asteroid",
+      "Flipped Asteroid",
+      "Flipped Asteroid",
+      "Frozen Forest Asteroid",
+      "Frozen Forest Asteroid",
+      "Frozen Forest Asteroid",
+      "Metallic Swampy Asteroid",
+      "Metallic Swampy Asteroid",
+      "Metallic Swampy Asteroid",
+      "Radioactive Ocean Asteroid",
+      "Radioactive Ocean Asteroid",
+      "Radioactive Ocean Asteroid",
+      "Regolith Asteroid",
+      "Moo Asteroid",
+      "Barren Moon",
+      "Superconductive Asteroid",
+      "Rusty Oil Asteroid",
+      "Viscosia Asteroid",
+      "Regolith Asteroid",
+      "Irradiated Forest Asteroid",
+      "Oily Swamp Asteroid",
+      "expansion1::worlds/SpaceshipInterior",
+      "Skewed Asteroid",
+      "Brimstonia Asteroid",
+      "Quagmiris Asteroid",
+      "Irradiated Swampy Asteroid",
+      "Terrania Asteroid",
+      "Tiny Empty FOR DEVS",
+      "Tiny Forest FOR DEVS",
+      "Tiny Ice FOR DEVS",
+      "Tiny Magma FOR DEVS",
+      "Tiny Start FOR DEVS",
+      "Tundra Asteroid",
+      "Tiny Twin Asteroid FOR DEVS",
+      "Arboria Asteroid",
+      "Aridio Asteroid",
+      "The Badlands Asteroid",
+      "Verdante Asteroid",
+      "Oasisse Asteroid",
+      "Oceania Asteroid",
+      "Terra Asteroid",
+      "Rime Asteroid",
+      "Squelchy Asteroid",
+      "Volcanea Asteroid",
+      "Oily Sandy Swamp Asteroid",
+      "Oily Swamp Asteroid",
+      "Water Asteroid",
+      "The Badlands",
+      "Big Empty FOR DEVS",
+      "Arboria",
+      "Aridio",
+      "Verdante",
+      "Helicona",
+      "Oasisse",
+      "Oceania",
+      "Terra",
+      "Rime",
+      "Skewed Asteroid",
+      "The Rock",
+      "Tiny Empty FOR DEVS",
+      "Tiny Surface FOR DEVS",
+      "Volcanea"
+    ]
   },
+  "quality": [
+    {
+      "default": null,
+      "id": "ClusterLayout",
+      "label": "Asteroid Belt",
+      "levels": [],
+      "range": -1,
+      "requiredContent": null
+    },
+    {
+      "default": "",
+      "id": "WorldgenSeed",
+      "label": "Worldgen Seed",
+      "levels": [],
+      "range": -1,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "ImmuneSystem",
+      "label": "Disease",
+      "levels": [
+        {
+          "id": "Invincible",
+          "label": "Total Immunity",
+          "value": 2
+        },
+        {
+          "id": "Strong",
+          "label": "Germ Resistant",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Weak",
+          "label": "Germ Susceptible",
+          "value": 3
+        },
+        {
+          "id": "Compromised",
+          "label": "Outbreak Prone",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "CalorieBurn",
+      "label": "Hunger",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Tummyless",
+          "value": 2
+        },
+        {
+          "id": "Easy",
+          "label": "Fasting",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Hard",
+          "label": "Rumbly Tummies",
+          "value": 3
+        },
+        {
+          "id": "VeryHard",
+          "label": "Ravenous",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "Morale",
+      "label": "Morale",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Totally Blasé",
+          "value": 2
+        },
+        {
+          "id": "Easy",
+          "label": "Chill",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Hard",
+          "label": "A Bit Persnickety",
+          "value": 3
+        },
+        {
+          "id": "VeryHard",
+          "label": "Draconian",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "Durability",
+      "label": "Durability",
+      "levels": [
+        {
+          "id": "Indestructible",
+          "label": "Indestructible",
+          "value": 2
+        },
+        {
+          "id": "Reinforced",
+          "label": "Reinforced",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Flimsy",
+          "label": "Flimsy",
+          "value": 3
+        },
+        {
+          "id": "Threadbare",
+          "label": "Threadbare",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "MeteorShowers",
+      "label": "Meteor Showers",
+      "levels": [
+        {
+          "id": "ClearSkies",
+          "label": "Clear Skies",
+          "value": 2
+        },
+        {
+          "id": "Infrequent",
+          "label": "Spring Showers",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Intense",
+          "label": "Cosmic Storm",
+          "value": 3
+        },
+        {
+          "id": "Doomed",
+          "label": "Doomsday",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "Radiation",
+      "label": "Radiation",
+      "levels": [
+        {
+          "id": "Easiest",
+          "label": "Nuke-Proof",
+          "value": 2
+        },
+        {
+          "id": "Easier",
+          "label": "Healthy Glow",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Harder",
+          "label": "Toxic Positivity",
+          "value": 3
+        },
+        {
+          "id": "Hardest",
+          "label": "Critical Mass",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": ["EXPANSION1_ID"]
+    },
+    {
+      "default": "Default",
+      "id": "Stress",
+      "label": "Stress",
+      "levels": [
+        {
+          "id": "Indomitable",
+          "label": "Cloud Nine",
+          "value": 2
+        },
+        {
+          "id": "Optimistic",
+          "label": "Chipper",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Pessimistic",
+          "label": "Glum",
+          "value": 3
+        },
+        {
+          "id": "Doomed",
+          "label": "Frankly Depressing",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": null
+    },
+    {
+      "default": "Default",
+      "id": "StressBreaks",
+      "label": "Stress Reactions",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Disabled",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Enabled",
+          "value": 0
+        }
+      ],
+      "range": 5,
+      "requiredContent": null
+    },
+    {
+      "default": "Enabled",
+      "id": "CarePackages",
+      "label": "Care Packages",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Duplicants Only",
+          "value": 1
+        },
+        {
+          "id": "Enabled",
+          "label": "All",
+          "value": 0
+        }
+      ],
+      "range": 5,
+      "requiredContent": null
+    },
+    {
+      "default": "Disabled",
+      "id": "SandboxMode",
+      "label": "Sandbox Mode",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "id": "Enabled",
+          "label": "Enabled",
+          "value": 0
+        }
+      ],
+      "range": -1,
+      "requiredContent": null
+    },
+    {
+      "default": "Disabled",
+      "id": "FastWorkersMode",
+      "label": "Fast Workers Mode",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "id": "Enabled",
+          "label": "Enabled",
+          "value": 0
+        }
+      ],
+      "range": -1,
+      "requiredContent": null
+    },
+    {
+      "default": "Enabled",
+      "id": "SaveToCloud",
+      "label": "Save To Cloud",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Disabled",
+          "value": 0
+        },
+        {
+          "id": "Enabled",
+          "label": "Enabled",
+          "value": 0
+        }
+      ],
+      "range": -1,
+      "requiredContent": null
+    },
+    {
+      "default": "Enabled",
+      "id": "Teleporters",
+      "label": "Teleporters",
+      "levels": [
+        {
+          "id": "Disabled",
+          "label": "Disabled",
+          "value": 1
+        },
+        {
+          "id": "Enabled",
+          "label": "Enabled",
+          "value": 0
+        }
+      ],
+      "range": 5,
+      "requiredContent": ["EXPANSION1_ID"]
+    },
+    {
+      "default": "Default",
+      "id": "BionicWattage",
+      "label": "Bionic Wattage",
+      "levels": [
+        {
+          "id": "VeryEasy",
+          "label": "Analog",
+          "value": 2
+        },
+        {
+          "id": "Easy",
+          "label": "Energy Efficient",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Hard",
+          "label": "Power Hungry",
+          "value": 3
+        },
+        {
+          "id": "VeryHard",
+          "label": "Energy Vampire",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": ["DLC3_ID"]
+    },
+    {
+      "default": "Default",
+      "id": "DemoliorDifficulty",
+      "label": "Demolior Impact",
+      "levels": [
+        {
+          "id": "Off",
+          "label": "Disabled",
+          "value": 3
+        },
+        {
+          "id": "VeryEasy",
+          "label": "Far-Off Forecast",
+          "value": 2
+        },
+        {
+          "id": "Easy",
+          "label": "Slightly Delayed",
+          "value": 1
+        },
+        {
+          "id": "Default",
+          "label": "Default",
+          "value": 0
+        },
+        {
+          "id": "Hard",
+          "label": "Early Arrival",
+          "value": 3
+        },
+        {
+          "id": "VeryHard",
+          "label": "Imminent Extinction",
+          "value": 4
+        }
+      ],
+      "range": 8,
+      "requiredContent": ["DLC4_ID"]
+    }
+  ],
   "seeds": [
     "AQU-A-1029392200-0-0-0",
     "AQU-C-0-0-0-0",
@@ -1134,12 +1980,64 @@
     "PRE-C-0-0-0-0",
     "PRES-A-0-0-0-0",
     "SNDST-A-0-0-0-0",
+    "SNDST-A-7-0-0-5M3",
+    "SNDST-A-7-0-0-ZL4Y6VW2",
+    "SNDST-A-7-0-0-ZN4P8",
     "V-AQU-C-0-0-0-0",
     "V-CER-C-0-0-0-0",
     "V-PRE-C-0-0-0-0",
-    "V-SNDST-C-42-0-0-0"
+    "V-SNDST-C-42-0-0-0",
+    "V-SNDST-C-7-0-0-1SSP8",
+    "V-SNDST-C-7-0-0-1UON93X2",
+    "V-SNDST-C-7-0-0-7M3"
   ],
+  "stories": [
+    "MegaBrainTank",
+    "CritterManipulator",
+    "LonelyMinion",
+    "FossilHunt",
+    "MorbRoverMaker",
+    "HijackHeadquarters"
+  ],
+  "storyLevels": 3,
   "structures": ["wall", "tile", "window", "door", "ladder", "wire", "pipe"],
+  "survival": [
+    "Ideal",
+    "Probable",
+    "Likely",
+    "Moderate",
+    "Marginal",
+    "Slim",
+    "Inhospitable"
+  ],
+  "traitKinds": [
+    "expansion1::traits/CrashedSatellites",
+    "expansion1::traits/DistressSignal",
+    "expansion1::traits/IrregularOil",
+    "expansion1::traits/LushCore",
+    "expansion1::traits/MetalCaves",
+    "expansion1::traits/RadioactiveCrust",
+    "expansion1::traits/SubsurfaceOcean",
+    "expansion1::traits/Volcanoes",
+    "traits/BouldersLarge",
+    "traits/BouldersMedium",
+    "traits/BouldersMixed",
+    "traits/BouldersSmall",
+    "traits/DeepOil",
+    "traits/FrozenCore",
+    "traits/GeoActive",
+    "traits/GeoDormant",
+    "traits/Geodes",
+    "traits/GlaciersLarge",
+    "traits/IrregularOil",
+    "traits/MagmaVents",
+    "traits/MetalPoor",
+    "traits/MetalRich",
+    "traits/MisalignedStart",
+    "traits/SlimeSplats",
+    "traits/SubsurfaceOcean",
+    "traits/Volcanoes"
+  ],
   "worlds": [
     "dlc2::worlds/CeresBaseGameAsteroid",
     "dlc2::worlds/CeresBaseGameShatteredAsteroid",
