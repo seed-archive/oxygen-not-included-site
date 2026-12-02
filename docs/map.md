@@ -7,8 +7,10 @@ any seed, computed in the visitor's browser by the Oxygen Not Included generator
 ## Address and seed
 
 The archive's one map address (`readAddress` of `@seed-archive/map`): the seed, the asteroid's index, and a cell to
-centre on, and one layer switch, `xray` (`layers[xray]`), off by default; the switch on the panel
-(`pages.map.xray`) writes it with `withSwitches`. A seed missing from the address falls back to the first
+centre on, and one layer switch, `xray` (`layers[xray]`), off by default. The switch is a button on the map
+itself: the shared `LayerSwitch` (`@seed-archive/map/layer-switch`) in the shared `Toolbar`
+(`@seed-archive/ui/toolbar`), passed as the viewer's child; its labels are `pages.map.xrayShow` and
+`pages.map.xrayHide`, and it writes the address with `withSwitches`. A seed missing from the address falls back to the first
 example (`SEEDS`). The seed field (`components/oni/SeedField`, React Hook Form) takes any coordinate the reader
 types, upper-cased, sent when it reads as one (cluster prefix, seed, then three codes; `pages.map.seedInvalid`
 otherwise); the recorded clusters are offered as examples. A seed the generator gives no worlds for (an unknown
@@ -52,5 +54,5 @@ cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSe
 ## Tests
 
 `test/map.test.ts`: every kind of place the map can return has a name, the palette holds every element and the built
-classes in one byte, the x-ray's veil is half-transparent and its every building class opaque, its switch is named, the recorded
+classes in one byte, the x-ray's veil is half-transparent and its every building class opaque, both labels of its switch are named, the recorded
 clusters are offered as examples.

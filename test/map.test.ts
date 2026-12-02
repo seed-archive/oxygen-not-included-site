@@ -39,10 +39,13 @@ describe("the map of any seed", () => {
     expect(alphas.slice(1)).toEqual([255, 255, 255]);
   });
 
-  it("names the x-ray switch", () => {
-    const intl = serverIntl("en");
-    expect("pages.map.xray" in intl.messages).toEqual(true);
-  });
+  it.each(["pages.map.xrayShow", "pages.map.xrayHide"])(
+    "names the x-ray switch: %s",
+    (id) => {
+      const intl = serverIntl("en");
+      expect(id in intl.messages).toEqual(true);
+    },
+  );
 
   it("offers the recorded clusters as examples", () => {
     expect(SEEDS).toContain("SNDST-A-0-0-0-0");

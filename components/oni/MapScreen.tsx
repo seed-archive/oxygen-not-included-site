@@ -11,11 +11,11 @@ import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage, useIntl } from "react-intl";
 
-import FormControlLabel from "@mui/material/FormControlLabel";
-import Switch from "@mui/material/Switch";
+import { Toolbar } from "@seed-archive/ui/toolbar";
+import { LayerSwitch } from "@seed-archive/map/layer-switch";
 import {
   readAddress,
-  type Switch as LayerSwitch,
+  type Switch,
   withSeed,
   withSwitches,
   withWorld,
@@ -82,7 +82,7 @@ const XRAY_LAYER = 1;
 const OVERLAYS: Overlay[] = [
   { id: XRAY, layer: XRAY_LAYER, palette: xrayPalette() },
 ];
-const SWITCHES: LayerSwitch[] = [{ id: XRAY, on: false }];
+const SWITCHES: Switch[] = [{ id: XRAY, on: false }];
 const XRAY_ON: Record<string, boolean> = { [XRAY]: true };
 const XRAY_OFF: Record<string, boolean> = { [XRAY]: false };
 
@@ -264,6 +264,11 @@ export function MapScreen() {
   const go = (query: string) =>
     router.replace(`${pathname}?${query}`, { scroll: false });
 
+  const xrayLabels = useMemo(
+    () => ({ hidden: t("pages.map.xrayShow"), shown: t("pages.map.xrayHide") }),
+    [t],
+  );
+
   const labels = useMemo(
     () => ({
       pin: t("pages.map.pin"),
@@ -299,7 +304,17 @@ export function MapScreen() {
           maxZoom={MAX_ZOOM}
           maxNativeZoom={MAX_NATIVE_ZOOM}
           scale={false}
-        />
+        >
+          <Toolbar>
+            <LayerSwitch
+              value={xray}
+              onChange={(on) =>
+                go(withSwitches(params, SWITCHES, on ? { [XRAY]: {} } : {}))
+              }
+              labels={xrayLabels}
+            />
+          </Toolbar>
+        </Viewer>
         <Paper
           elevation={3}
           sx={{
@@ -326,28 +341,6 @@ export function MapScreen() {
                 </MenuItem>
               ))}
             </TextField>
-            <FormControlLabel
-              control={
-                <Switch
-                  size="small"
-                  checked={xray}
-                  onChange={(e) =>
-                    go(
-                      withSwitches(
-                        params,
-                        SWITCHES,
-                        e.target.checked ? { [XRAY]: {} } : {},
-                      ),
-                    )
-                  }
-                />
-              }
-              label={
-                <Typography variant="body2">
-                  <FormattedMessage id="pages.map.xray" />
-                </Typography>
-              }
-            />
             {client && seed && worlds.length === 0 ? (
               <Typography variant="caption" color="text.secondary">
                 <FormattedMessage id="pages.map.unknownSeed" />
