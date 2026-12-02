@@ -65,6 +65,20 @@ describe("the map of any seed", () => {
     expect(urls[index("Water")]).toEqual(null);
   });
 
+  it("stacks only textured solids for the rounded edges", () => {
+    const { masks, urls } = mapTextures();
+    const index = (id: string) => ELEMENTS.indexOf(id) + 1;
+    // Granite is a textured solid; Water is a liquid, drawn flat.
+    expect(masks.order[index("Granite")]).toBeGreaterThanOrEqual(0);
+    expect(masks.order[index("Water")]).toEqual(-1);
+    expect(masks.order[0]).toEqual(-1);
+    const stacked = masks.order.filter((o) => o >= 0).length;
+    const textured = urls.filter((u) => u !== null).length;
+    expect(stacked).toBeLessThanOrEqual(textured);
+    // A box per biome, shape and slot: four numbers each.
+    expect(masks.boxes.length % (16 * masks.slots * 4)).toEqual(0);
+  });
+
   it("offers the recorded clusters as examples", () => {
     expect(SEEDS).toContain("SNDST-A-0-0-0-0");
   });

@@ -39,6 +39,12 @@ pack's biomes in a world's mixing slots.
   the viewer one URL and one repeat a palette index (`textures`, `@seed-archive/map` 1.9.0), null for vacuum, the
   liquids and gases and the built classes, which keep their colour. The viewer fetches a texture the first time a
   cell needs it and keeps the flat colour while a cell is small on screen.
+- Edges: where textured solids meet each other or anything flat, the edge is rounded as the game rounds it, by the
+  game's own edge shapes (`public/textures/masks.png` and `lib/oni/masks.json`, written by the generator):
+  `mapTextures().masks` passes the sheet, a box per biome × 4-bit shape × variation slot, the slots, the generator's
+  overlay layers 2 (each cell's biome) and 3 (each corner's variation slot), and each palette index's stacking order
+  (`-1` for flat indices). The viewer (`@seed-archive/map` 1.11.0) draws each solid on the grid of cell corners
+  through those shapes, a higher order over a lower.
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
 - A click on a cell: its element by the game's name (or Vacuum), its biome, and what is built there.
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
@@ -52,8 +58,8 @@ pack's biomes in a world's mixing slots.
 
 ## Limits
 
-- Far out, cells are coloured by each element's average colour; liquids and gases stay flat at every zoom. The game
-  also blends textures where two elements meet and lights them; the map does neither.
+- Far out, cells are coloured by each element's average colour; liquids and gases stay flat at every zoom (the
+  game's moving liquid and gas look is not drawn). The game also lights its ground; the map does not.
 - Names are English on every language's page: the generator writes English only.
 - The map shows the world before the game's settle simulation (native code, not ported): liquids and gases sit where
   the world generation put them.
