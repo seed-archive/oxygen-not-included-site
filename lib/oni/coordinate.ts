@@ -45,7 +45,7 @@ const BASE = BigInt(DIGITS.length);
 function base36(code: string): bigint {
   return [...code]
     .reverse()
-    .reduce((acc, c) => acc * BASE + BigInt(DIGITS.indexOf(c)), BigInt(0));
+    .reduce((acc, c) => acc * BASE + BigInt(DIGITS.indexOf(c)), 0n);
 }
 
 // The digits of a code for settings of the given ranges, the game reading
