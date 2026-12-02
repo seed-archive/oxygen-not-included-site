@@ -14,7 +14,9 @@ itself: the shared `LayerSwitch` (`@seed-archive/map/layer-switch`) in the share
 example (`SEEDS`). The seed field (`components/oni/SeedField`, React Hook Form) takes any coordinate the reader
 types, upper-cased, sent when it reads as one (cluster prefix, seed, then three codes; `pages.map.seedInvalid`
 otherwise); the recorded clusters are offered as examples. A seed the generator gives no worlds for (an unknown
-cluster, or world mixing, which it does not draw yet) shows `pages.map.unknownSeed`.
+cluster, or a guaranteed mix the cluster has no slot for, which the game refuses too) shows
+`pages.map.unknownSeed`. A seed with a mixing code draws its mixed worlds: a pack's asteroid in a mixing slot, a
+pack's biomes in a world's mixing slots.
 
 ## Data
 

@@ -265,7 +265,7 @@
       "world": "Asteroid",
       "seedHint": "Type the seed from the game's colony screen, e.g. SNDST-A-1234-0-0-0.",
       "seedInvalid": "That is not a seed: it reads like SNDST-A-1234-0-0-0.",
-      "unknownSeed": "This seed names no cluster the map knows, or uses world mixing, which the map does not draw yet.",
+      "unknownSeed": "This seed names no cluster the map knows, or guarantees a mix the cluster has no room for, so the game would not make it either.",
       "cursor": "x {x}, y {y}",
       "xrayShow": "X-ray: show the buildings buried in the rock",
       "xrayHide": "Hide the x-ray",
