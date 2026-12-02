@@ -26,6 +26,7 @@ import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { SeedField } from "@/components/oni/SeedField";
+import { SeedSettings } from "@/components/oni/SeedSettings";
 import {
   decodePlaces,
   DEVICES,
@@ -34,8 +35,7 @@ import {
   type Geyser,
   moduleUrl,
   SEEDS,
-  WORLD_KINDS,
-  worldName,
+  WORLD_NAMES,
 } from "@/lib/oni/generator";
 import {
   BIOMES,
@@ -342,7 +342,7 @@ export function MapScreen() {
             >
               {worlds.map((w, i) => (
                 <MenuItem key={i} value={i}>
-                  {worldName(WORLD_KINDS[w.kind]) ?? i}
+                  {WORLD_NAMES[w.kind] ?? i}
                 </MenuItem>
               ))}
             </TextField>
@@ -350,6 +350,9 @@ export function MapScreen() {
               <Typography variant="caption" color="text.secondary">
                 <FormattedMessage id="pages.map.unknownSeed" />
               </Typography>
+            ) : null}
+            {seed && worlds.length > 0 ? (
+              <SeedSettings client={client} seed={seed} worlds={worlds} />
             ) : null}
           </Stack>
         </Paper>

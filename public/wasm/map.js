@@ -109,6 +109,25 @@ export function tile(seed, world, x0, y0, step, size) {
 }
 
 /**
+ * Each asteroid's world traits, in `worlds()`' order: for each, the count, then each trait's index in the kinds of
+ * traits the page names (every trait of the game by name, sorted); empty when the seed names no cluster.
+ * @param {string} seed
+ * @returns {Uint16Array}
+ */
+export function traits(seed) {
+  const ptr0 = passStringToWasm0(
+    seed,
+    wasm.__wbindgen_malloc,
+    wasm.__wbindgen_realloc,
+  );
+  const len0 = WASM_VECTOR_LEN;
+  const ret = wasm.traits(ptr0, len0);
+  var v2 = getArrayU16FromWasm0(ret[0], ret[1]).slice();
+  wasm.__wbindgen_free(ret[0], ret[1] * 2, 2);
+  return v2;
+}
+
+/**
  * The asteroids of a seed: five numbers each, `kind, x0, y0, x1, y1`, in cells; empty when the seed names no
  * cluster.
  * @param {string} seed
@@ -154,6 +173,11 @@ function getArrayF64FromWasm0(ptr, len) {
   return getFloat64ArrayMemory0().subarray(ptr / 8, ptr / 8 + len);
 }
 
+function getArrayU16FromWasm0(ptr, len) {
+  ptr = ptr >>> 0;
+  return getUint16ArrayMemory0().subarray(ptr / 2, ptr / 2 + len);
+}
+
 function getArrayU8FromWasm0(ptr, len) {
   ptr = ptr >>> 0;
   return getUint8ArrayMemory0().subarray(ptr / 1, ptr / 1 + len);
@@ -179,6 +203,17 @@ function getFloat64ArrayMemory0() {
     cachedFloat64ArrayMemory0 = new Float64Array(wasm.memory.buffer);
   }
   return cachedFloat64ArrayMemory0;
+}
+
+let cachedUint16ArrayMemory0 = null;
+function getUint16ArrayMemory0() {
+  if (
+    cachedUint16ArrayMemory0 === null ||
+    cachedUint16ArrayMemory0.byteLength === 0
+  ) {
+    cachedUint16ArrayMemory0 = new Uint16Array(wasm.memory.buffer);
+  }
+  return cachedUint16ArrayMemory0;
 }
 
 let cachedUint8ArrayMemory0 = null;
@@ -253,6 +288,7 @@ function __wbg_finalize_init(instance, module) {
   wasmModule = module;
   cachedFloat32ArrayMemory0 = null;
   cachedFloat64ArrayMemory0 = null;
+  cachedUint16ArrayMemory0 = null;
   cachedUint8ArrayMemory0 = null;
   wasm.__wbindgen_start();
   return wasm;

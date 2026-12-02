@@ -18,6 +18,21 @@ cluster, or a guaranteed mix the cluster has no slot for, which the game refuses
 `pages.map.unknownSeed`. A seed with a mixing code draws its mixed worlds: a pack's asteroid in a mixing slot, a
 pack's biomes in a world's mixing slots.
 
+## This seed's settings
+
+Under the asteroid picker, `components/oni/SeedSettings` (a closed accordion) shows what the game's destination screen
+shows for the seed: the cluster's name and survival chance, the story traits on, the packs and remixes mixed in, the
+game settings that differ from the default, and each asteroid by the game's name with its world traits.
+- The codes are read on the page by `readCoordinate` (`lib/oni/coordinate.ts`): base 36, least significant digit
+  first, read from the last setting back, each taking its range; a setting's level is the first of that value. The
+  tables (the game settings in the game's order with ranges and labels, the stories in order, the mixing settings,
+  the clusters by prefix with their survival chance) are written by the Oxygen Not Included generator into
+  `lib/oni/generator.json`.
+- The world traits are drawn in the visitor's browser: the page calls the generator's `traits(seed)` through the
+  map client (`client.call`), which answers, per asteroid, the count and each trait's number in `names.traits`.
+- `test/coordinate.test.ts` reads a destination the game itself showed and checks the cluster, survival chance,
+  stories and packs the screen showed, and the settings code.
+
 ## Data
 
 - `lib/oni/generator.json` (the generator's output): every element in the generator's table order and its colour,
