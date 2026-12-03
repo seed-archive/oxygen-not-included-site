@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { MenuItem as SiteMenuItem } from "@seed-archive/ui/menu";
 
+import { PUBLISHED } from "@/lib/i18n/locales";
 import { serverIntl } from "@/lib/i18n/server";
 import { MENU, siteMenu } from "@/lib/menu";
 
@@ -39,4 +40,28 @@ describe("the header's menu", () => {
       expect(page.line! in intl.messages).toBe(true);
     }
   });
+});
+
+// An index line (the portal's docs/seo.md → An index line, the owner,
+// 2026-12-04): the page's name is the bold link above it, so its description
+// stands alone: a capital first, no mark, question or colon, no more than a
+// search snippet holds, and never the page's name again.
+const LINE_MAX = 160;
+
+describe.each(PUBLISHED)("every index line in %s", (lang) => {
+  const intl = serverIntl(lang);
+  const pages = siteMenu(intl, lang).flatMap(
+    (section) => section.children ?? [],
+  );
+
+  it.each(pages.map((page) => [page.label, page] as const))(
+    "%s",
+    (name, page) => {
+      const line = intl.formatMessage({ id: page.line! });
+      expect(line).toMatch(/^\p{Lu}/u);
+      expect(line).not.toMatch(/[<>:?]/);
+      expect(line.length).toBeLessThanOrEqual(LINE_MAX);
+      expect(line.toLowerCase()).not.toContain(name.toLowerCase());
+    },
+  );
 });

@@ -8,8 +8,8 @@ import { serverFormat, serverIntl } from "@/lib/i18n/server";
 import { siteMenu } from "@/lib/menu";
 
 // A menu section's index page in the page's language: the shared header, the
-// shared index of the section (its trail, name and every page in one
-// sentence), the footer.
+// shared index of the section (its trail, name and every page with its
+// description), the footer.
 export function IndexPage(props: { lang: string; href: string }) {
   const { lang, href } = props;
   return (
