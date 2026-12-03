@@ -60,7 +60,16 @@ const nextConfig: NextConfig = {
           },
         ].map((r) => ({ ...r, permanent: false }))
       : [];
-    return [...portal, ...bare, ...untranslated];
+    // Pages that moved: the recipes went from the Database to the Tools
+    // (oxygen-not-included-site#84); the address's search goes with them.
+    const moved = [
+      {
+        source: `/:lang(${langs})/database/recipes`,
+        destination: "/:lang/tools/recipes",
+        permanent: true,
+      },
+    ];
+    return [...portal, ...moved, ...bare, ...untranslated];
   },
 };
 

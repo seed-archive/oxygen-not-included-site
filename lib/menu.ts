@@ -53,11 +53,6 @@ export const MENU: MenuItem[] = [
         line: "pages.database.worldTraits",
       },
       {
-        href: "/database/recipes",
-        id: "archive.recipes",
-        line: "pages.database.recipes",
-      },
-      {
         href: "/database/buildings",
         id: "archive.buildings",
         line: "pages.database.buildings",
@@ -133,7 +128,14 @@ export const MENU: MenuItem[] = [
   {
     id: "archive.tools",
     href: "/tools",
-    pages: [{ href: "/tools/map", id: "archive.map", line: "pages.tools.map" }],
+    pages: [
+      { href: "/tools/map", id: "archive.map", line: "pages.tools.map" },
+      {
+        href: "/tools/recipes",
+        id: "archive.recipes",
+        line: "pages.tools.recipes",
+      },
+    ],
   },
   {
     id: "archive.quests",

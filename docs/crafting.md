@@ -28,9 +28,9 @@ finder and item card (`components/oni/crafting`); of the archive's shared crafti
 
 | Page | What it shows |
 |---|---|
-| `/database/recipes` | the game switch, the build menu's categories (the game's menu order), the fabricators of the chosen one, and the finder over their recipes |
-| `/database/buildings` | every building of the build menu, by menu: its recipe at Construction, its converters, its power |
-| `/database/elements` | every element the book names: its state, whether an asteroid holds it, the recipes and converters that make it |
+| `/tools/recipes` | the recipes tool: the game switch, the build menu's categories (the game's menu order), the fabricators of the chosen one, and the finder over their recipes. `?station=<fabricator>` picks a fabricator and its menu; `?want=` and `?have=` start the search (`recipesPath`). The old `/database/recipes` answers a permanent redirect there, its search kept (`next.config.ts`) |
+| `/database/buildings` | every building of the build menu, by menu: its materials at Construction, its converters, its power; a fabricator links to its recipes on the tool |
+| `/database/elements` | every element the book names: its state, whether an asteroid holds it, a link to the fabricators' recipes that make it on the tool, and each building that converts something into it |
 
 Each page's form (React Hook Form) holds the game, and on the recipes page the menu and the fabricator. Under it
 `CraftingSection` holds the book of the chosen game in the site's own context (`components/oni/crafting/context.ts`,

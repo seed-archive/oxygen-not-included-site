@@ -85,7 +85,6 @@
     },
     "database": {
       "geysers": "Every geyser, vent and volcano, what it emits, how hot and how much.",
-      "recipes": "What every fabricator makes, from what, and what it takes from your asteroid down to the raw ore.",
       "buildings": "What each building is made of, what research opens it, and what a converter turns into what every second.",
       "elements": "Every element, and which recipe or converter makes it.",
       "worldTraits": "Every trait an asteroid can draw, and what it adds, scales or rules out.",
@@ -166,11 +165,12 @@
         "fabricator": "Fabricator",
         "allFabricators": "Every fabricator",
         "facts": "{state, select, solid {Solid} liquid {Liquid} gas {Gas} other {}}{raw, select, yes { · on the asteroid} other {}}",
-        "recipesLead": "<b>What does a fabricator make, and from what?</b> Pick its build menu, then type what you have or what you want; a click on any item opens its tree down to what your asteroid holds, rounded to whole batches.",
         "buildingsLead": "<b>What is a building made of?</b> Its materials, the research that opens it, and for a converter what it turns into what every second; a click on any material opens its card.",
-        "elementsLead": "<b>Where does an element come from?</b> Each one with the recipes and converters that make it; an element your asteroid holds is marked raw.",
+        "elementsLead": "<b>Where does an element come from?</b> Each one with a link to the recipes that make it and the buildings that convert something into it; an element your asteroid holds is marked raw.",
         "name": "Name",
-        "recipe": "Recipe",
+        "materials": "Materials",
+        "madeBy": "Made by",
+        "recipesLink": "Recipes",
         "converter": "Converts",
         "power": "Power",
         "watts": "{watts} W",
@@ -314,7 +314,9 @@
       "storyTraits": "The Gravitas stories a world can hold, and where they come from."
     },
     "tools": {
-      "map": "Type a seed to see every asteroid of its cluster, with its biomes, geysers and buildings, cell by cell."
+      "map": "Type a seed to see every asteroid of its cluster, with its biomes, geysers and buildings, cell by cell.",
+      "recipes": "What every fabricator makes, from what, and what it takes from your asteroid down to the raw ore.",
+      "recipesLead": "<b>What does a fabricator make, and from what?</b> Pick its build menu, then type what you have or what you want; a click on any item opens its tree down to what your asteroid holds, rounded to whole batches."
     },
     "map": {
       "title": "Oxygen Not Included seed map",
