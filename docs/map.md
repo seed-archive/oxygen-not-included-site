@@ -90,11 +90,19 @@ game settings that differ from the default, and each asteroid by the game's name
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
   rolled average, eruption and rest, and, for water, natural gas and hydrogen, what its average feeds (Electrolyzers,
   generators). Other places are named by react-intl messages (`pages.map.places.*`).
-- X-ray: a layer of its own over the tiles, the generator's overlay layer 1. With the switch on, a dark veil lies
-  on solid rock, and every cell a building already on the asteroid covers is drawn over it: gold a geyser or
-  device, red another building of a ruin, light grey a wall, tile, door, ladder, wire or pipe. Liquids, gases and
-  vacuum stay uncovered. The page passes the viewer one overlay (`xray`) and its visibility; the tile palette never
-  changes, so the switch only shows or hides the layer.
+- Pictures: everything a world starts with (the ruins' buildings and furniture, the printing pod's
+  surroundings, critters, plants, every geyser as its type) stands in its game picture (`mapSprites()`,
+  `@seed-archive/map` 1.16.0 `textures.sprites`). The generator writes the sheet `public/textures/sprites.png`
+  and `lib/oni/sprites.json`: `cellPixels`, the kinds and a box a kind (sheet x, y, width, height and the origin's
+  pixel), flattened by the page to six numbers a kind with six zeros for a kind with no picture. Each asteroid's
+  pictures come from the generator's `sprites` call, four numbers each (kind, x, y, orientation), and go to the
+  viewer as `places`. The viewer draws them where a cell is at least 4 screen pixels, over the liquids and
+  gases and under the textured ground, so rock hides what it buries.
+- X-ray: the generator's overlay layer 1. With the switch on, the veil (byte 1, `XRAY_VEIL`, passed as the
+  overlay's `veil`) darkens only the textured ground along its rounded edges, the pictures draw over it, and the
+  cells a wall, tile, door, ladder, wire or pipe covers are drawn light grey over everything. Liquids, gases and
+  vacuum stay clear. The page passes the viewer one overlay (`xray`) and its visibility; switching it redraws the
+  ground.
 
 ## Limits
 

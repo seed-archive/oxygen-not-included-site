@@ -35,7 +35,13 @@ import {
   SEEDS,
   WORLD_NAMES,
 } from "@/lib/oni/generator";
-import { mapPalette, mapTextures, SPACE, xrayPalette } from "@/lib/oni/palette";
+import {
+  mapPalette,
+  mapSprites,
+  mapTextures,
+  SPACE,
+  xrayPalette,
+} from "@/lib/oni/palette";
 import {
   CYCLE_SECONDS,
   DUPLICANT_OXYGEN,
@@ -64,15 +70,23 @@ const MAX_NATIVE_ZOOM = 0;
 // choice).
 const FOCUS_ZOOM = 2;
 
-// The x-ray: the generator's overlay layer 1, the cells every building already
-// on the asteroid covers. Off by default; the address holds the switch. Kept
-// as constants: the viewer rebuilds its tiles whenever it gets a new array or
-// object.
+// The x-ray: the generator's overlay layer 1, a veil over the solid rock and
+// the cells the structures cover. The veil (byte 1) darkens only the textured
+// ground, along its rounded edges, and shows what the rock buries. Off by
+// default; the address holds the switch. Kept as constants: the viewer
+// rebuilds its tiles whenever it gets a new array or object.
 const XRAY = "xray";
 const XRAY_LAYER = 1;
+const XRAY_VEIL = 1;
 const OVERLAYS: Overlay[] = [
-  { id: XRAY, layer: XRAY_LAYER, palette: xrayPalette() },
+  { id: XRAY, layer: XRAY_LAYER, palette: xrayPalette(), veil: [XRAY_VEIL] },
 ];
+// The sheet of everything a world starts with in its game picture; each
+// asteroid adds where its pictures stand (the generator's `sprites`).
+const SPRITES = mapSprites();
+// The generator's call for an asteroid's pictures: four numbers each, kind,
+// x, y and orientation.
+const SPRITES_CALL = "sprites";
 const SWITCHES: Switch[] = [{ id: XRAY, on: false }];
 // The game's tile textures: each element drawn as the game draws it, above
 // the zoom where a cell is big enough to show one.
@@ -172,6 +186,7 @@ export function MapScreen() {
   const [client, setClient] = useState<MapClient | null>(null);
   const [worlds, setWorlds] = useState<World[]>([]);
   const [markers, setMarkers] = useState<Marker[]>([]);
+  const [sprites, setSprites] = useState<Float32Array | null>(null);
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
   const palette = useMemo(() => mapPalette(), []);
 
@@ -192,6 +207,9 @@ export function MapScreen() {
     }
     let live = true;
     client.worlds(seed).then((w) => live && setWorlds(w));
+    client
+      .call<Float32Array>(SPRITES_CALL, [seed, index])
+      .then((raw) => live && setSprites(raw));
     client.places(seed, index).then((raw) => {
       if (!live) {
         return;
@@ -219,6 +237,13 @@ export function MapScreen() {
   const world = useMemo(
     () => (worlds[index] ? { index, bounds: worlds[index] } : null),
     [worlds, index],
+  );
+  const textures = useMemo(
+    () =>
+      sprites
+        ? { ...TEXTURES, sprites: { ...SPRITES, places: sprites } }
+        : TEXTURES,
+    [sprites],
   );
 
   const go = (query: string) =>
@@ -250,7 +275,7 @@ export function MapScreen() {
           seed={seed}
           world={world}
           palette={palette}
-          textures={TEXTURES}
+          textures={textures}
           background={SPACE}
           overlays={OVERLAYS}
           visible={xray ? XRAY_ON : XRAY_OFF}
