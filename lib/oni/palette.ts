@@ -58,6 +58,12 @@ export function xrayPalette(): Uint8ClampedArray {
 // and gases, the built classes).
 const TEXTURE_CELLS: (number | null)[] = textures.cells;
 
+// A gas is drawn at this share of the game's gas alpha (our own choice): at
+// the full alpha a gas reads as solid as a liquid, and Oxygen's blue cannot
+// be told from Water's, while in the game a gas is a faint haze over the
+// background.
+const GAS_HAZE = 0.5;
+
 // The overlay layers the Oxygen Not Included generator writes for the ground's
 // edges: each cell's biome (plus one) and the shape variation of its
 // bottom-left corner.
@@ -134,7 +140,7 @@ function fluidTextures() {
       colours: colours.gas,
       detail: `${BASE_PATH}/textures/gas.png`,
       cells: fluids.worldUVScale,
-      opacity: fluids.gasAlpha,
+      opacity: fluids.gasAlpha * GAS_HAZE,
     },
   };
 }
