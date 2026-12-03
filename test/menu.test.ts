@@ -34,9 +34,9 @@ describe("the header's menu", () => {
 
   it("gives every page a sentence the messages hold", () => {
     const intl = serverIntl(LANG);
-    const pages = MENU.flatMap((section) => section.pages);
+    const pages = menu.flatMap((section) => section.children ?? []);
     for (const page of pages) {
-      expect(page.line in intl.messages).toBe(true);
+      expect(page.line! in intl.messages).toBe(true);
     }
   });
 });
