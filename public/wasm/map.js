@@ -57,7 +57,7 @@ export function places(seed, world) {
 }
 
 /**
- * What a click reads: `[element, biome, built]`: the element's palette index (0 for vacuum or outside), the
+ * What a click reads: `[element, biome, built]`: the element's palette index (0 outside), the
  * biome's index plus one (0 outside), and the built class's palette index (0 when nothing is built there).
  * @param {string} seed
  * @param {number} world
@@ -107,7 +107,8 @@ export function sprites(seed, world) {
 
 /**
  * The map itself, `size`² palette indices: the top-left pixel centred at (`x0`, `y0`), `step` cells a pixel, rows
- * going down. Index `n` is element `n − 1` of the element table, then the built classes; 0 is vacuum or space.
+ * going down. Index `n` is element `n − 1` of the element table (vacuum included), then the built classes; 0 is nothing,
+ * outside the asteroid.
  * @param {string} seed
  * @param {number} world
  * @param {number} x0

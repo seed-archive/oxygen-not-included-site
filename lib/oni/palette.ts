@@ -11,6 +11,7 @@ const UNKNOWN: [number, number, number] = [128, 128, 128];
 
 // Beyond the asteroid: space.
 export const SPACE = "#14141e";
+const SPACE_RGB = [0x14, 0x14, 0x1e];
 
 export const BIOMES: string[] = generator.biomes;
 export const STRUCTURES: string[] = generator.structures;
@@ -200,6 +201,9 @@ export function mapPalette(): Uint8ClampedArray {
   ELEMENT_COLOUR.forEach(([r, g, b], i) => {
     p.set([r, g, b, 255], (i + 1) * 4);
   });
+  // Vacuum shows its biome's background; where the biome has none (space
+  // above the surface) the map draws its flat colour, which is space's.
+  p.set([...SPACE_RGB, 255], (ELEMENTS.indexOf("Vacuum") + 1) * 4);
   STRUCTURES.forEach((key, i) => {
     p.set(
       [...(STRUCTURE_COLOUR[key] ?? UNKNOWN), 255],

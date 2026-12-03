@@ -27,11 +27,23 @@ describe("the map of any seed", () => {
   });
 
   it("has a colour for every element and the built classes in one byte", () => {
-    // 0 is vacuum, then every element, then the built classes.
+    // 0 is nothing (outside an asteroid), then every element, then the built
+    // classes.
     expect(ELEMENTS.length).toBeGreaterThan(200);
     const palette = mapPalette();
     expect(palette.length).toEqual(256 * 4);
     expect(palette[ELEMENTS.length * 4 + 3]).toEqual(255);
+    expect(Array.from(palette.slice(0, 4))).toEqual([0, 0, 0, 0]);
+  });
+
+  it("draws vacuum without a background as space", () => {
+    // Vacuum shows its biome's background; space above the surface has none,
+    // and must not show a light colour there (#58).
+    const palette = mapPalette();
+    const at = (ELEMENTS.indexOf("Vacuum") + 1) * 4;
+    expect(Array.from(palette.slice(at, at + 4))).toEqual([
+      0x14, 0x14, 0x1e, 255,
+    ]);
   });
 
   it("veils the rock half-through and draws every building class opaque", () => {
