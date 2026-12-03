@@ -124,6 +124,20 @@ describe("the map of any seed", () => {
     expect(shine.cells[1]).toBeCloseTo(8.333, 2);
   });
 
+  it("rounds liquids and gases from the generator's fill and pressure layers, as the game's shaders do", () => {
+    const { fluids } = mapTextures();
+    const { fill } = fluids.liquid;
+    // Layers 4 and 5 of the generator's overlay; the edge is the game's
+    // liquid material's: the 0.31 contour, 0.04 wide at ortho size 4 and 0.09
+    // at 20, which a 1080 px tall view shows as 135 and 27 px a cell.
+    expect(fill.layer).toEqual(4);
+    expect(fluids.gas.pressureLayer).toEqual(5);
+    expect(fill.start).toBeCloseTo(0.31);
+    expect(fill.range[0]).toBeCloseTo(0.04);
+    expect(fill.range[1]).toBeCloseTo(0.09);
+    expect(fill.pixels).toEqual([135, 27]);
+  });
+
   it("puts a background behind every biome but space", () => {
     const { fluids } = mapTextures();
     const { urls, biomeLayer } = fluids.background;

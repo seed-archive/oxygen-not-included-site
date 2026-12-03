@@ -62,7 +62,7 @@ game settings that differ from the default, and each asteroid by the game's name
   overlay layers 2 (each cell's biome) and 3 (each corner's variation slot), and each palette index's stacking order
   (`-1` for flat indices). The viewer (`@seed-archive/map` 1.11.0) draws each solid on the grid of cell corners
   through those shapes, a higher order over a lower.
-- Liquids, gases and backgrounds (`mapTextures().fluids`, `@seed-archive/map` 1.14.0, from `lib/oni/fluids.json`
+- Liquids, gases and backgrounds (`mapTextures().fluids`, `@seed-archive/map` 1.15.0, from `lib/oni/fluids.json`
   and `public/textures/{background,liquid}/<layer>.png`, `gas.png`, written by the generator from the game's
   materials): behind every flat cell, its biome's background picture (`background.urls`, one a map biome, read
   through overlay layer 2; none for space); over it, a liquid's colour times its pattern (`liquid.patterns`, one a
@@ -76,6 +76,13 @@ game settings that differ from the default, and each asteroid by the game's name
   (`public/textures/liquid-shine.png`, `liquid.shine`, `@seed-archive/map` 1.13.0), repeating every `liquidUVScale`
   cells divided by `liquidShineScale`, the material's tiling of it; the light, its strength and sharpness are the
   package's own choice.
+  Liquids and gases have rounded edges as the game's shaders give them (`@seed-archive/map` 1.15.0). A liquid
+  (`liquid.fill`) is the smoothed contour of each cell's fill, read from overlay layer 4 (`LIQUID_FILL_LAYER`), at
+  `liquidEdge.start` of `fluids.json`. Its softness runs from `liquidEdge.range[0]` to `[1]` as the game's camera
+  goes from `liquidEdge.orthoSize[0]` to `[1]`. `pixels` turns those ortho sizes into screen pixels a cell for a
+  view `GAME_VIEW_HEIGHT` tall (our own choice: 1080 p). A gas fades with its pressure, read from overlay layer 5
+  (`GAS_PRESSURE_LAYER`, `gas.pressureLayer`). Over a liquid's surface it blends toward the liquid's colour instead
+  of ending.
   The textured ground with its rounded edges draws over all of it.
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
 - A click on the ground opens nothing, as on the Valheim map: the page passes the viewer no `describe`, so panning
