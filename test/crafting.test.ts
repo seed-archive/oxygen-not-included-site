@@ -1,9 +1,21 @@
 import { describe, expect, it } from "vitest";
 import { madeBy, rawTotal, tree } from "@seed-archive/ui/crafting";
+import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 
 import type { TreeNode } from "@seed-archive/ui/crafting";
 
 import { bookOf, CONSTRUCTION, Game, nameOf } from "@/lib/crafting";
+import { serverIntl } from "@/lib/i18n/server";
+
+// The recipe components' own words (their column heads, buttons, units) come
+// from the site's catalogue: none of them may fall back to English keys.
+it.each(MESSAGE_KEYS.filter((k) => k.startsWith("archive.crafting.")))(
+  "names the recipe components' message %s",
+  (id) => {
+    const intl = serverIntl("en");
+    expect(id in intl.messages).toEqual(true);
+  },
+);
 
 // Every node of a tree.
 const nodes = (node: TreeNode): TreeNode[] => [
