@@ -57,6 +57,14 @@ describe("the asteroids guide", () => {
     ).toBe(false);
   });
 
+  it("counts the geysers its template rules place", () => {
+    // worlds/SandstoneDefault.yaml: five one-geyser rules that always place
+    // (jungle steam, jungle methane or chlorine, hotmarsh steam and methane,
+    // the ocean's salt water), and `geysers/generic` tried 12 times.
+    const terra = world("worlds/SandstoneDefault");
+    expect(terra.geysers).toEqual([5, 17]);
+  });
+
   it("opens with its question", async () => {
     const page = await readPage("guides", "asteroids", "en");
     expect(page.html.startsWith("<p><strong>")).toBe(true);

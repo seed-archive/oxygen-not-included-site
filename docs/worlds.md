@@ -29,7 +29,9 @@ it is made of and what it holds. It answers how asteroids differ and what a seed
   is null when there is no upper limit;
 - `elements` its biomes are made of, and `onlyHere`, those no other asteroid's biomes hold;
 - `guaranteed` and `possible`: the geysers and buildings its points of interest place every time or only perhaps,
-  less anything a player can build and the furnishing of the ruins (props, doors, lamps, backdrops).
+  less anything a player can build and the furnishing of the ruins (props, doors, lamps, backdrops);
+- `geysers`: how few and how many geysers its points of interest place, before its traits add or remove any; the
+  page shows one number when both are equal, a range otherwise ("Geysers, before its traits").
 
 ## Languages
 

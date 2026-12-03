@@ -222,6 +222,7 @@
       "onlyHere": "In no other asteroid's biomes",
       "guaranteed": "Always found",
       "possible": "May be found",
+      "geysers": "Geysers, before its traits",
       "kinds": {
         "AQUATIC": "Aquatic asteroids",
         "CERES": "Ceres asteroids",
