@@ -101,6 +101,20 @@
           "maxModules": 7,
           "name": "Biodiesel Engine",
           "oxidizer": true,
+          "oxidizerPerHex": [
+            {
+              "kg": 34.6154,
+              "oxidizer": "Oxylite"
+            },
+            {
+              "kg": 17.3077,
+              "oxidizer": "Liquid Oxygen"
+            },
+            {
+              "kg": 69.2308,
+              "oxidizer": "Fertilizer"
+            }
+          ],
           "power": 31,
           "radbolts": false,
           "tank": null,
@@ -114,6 +128,7 @@
           "maxModules": 3,
           "name": "Carbon Dioxide Engine",
           "oxidizer": false,
+          "oxidizerPerHex": [],
           "power": 23,
           "radbolts": false,
           "tank": 100,
@@ -127,6 +142,7 @@
           "maxModules": 4,
           "name": "Radbolt Engine",
           "oxidizer": false,
+          "oxidizerPerHex": [],
           "power": 34,
           "radbolts": true,
           "tank": null,
@@ -140,6 +156,20 @@
           "maxModules": 7,
           "name": "Hydrogen Engine",
           "oxidizer": true,
+          "oxidizerPerHex": [
+            {
+              "kg": 28.125,
+              "oxidizer": "Oxylite"
+            },
+            {
+              "kg": 14.0625,
+              "oxidizer": "Liquid Oxygen"
+            },
+            {
+              "kg": 56.25,
+              "oxidizer": "Fertilizer"
+            }
+          ],
           "power": 55,
           "radbolts": false,
           "tank": null,
@@ -153,6 +183,20 @@
           "maxModules": 7,
           "name": "Petroleum Engine",
           "oxidizer": true,
+          "oxidizerPerHex": [
+            {
+              "kg": 45.0,
+              "oxidizer": "Oxylite"
+            },
+            {
+              "kg": 22.5,
+              "oxidizer": "Liquid Oxygen"
+            },
+            {
+              "kg": 90.0,
+              "oxidizer": "Fertilizer"
+            }
+          ],
           "power": 48,
           "radbolts": false,
           "tank": null,
@@ -166,6 +210,20 @@
           "maxModules": 4,
           "name": "Small Petroleum Engine",
           "oxidizer": true,
+          "oxidizerPerHex": [
+            {
+              "kg": 22.5,
+              "oxidizer": "Oxylite"
+            },
+            {
+              "kg": 11.25,
+              "oxidizer": "Liquid Oxygen"
+            },
+            {
+              "kg": 45.0,
+              "oxidizer": "Fertilizer"
+            }
+          ],
           "power": 31,
           "radbolts": false,
           "tank": 450,
@@ -179,6 +237,7 @@
           "maxModules": 6,
           "name": "Steam Engine",
           "oxidizer": false,
+          "oxidizerPerHex": [],
           "power": 27,
           "radbolts": false,
           "tank": 150,
@@ -192,6 +251,20 @@
           "maxModules": 5,
           "name": "Sugar Engine",
           "oxidizer": true,
+          "oxidizerPerHex": [
+            {
+              "kg": 37.5,
+              "oxidizer": "Oxylite"
+            },
+            {
+              "kg": 18.75,
+              "oxidizer": "Liquid Oxygen"
+            },
+            {
+              "kg": 75.0,
+              "oxidizer": "Fertilizer"
+            }
+          ],
           "power": 16,
           "radbolts": false,
           "tank": 450,

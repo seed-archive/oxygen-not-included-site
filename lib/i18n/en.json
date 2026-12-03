@@ -290,6 +290,8 @@
         "perHex": "A hex costs",
         "perHexKg": "{amount} kg",
         "perHexRadbolts": "{amount} radbolts",
+        "oxidizerPerHex": "Oxidizer a hex",
+        "oxidizerValue": "{oxidizer}: {kg} kg",
         "tank": "Its own tank",
         "tankValue": "{kg} kg, {hexes} hexes"
       },
