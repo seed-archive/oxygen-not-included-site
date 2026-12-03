@@ -3,7 +3,7 @@ import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 import { serverIntl } from "@/lib/i18n/server";
-import { GEYSER_NAMES, KINDS, SEEDS } from "@/lib/oni/generator";
+import { clusterName, GEYSER_NAMES, KINDS, SEEDS } from "@/lib/oni/generator";
 import {
   BIOMES,
   ELEMENTS,
@@ -142,5 +142,18 @@ describe("the map of any seed", () => {
 
   it("offers the recorded clusters as examples", () => {
     expect(SEEDS).toContain("SNDST-A-0-0-0-0");
+  });
+
+  // Each pack's cluster as the game's cluster picker names it
+  // (STRINGS.CLUSTER_NAMES): the Frosty pack's Ceres, the Prehistoric pack's
+  // Relica, the Aquatic pack's Marinea, and a Spaced Out! cluster.
+  it.each([
+    ["CER-A-0-0-0-0", "Ceres"],
+    ["PRE-A-0-0-0-0", "Relica"],
+    ["AQU-A-1029392200-0-0-0", "Marinea"],
+    ["V-SNDST-C-42-0-0-0", "Terra Cluster"],
+  ])("offers %s, named %s", (seed, name) => {
+    expect(SEEDS).toContain(seed);
+    expect(clusterName(seed)).toEqual(name);
   });
 });

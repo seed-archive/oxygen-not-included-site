@@ -7,6 +7,16 @@ import generator from "./generator.json";
 export const KINDS: string[] = generator.kinds;
 export const WORLD_KINDS: string[] = generator.worlds;
 export const SEEDS: string[] = generator.seeds;
+// Each cluster's name as the game's cluster picker shows it, by the prefix a
+// coordinate starts with.
+const CLUSTERS: Record<string, { name: string }> = generator.clusters;
+
+// The game's name of a coordinate's cluster: its prefix is every part but the
+// last four (seed, settings, story and mixing codes).
+export function clusterName(coordinate: string): string | undefined {
+  const prefix = coordinate.split("-").slice(0, -4).join("-");
+  return CLUSTERS[prefix]?.name;
+}
 // The game's own English names, by the game's keys: every element of the map
 // and of the geyser table, every geyser type, and every story trait.
 export const ELEMENT_NAMES: Record<string, string> = generator.names.elements;
