@@ -44,7 +44,8 @@ Each page's form (React Hook Form) holds the game, and on the recipes page the m
   drawn. Every list of recipes on the site draws it: the finder, the card, a building's converters, an element's
   makers. A building's own materials on the buildings page are its ingredients alone (`IngredientPart`).
 - **The card** (`ItemCard`, a dialog) shows the item, the site's facts (an element's state and whether an asteroid
-  holds it), a group's members, the shared `RecipeTree` in whole crafts down to what an asteroid holds, then "Made by"
+  holds it), a group's members, the shared `RecipeTree` in whole crafts down to what an asteroid holds (its own
+Short / Full switch: the last step alone, or down to what you gather; it opens Full), then "Made by"
   and "Goes into" as recipe tables of at most `CARD_ROWS` rows each, with buttons that hand the item to the finder
   (as wanted, or at hand), and a link to the item's row when it has one.
 - **The finder** (`RecipeBook/finder.tsx`) holds `SLOTS` items at hand and one wanted item in React Hook Form and
