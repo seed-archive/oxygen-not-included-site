@@ -1,10 +1,15 @@
 "use client";
 
-import type { FC, ReactNode } from "react";
+import { type FC, type ReactNode, useMemo, useState } from "react";
 import Typography from "@mui/material/Typography";
 import { FormattedMessage } from "react-intl";
 import { CraftingProvider } from "@seed-archive/ui/crafting";
 
+import {
+  type ISearch,
+  OniCraftingContext,
+} from "@/components/oni/crafting/context";
+import { ItemCard } from "@/components/oni/crafting/ItemCard";
 import { useBook } from "@/components/oni/crafting/useBook";
 import {
   type Game,
@@ -37,18 +42,46 @@ export interface ICraftingSectionProps {
   children: ReactNode;
 }
 
-// The crafting book of one game over a page of the Database: every recipe line
-// and tree under it reads it, and a click on any item opens its card.
+// The crafting book of one game over a page of the Database: every recipe row
+// under it reads it, and a click on any item opens its card. The shared
+// provider is there for the recipe tree the card draws; a click in the tree
+// opens this card too (`onOpen`, `@seed-archive/ui` 2.9.0).
 export const CraftingSection: FC<ICraftingSectionProps> = ({
   game,
   children,
-}) => (
-  <CraftingProvider
-    book={useBook(game)}
-    sheets={SHEETS}
-    basePath={BASE_PATH}
-    facts={facts}
-  >
-    {children}
-  </CraftingProvider>
-);
+}) => {
+  const book = useBook(game);
+  const [opened, setOpened] = useState<string | null>(null);
+  const [search, setSearch] = useState<ISearch | null>(null);
+  const value = useMemo(
+    () => ({
+      book,
+      open: setOpened,
+      search,
+      show: (next: ISearch) => {
+        setSearch(next);
+        setOpened(null);
+      },
+    }),
+    [book, search],
+  );
+  return (
+    <OniCraftingContext.Provider value={value}>
+      <CraftingProvider
+        book={book}
+        sheets={SHEETS}
+        basePath={BASE_PATH}
+        onOpen={setOpened}
+      >
+        {children}
+        {opened ? (
+          <ItemCard
+            item={opened}
+            facts={facts}
+            onClose={() => setOpened(null)}
+          />
+        ) : null}
+      </CraftingProvider>
+    </OniCraftingContext.Provider>
+  );
+};

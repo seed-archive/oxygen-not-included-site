@@ -9,10 +9,13 @@ import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage } from "react-intl";
-import { ItemSlot, RecipeLine } from "@seed-archive/ui/crafting";
-
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
+import { ItemPart } from "@/components/oni/crafting/ItemPart";
+import {
+  IngredientPart,
+  RecipeRows,
+} from "@/components/oni/crafting/RecipeRows";
 import {
   BUILDINGS,
   buildingRecipe,
@@ -77,20 +80,22 @@ export const BuildingTable: FC = () => {
                 return (
                   <TableRow key={id} id={id}>
                     <TableCell>
-                      <ItemSlot item={id} />
+                      <ItemPart item={id} />
                     </TableCell>
                     <TableCell>
                       {menu ? nameOf(`menu:${menu}`) : null}
                     </TableCell>
                     <TableCell>
-                      <RecipeLine recipe={buildingRecipe(row)} />
-                    </TableCell>
-                    <TableCell>
-                      <Stack spacing={1}>
-                        {converters.map((recipe, at) => (
-                          <RecipeLine key={at} recipe={recipe} />
+                      <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
+                        {buildingRecipe(row).in.map((ingredient, at) => (
+                          <IngredientPart key={at} ingredient={ingredient} />
                         ))}
                       </Stack>
+                    </TableCell>
+                    <TableCell>
+                      {converters.length ? (
+                        <RecipeRows recipes={converters} />
+                      ) : null}
                     </TableCell>
                     <TableCell>
                       {watts ? (

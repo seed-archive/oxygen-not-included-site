@@ -1,7 +1,9 @@
 # Crafting: the Database's recipes, buildings and elements
 
-Three pages of the Database show how Oxygen Not Included makes things, on the archive's shared crafting components
-(`@seed-archive/ui/crafting`).
+Three pages of the Database show how Oxygen Not Included makes things. The site draws its own items, recipe tables,
+finder and item card (`components/oni/crafting`); of the archive's shared crafting components
+(`@seed-archive/ui/crafting`) it uses only the `Book` shape, `madeBy`, `CraftingProvider` (which gives the shared
+`RecipeTree` the book, the sheets and the site's `onOpen`) and `RecipeTree` inside the card.
 
 ## The data
 
@@ -30,12 +32,26 @@ Three pages of the Database show how Oxygen Not Included makes things, on the ar
 | `/database/buildings` | every building of the build menu, by menu: its recipe at Construction, its converters, its power |
 | `/database/elements` | every element the book names: its state, whether an asteroid holds it, the recipes and converters that make it |
 
-Each page's form (React Hook Form) holds the game, and on the recipes page the menu and the fabricator. Under it a
-`CraftingProvider` (`components/oni/crafting/CraftingSection`) holds the book of the chosen game, so every recipe
-line, slot and tree reads it, and a click on any item opens its card: its whole tree in whole crafts down to what an
-asteroid holds, what makes it, what it goes into, and the site's facts (an element's state and whether an asteroid
-holds it). The finder lists only the chosen fabricators' recipes; a card and its tree read the whole book. `?want=`
-and `?have=` start the finder.
+Each page's form (React Hook Form) holds the game, and on the recipes page the menu and the fabricator. Under it
+`CraftingSection` holds the book of the chosen game in the site's own context (`components/oni/crafting/context.ts`,
+`useOniCrafting`: the book, the opened item, the finder's search) and inside the shared `CraftingProvider` for the tree.
+
+- **An item** (`ItemPart`) is its picture, its name and, when it is not one piece, its amount (kg, kg/s, nutrition or
+  pieces); a click opens its card.
+- **A recipe table** (`RecipeRows`) has two columns, Result and Ingredients, as No Man's Sky's first recipe table did:
+  the results stacked in the first, each ingredient on a line of its own in the second. An ingredient any of several
+  items may fill lists them under "one of"; one the craft does not use up says so. No station is named and no arrow
+  drawn. Every list of recipes on the site draws it: the finder, the card, a building's converters, an element's
+  makers. A building's own materials on the buildings page are its ingredients alone (`IngredientPart`).
+- **The card** (`ItemCard`, a dialog) shows the item, the site's facts (an element's state and whether an asteroid
+  holds it), a group's members, the shared `RecipeTree` in whole crafts down to what an asteroid holds, then "Made by"
+  and "Goes into" as recipe tables of at most `CARD_ROWS` rows each, with buttons that hand the item to the finder
+  (as wanted, or at hand), and a link to the item's row when it has one.
+- **The finder** (`RecipeBook/finder.tsx`) holds `SLOTS` items at hand and one wanted item in React Hook Form and
+  lists the chosen fabricators' recipes that give the wanted item and take every item at hand, each in a slot of its
+  own; an item fills a slot of its own id or of a group it belongs to (`matches`). It shows `PAGE_ROWS` recipes and a
+  button for more. A card's buttons fill it; before any, `?want=` and `?have=` (repeated) in the address do. The
+  finder lists only the chosen fabricators' recipes; a card and its tree read the whole book.
 
 ## Pictures
 
@@ -54,4 +70,6 @@ all written by the Oxygen Not Included generator from the game's animations. `li
 
 `test/crafting.test.ts` checks the adapter on the real book: names, units, the Kiln's ceramic and its fuels, a
 building at Construction, a converter's rates, steel's tree in one whole craft down to raw, and that a tree takes no
-rate.
+rate. `test/recipe-rows.test.tsx` draws the recipe table on the server: its two column heads, no station and no
+arrow, the Mush Bar's ingredients one a line with Water and Mucin under one "one of", and the finder's slot filled by
+a group member (Copper Ore for the Electrolyzer's metal ore) but not by an item outside the group.
