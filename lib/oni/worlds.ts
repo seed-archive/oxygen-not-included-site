@@ -6,7 +6,8 @@ import data from "./worlds.json";
 // clusters, how many random traits it draws, its sunlight (lux) and cosmic
 // radiation (rads), its biomes with the counts the game allows (no maximum is
 // null), the elements of its biomes' backgrounds (those no other world has in
-// `onlyHere`), and the finds its points of interest place for sure or may.
+// `onlyHere`), the finds its points of interest place for sure or may, and
+// how few and how many geysers they place before its traits add or take any.
 export type World = {
   id: string;
   name: string;
@@ -24,6 +25,7 @@ export type World = {
   onlyHere: string[];
   guaranteed: string[];
   possible: string[];
+  geysers: number[];
 };
 
 export const WORLDS: World[] = data.worlds;

@@ -91,6 +91,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 13],
       "guaranteed": [
         "Alveo Vera",
         "Anti Entropy Thermo-Nullifier",
@@ -211,6 +212,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 13],
       "guaranteed": [
         "Alveo Vera",
         "Anti Entropy Thermo-Nullifier",
@@ -338,6 +340,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 13],
       "guaranteed": [
         "Alveo Vera",
         "Anti Entropy Thermo-Nullifier",
@@ -471,6 +474,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 13],
       "guaranteed": [
         "Alveo Vera",
         "Anti Entropy Thermo-Nullifier",
@@ -590,6 +594,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [3, 6],
       "guaranteed": [
         "Alveo Vera",
         "Anti Entropy Thermo-Nullifier",
@@ -676,6 +681,7 @@
         "Phosphorite",
         "Vacuum"
       ],
+      "geysers": [1, 4],
       "guaranteed": [
         "Geo Vent",
         "Geothermal Heat Pump",
@@ -756,6 +762,7 @@
         "Sucrose",
         "Vacuum"
       ],
+      "geysers": [1, 5],
       "guaranteed": [
         "Alveo Vera",
         "Idylla Flower",
@@ -849,6 +856,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [2, 5],
       "guaranteed": [
         "Liquid Sulfur Geyser",
         "Minor Volcano",
@@ -954,6 +962,7 @@
         "Sulfur",
         "Vacuum"
       ],
+      "geysers": [3, 15],
       "guaranteed": [
         "Cool Chlorine Gas Vent",
         "Explosives Locker",
@@ -1076,6 +1085,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [3, 15],
       "guaranteed": [
         "Cool Chlorine Gas Vent",
         "Explosives Locker",
@@ -1190,6 +1200,7 @@
         "Sulfur",
         "Vacuum"
       ],
+      "geysers": [7, 19],
       "guaranteed": [
         "Cool Chlorine Gas Vent",
         "Cool Slush Geyser",
@@ -1316,6 +1327,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [7, 19],
       "guaranteed": [
         "Cool Chlorine Gas Vent",
         "Cool Slush Geyser",
@@ -1440,6 +1452,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [3, 6],
       "guaranteed": [
         "Cool Chlorine Gas Vent",
         "Explosives Locker",
@@ -1579,6 +1592,7 @@
         "Vacuum",
         "Zinc Ore"
       ],
+      "geysers": [2, 15],
       "guaranteed": [
         "Beakon",
         "Blowter",
@@ -1609,6 +1623,7 @@
       "name": "Marinea",
       "onlyHere": [],
       "possible": [
+        "Gildgo",
         "Glo Squid",
         "Husha Cups",
         "Pokeshell",
@@ -1733,6 +1748,7 @@
         "Wolframite",
         "Zinc Ore"
       ],
+      "geysers": [2, 15],
       "guaranteed": [
         "Beakon",
         "Blowter",
@@ -1767,6 +1783,7 @@
       "name": "Marinea Asteroid",
       "onlyHere": [],
       "possible": [
+        "Gildgo",
         "Glo Squid",
         "Husha Cups",
         "Pokeshell",
@@ -1873,6 +1890,7 @@
         "Wolframite",
         "Zinc Ore"
       ],
+      "geysers": [2, 5],
       "guaranteed": [
         "Beakon",
         "Blowter",
@@ -1880,6 +1898,7 @@
         "Bulbloom",
         "Clampum",
         "Flue Coral",
+        "Gildgo",
         "Gum Palm",
         "Mussel Sprout",
         "Polluted Brine Vent",
@@ -1999,6 +2018,7 @@
         "Sulfur",
         "Vacuum"
       ],
+      "geysers": [4, 10],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Salt Slush Geyser",
@@ -2106,6 +2126,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [3, 10],
       "guaranteed": [
         "Aluminum Volcano",
         "Carbon Dioxide Geyser",
@@ -2208,6 +2229,7 @@
         "Slime",
         "Vacuum"
       ],
+      "geysers": [1, 5],
       "guaranteed": ["Tungsten Volcano"],
       "id": "expansion1::worlds/MarshyMoonlet",
       "kinds": ["SWAMP"],
@@ -2293,6 +2315,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 9],
       "guaranteed": [
         "Carbon Dioxide Geyser",
         "Supply Teleporter Input",
@@ -2395,6 +2418,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 9],
       "guaranteed": [
         "Carbon Dioxide Geyser",
         "Supply Teleporter Input",
@@ -2518,6 +2542,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 11],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Carbon Dioxide Geyser",
@@ -2623,6 +2648,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 9],
       "guaranteed": [
         "Carbon Dioxide Geyser",
         "Supply Teleporter Input",
@@ -2735,6 +2761,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 10],
       "guaranteed": [
         "Carbon Dioxide Geyser",
         "Supply Teleporter Input",
@@ -2863,6 +2890,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 10],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Supply Teleporter Input",
@@ -2973,6 +3001,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [3, 9],
       "guaranteed": [
         "Aluminum Volcano",
         "Carbon Dioxide Geyser",
@@ -3053,6 +3082,7 @@
         "Sandstone",
         "Vacuum"
       ],
+      "geysers": [0, 5],
       "guaranteed": ["Oil Reservoir"],
       "id": "expansion1::worlds/MiniBadlands",
       "kinds": ["TERRA"],
@@ -3132,6 +3162,7 @@
         "Sandstone",
         "Vacuum"
       ],
+      "geysers": [0, 5],
       "guaranteed": [
         "Oil Reservoir",
         "Supply Teleporter Input",
@@ -3220,6 +3251,7 @@
         "Sandstone",
         "Vacuum"
       ],
+      "geysers": [0, 5],
       "guaranteed": [
         "Oil Reservoir",
         "Supply Teleporter Input",
@@ -3307,6 +3339,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 4],
       "guaranteed": ["Anti Entropy Thermo-Nullifier", "Liquid Sulfur Geyser"],
       "id": "expansion1::worlds/MiniFlipped",
       "kinds": ["FLIPPED"],
@@ -3384,6 +3417,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 4],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Liquid Sulfur Geyser",
@@ -3468,6 +3502,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 4],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Liquid Sulfur Geyser",
@@ -3553,6 +3588,7 @@
         "Snow",
         "Vacuum"
       ],
+      "geysers": [2, 5],
       "guaranteed": [
         "Chlorine Gas Vent",
         "Cool Slush Geyser",
@@ -3631,6 +3667,7 @@
         "Snow",
         "Vacuum"
       ],
+      "geysers": [2, 5],
       "guaranteed": [
         "Chlorine Gas Vent",
         "Cool Slush Geyser",
@@ -3713,6 +3750,7 @@
         "Snow",
         "Vacuum"
       ],
+      "geysers": [2, 5],
       "guaranteed": [
         "Chlorine Gas Vent",
         "Cool Slush Geyser",
@@ -3801,6 +3839,7 @@
         "Slime",
         "Vacuum"
       ],
+      "geysers": [3, 8],
       "guaranteed": [
         "Cobalt Volcano",
         "Dusk Cap",
@@ -3886,6 +3925,7 @@
         "Slime",
         "Vacuum"
       ],
+      "geysers": [3, 8],
       "guaranteed": [
         "Cobalt Volcano",
         "Dusk Cap",
@@ -3982,6 +4022,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 6],
       "guaranteed": [
         "Mealwood Seed",
         "Salt Water Geyser",
@@ -4068,6 +4109,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 6],
       "guaranteed": [
         "Mealwood Seed",
         "Salt Water Geyser",
@@ -4158,6 +4200,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 6],
       "guaranteed": [
         "Mealwood Seed",
         "Salt Water Geyser",
@@ -4235,6 +4278,7 @@
         "Rust",
         "Vacuum"
       ],
+      "geysers": [0, 2],
       "guaranteed": ["Neural Vacillator"],
       "id": "expansion1::worlds/MiniRegolithMoonlet",
       "kinds": ["REGOLITH"],
@@ -4301,6 +4345,7 @@
         "Solid Chlorine",
         "Vacuum"
       ],
+      "geysers": [1, 1],
       "guaranteed": ["Chlorine Gas Vent"],
       "id": "expansion1::worlds/MooMoonlet",
       "kinds": ["MOO"],
@@ -4364,6 +4409,7 @@
       "cosmicRadiation": 375.0,
       "description": "A small location with an abundance of solid Niobium.\n\nSuperconductive Asteroids offer rich veins of Niobium to Duplicants that can withstand its molten rivers of magma.",
       "elements": ["Magma", "Neutronium", "Niobium", "Obsidian", "Vacuum"],
+      "geysers": [1, 1],
       "guaranteed": ["Locker", "Niobium Volcano"],
       "id": "expansion1::worlds/NiobiumMoonlet",
       "kinds": ["MAGMA"],
@@ -4440,6 +4486,7 @@
         "Sedimentary Rock",
         "Vacuum"
       ],
+      "geysers": [1, 4],
       "guaranteed": [
         "Liquid Sulfur Geyser",
         "Oil Reservoir",
@@ -4510,6 +4557,7 @@
         "Rust",
         "Vacuum"
       ],
+      "geysers": [0, 2],
       "guaranteed": ["Neural Vacillator"],
       "id": "expansion1::worlds/RegolithMoonlet",
       "kinds": ["REGOLITH"],
@@ -4607,6 +4655,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [15, 15],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Slush Geyser",
@@ -4721,6 +4770,7 @@
         "Sulfur",
         "Vacuum"
       ],
+      "geysers": [4, 10],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Salt Slush Geyser",
@@ -4826,6 +4876,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [3, 9],
       "guaranteed": ["Carbon Dioxide Geyser", "Cobalt Volcano", "Gold Volcano"],
       "id": "expansion1::worlds/SwampyLandingSite",
       "kinds": ["SWAMP", "RADIOACTIVE"],
@@ -4926,6 +4977,7 @@
         "Sulfur",
         "Vacuum"
       ],
+      "geysers": [4, 10],
       "guaranteed": [
         "Cool Salt Slush Geyser",
         "Cool Slush Geyser",
@@ -5016,6 +5068,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [2, 4],
       "guaranteed": ["Iron Volcano", "Temporal Tear Opener", "Vending Machine"],
       "id": "expansion1::worlds/TundraMoonlet",
       "kinds": ["TUNDRA"],
@@ -5128,6 +5181,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 15],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -5257,6 +5311,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 17],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -5378,6 +5433,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 14],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -5506,6 +5562,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [5, 17],
       "guaranteed": [
         "Cool Steam Vent",
         "Dusk Cap",
@@ -5631,6 +5688,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 17],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -5762,6 +5820,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 17],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -5892,6 +5951,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [5, 17],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Steam Vent",
@@ -6027,6 +6087,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 22],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -6160,6 +6221,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [6, 30],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Salt Slush Geyser",
@@ -6305,6 +6367,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 17],
       "guaranteed": [
         "Supply Teleporter Input",
         "Supply Teleporter Output",
@@ -6402,6 +6465,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 4],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Liquid Sulfur Geyser",
@@ -6491,6 +6555,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [1, 4],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Liquid Sulfur Geyser",
@@ -6578,6 +6643,7 @@
         "Vacuum",
         "Water"
       ],
+      "geysers": [0, 2],
       "guaranteed": ["Locker"],
       "id": "expansion1::worlds/WaterMoonlet",
       "kinds": ["WATER"],
@@ -6674,6 +6740,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 14],
       "guaranteed": [],
       "id": "worlds/Badlands",
       "kinds": [],
@@ -6775,6 +6842,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 15],
       "guaranteed": [],
       "id": "worlds/ForestDefault",
       "kinds": [],
@@ -6881,6 +6949,7 @@
         "Sulfur",
         "Vacuum"
       ],
+      "geysers": [0, 17],
       "guaranteed": [],
       "id": "worlds/ForestHot",
       "kinds": [],
@@ -6986,6 +7055,7 @@
         "Slime",
         "Vacuum"
       ],
+      "geysers": [0, 17],
       "guaranteed": [],
       "id": "worlds/ForestLush",
       "kinds": [],
@@ -7092,6 +7162,7 @@
         "Slime",
         "Vacuum"
       ],
+      "geysers": [0, 17],
       "guaranteed": [],
       "id": "worlds/Oasis",
       "kinds": [],
@@ -7201,6 +7272,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 17],
       "guaranteed": [],
       "id": "worlds/Oceania",
       "kinds": [],
@@ -7312,6 +7384,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [5, 17],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Steam Vent",
@@ -7433,6 +7506,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 22],
       "guaranteed": [],
       "id": "worlds/SandstoneFrozen",
       "kinds": [],
@@ -7545,6 +7619,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [15, 15],
       "guaranteed": [
         "Anti Entropy Thermo-Nullifier",
         "Cool Slush Geyser",
@@ -7666,6 +7741,7 @@
         "Vacuum",
         "Wolframite"
       ],
+      "geysers": [0, 17],
       "guaranteed": [],
       "id": "worlds/Volcanic",
       "kinds": ["MAGMA"],

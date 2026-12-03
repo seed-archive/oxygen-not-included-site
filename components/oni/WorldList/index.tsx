@@ -39,6 +39,12 @@ export const WorldList: FC<IWorldListProps> = ({ lang }) => {
     ["onlyHere", list(w.onlyHere)],
     ["guaranteed", list(w.guaranteed)],
     ["possible", list(w.possible)],
+    [
+      "geysers",
+      w.geysers[0] === w.geysers[1]
+        ? n(w.geysers[0])
+        : t("range", { from: n(w.geysers[0]), to: n(w.geysers[1]) }),
+    ],
   ];
   return (
     <>
