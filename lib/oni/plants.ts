@@ -34,18 +34,27 @@ export type Plant = {
   lux: number | null;
   // What it takes from the air (null: any gas) and gives off; a Wheezewort
   // cools the gas it takes in, kg a cycle, by `coolsBy` °C.
+  // A converting plant (the Oxyfern) also takes in and gives off so many kg a
+  // cycle wild and replanted.
   air: {
     takes: string | null;
     gives: string[];
     coolsBy: number | null;
     kgPerCycle: number | null;
+    wild: Exchange | null;
+    replanted: Exchange | null;
   } | null;
   maxRadiation: number | null;
   minRadiation: number | null;
   mutable: boolean;
+  // The critters a carnivorous plant (the Lura Plant) catches.
+  prey: string[];
   worlds: string[];
   biomes: string[];
 };
+
+// The kg a plant takes in and gives off a cycle.
+export type Exchange = { takes: number; gives: number };
 
 export const PLANTS = (data.plants as Plant[]).sort((a, b) =>
   a.name.localeCompare(b.name),

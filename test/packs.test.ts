@@ -119,11 +119,22 @@ describe("the packs' guides", () => {
       [
         "900 the game calls it deadly",
         "Hardest the deadly mark comes at 297 rads",
+        // ToiletWorkableUse and PeeChore: up to 100 rads a visit; Clinic: a
+        // deadly Duplicant down to 600; RADIATION_EATER_RECOVERY 0.25 a second.
+        "flushes up to 100 of them",
+        "drops back to 600",
+        "sheds 150 rads a cycle",
       ],
     ],
     [
       "frosty-planet-pack",
       ["from -38.85 to 356.75 °C", "13.6 times as well as water"],
+    ],
+    // SwimMonitor: 1/15 stamina a second in liquid (40 a cycle), Divemaster
+    // +3 Athletics; Basic Swimming +100 breath.
+    [
+      "aquatic-planet-pack",
+      ["costs 40% stamina", "adds 100 to their breath", "adds 3 Athletics"],
     ],
   ])("writes %s's game numbers into its text", async (slug, phrases) => {
     const page = await readPage("guides", slug, "en");

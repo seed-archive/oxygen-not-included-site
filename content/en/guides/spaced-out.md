@@ -12,6 +12,8 @@ The expansion also brings its own rules: rockets built from modules, radiation a
 
 Radiation is something your Duplicants collect. Every rad they soak up adds to a running total, and the total decides how sick they are: at {{radMinor}} rads the sickness is minor, at {{radMajor}} major, at {{radExtreme}} extreme, and at {{radDeadly}} the game calls it deadly. The Radiation setting moves every one of those marks: on Hardest the deadly mark comes at {{radDeadlyHardest}} rads, on Easier at {{radDeadlyEasier}}. So keep your Duplicants' paths away from what glows: every cycle spent near it brings the next mark closer.
 
+The rads do not fade by themselves. Each trip to the toilet flushes up to {{radFlush}} of them, so a Duplicant who works near radiation should pass a toilet often; a Duplicant past the deadly mark who reaches a Triage Cot drops back to {{radTriage}}. Both scale with the Radiation setting, as the marks do. A Duplicant with the Radiation Eater trait sheds {{radEater}} rads a cycle on their own.
+
 The same radiation is a resource. A Radbolt Generator catches it and turns it into radbolts, and the Radbolt Engine in the table below flies on them.
 
 ## Rockets

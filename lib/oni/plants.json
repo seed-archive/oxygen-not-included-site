@@ -43,6 +43,7 @@
       "mutable": true,
       "name": "Thimble Reed",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Thimble Reed Seed",
       "worlds": [
         "Aridio",
@@ -110,6 +111,7 @@
       "mutable": true,
       "name": "Mealwood",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Mealwood Seed",
       "worlds": [
         "Arboria",
@@ -198,6 +200,7 @@
       "mutable": true,
       "name": "Nosh Sprout",
       "pressure": 0.025,
+      "prey": [],
       "seed": "Nosh Bean",
       "worlds": [
         "Arboria",
@@ -224,7 +227,9 @@
         "coolsBy": null,
         "gives": [],
         "kgPerCycle": null,
-        "takes": "Carbon Dioxide"
+        "replanted": null,
+        "takes": "Carbon Dioxide",
+        "wild": null
       },
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Ice Cave Biome"],
@@ -261,6 +266,7 @@
       "mutable": true,
       "name": "Alveo Vera",
       "pressure": 0,
+      "prey": [],
       "seed": "Alveo Vera Seed",
       "worlds": [
         "Blasted Ceres",
@@ -300,6 +306,7 @@
       "mutable": false,
       "name": "Buddy Bud",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Buddy Bud Seed",
       "worlds": [
         "Aridio",
@@ -358,6 +365,7 @@
       "mutable": false,
       "name": "Bulbloom",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Bulbloom Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -403,6 +411,7 @@
       "mutable": false,
       "name": "Mimika Bud",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Mimillet",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -429,6 +438,7 @@
       "mutable": false,
       "name": "Jumping Joya",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Joya Seed",
       "worlds": [
         "Arboria",
@@ -500,6 +510,7 @@
       "mutable": true,
       "name": "Plume Squash Plant",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Plume Squash Seed",
       "worlds": [
         "Blasted Ceres",
@@ -552,6 +563,7 @@
       "mutable": true,
       "name": "Clampum",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Clampum Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -560,7 +572,9 @@
         "coolsBy": 5.0,
         "gives": [],
         "kgPerCycle": 600.0,
-        "takes": null
+        "replanted": null,
+        "takes": null,
+        "wild": null
       },
       "atmospheres": [],
       "biomes": [
@@ -594,6 +608,7 @@
       "mutable": false,
       "name": "Wheezewort",
       "pressure": null,
+      "prey": [],
       "seed": "Wort Seed",
       "worlds": [
         "Arboria",
@@ -679,6 +694,7 @@
       "mutable": true,
       "name": "Sleet Wheat",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Sleet Wheat Grain",
       "worlds": [
         "Arboria",
@@ -747,6 +763,7 @@
       "mutable": false,
       "name": "Saturn Critter Trap",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Saturn Critter Trap Seed",
       "worlds": [
         "Blasted Ceres",
@@ -791,6 +808,7 @@
       "mutable": false,
       "name": "Bliss Burst",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Bliss Burst Seed",
       "worlds": [
         "Aridio Asteroid",
@@ -847,6 +865,7 @@
       "mutable": true,
       "name": "Dew Dripper",
       "pressure": 0.25,
+      "prey": [],
       "seed": "Dew Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -887,6 +906,7 @@
       "mutable": true,
       "name": "Gum Palm",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Gum Palm Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -895,7 +915,9 @@
         "coolsBy": null,
         "gives": [],
         "kgPerCycle": null,
-        "takes": "Chlorine Gas"
+        "replanted": null,
+        "takes": "Chlorine Gas",
+        "wild": null
       },
       "atmospheres": ["Chlorine Gas"],
       "biomes": ["Feather Biome"],
@@ -927,6 +949,7 @@
       "mutable": true,
       "name": "Megafrond",
       "pressure": 0.5,
+      "prey": [],
       "seed": "Megafrond Spore",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -953,6 +976,7 @@
       "mutable": false,
       "name": "Sporechid",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Sporechid Seed",
       "worlds": [
         "Arboria",
@@ -1016,6 +1040,7 @@
       "mutable": false,
       "name": "Petta Pouf",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Petta Pouf Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -1024,7 +1049,9 @@
         "coolsBy": null,
         "gives": [],
         "kgPerCycle": null,
-        "takes": "Oxygen"
+        "replanted": null,
+        "takes": "Oxygen",
+        "wild": null
       },
       "atmospheres": ["Oxygen"],
       "biomes": [],
@@ -1066,6 +1093,7 @@
       "mutable": true,
       "name": "Hydrocactus",
       "pressure": 0.025,
+      "prey": [],
       "seed": "Hydrocactus Seed",
       "worlds": []
     },
@@ -1101,6 +1129,24 @@
       "mutable": true,
       "name": "Lura Plant",
       "pressure": 0.15,
+      "prey": [
+        "Abyss Bug",
+        "Azure Bug",
+        "Beeta",
+        "Coral Bug",
+        "Dense Puft",
+        "Gassy Moo",
+        "Gnit",
+        "Husky Moo",
+        "Mimika",
+        "Puft",
+        "Puft Prince",
+        "Radiant Bug",
+        "Royal Bug",
+        "Shine Bug",
+        "Squeaky Puft",
+        "Sun Bug"
+      ],
       "seed": "Lura Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -1146,6 +1192,7 @@
       "mutable": true,
       "name": "Arbor Tree",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Arbor Acorn",
       "worlds": [
         "Arboria",
@@ -1200,6 +1247,7 @@
       "mutable": false,
       "name": "Ring Rosebush",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Rosebush Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -1240,6 +1288,7 @@
       "mutable": true,
       "name": "Sweatcorn Stalk",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Sweatcorn Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -1285,6 +1334,7 @@
       "mutable": true,
       "name": "Gas Grass",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Gas Grass Seed",
       "worlds": ["Moo Asteroid"]
     },
@@ -1325,6 +1375,7 @@
       "mutable": true,
       "name": "Pikeapple Bush",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Pikeapple Bush Seed",
       "worlds": [
         "Blasted Ceres",
@@ -1363,6 +1414,7 @@
       "mutable": false,
       "name": "Idylla Flower",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Idylla Seed",
       "worlds": [
         "Blasted Ceres",
@@ -1418,6 +1470,7 @@
       "mutable": true,
       "name": "Seakomb",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Seakomb Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -1450,6 +1503,7 @@
       "mutable": false,
       "name": "Mirth Leaf",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Mirth Leaf Seed",
       "worlds": [
         "Arboria",
@@ -1531,6 +1585,7 @@
       "mutable": true,
       "name": "Dusk Cap",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Fungal Spore",
       "worlds": [
         "Aridio",
@@ -1597,6 +1652,7 @@
       "mutable": false,
       "name": "Flue Coral",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Flue Coral Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -1605,7 +1661,15 @@
         "coolsBy": null,
         "gives": ["Oxygen"],
         "kgPerCycle": null,
-        "takes": "Carbon Dioxide"
+        "replanted": {
+          "gives": 18.75,
+          "takes": 0.375
+        },
+        "takes": "Carbon Dioxide",
+        "wild": {
+          "gives": 4.6875,
+          "takes": 0.09375
+        }
       },
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Barren Biome", "Forest Biome"],
@@ -1638,6 +1702,7 @@
       "mutable": false,
       "name": "Oxyfern",
       "pressure": 0.025,
+      "prey": [],
       "seed": "Oxyfern Seed",
       "worlds": [
         "Arboria",
@@ -1709,6 +1774,7 @@
       "mutable": true,
       "name": "Starnacle",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Starnacle Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -1749,6 +1815,7 @@
       "mutable": true,
       "name": "Bristle Blossom",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Blossom Seed",
       "worlds": [
         "Flipped Asteroid",
@@ -1796,6 +1863,7 @@
       "mutable": false,
       "name": "Bluff Briar",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Briar Seed",
       "worlds": [
         "Flipped Asteroid",
@@ -1825,7 +1893,9 @@
         "coolsBy": null,
         "gives": [],
         "kgPerCycle": null,
-        "takes": "Chlorine Gas"
+        "replanted": null,
+        "takes": "Chlorine Gas",
+        "wild": null
       },
       "atmospheres": ["Chlorine Gas"],
       "biomes": ["Rust Biome"],
@@ -1862,6 +1932,7 @@
       "mutable": true,
       "name": "Dasha Saltvine",
       "pressure": 0.025,
+      "prey": [],
       "seed": "Dasha Saltvine Seed",
       "worlds": [
         "Arboria",
@@ -1926,6 +1997,7 @@
       "mutable": true,
       "name": "Sodicane",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Sodicane Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -1966,6 +2038,7 @@
       "mutable": true,
       "name": "Waterweed",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Waterweed Seed",
       "worlds": [
         "Arboria",
@@ -2052,6 +2125,7 @@
       "mutable": false,
       "name": "Tower Kelp",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Tower Kelp Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -2098,6 +2172,7 @@
       "mutable": true,
       "name": "Bonbon Tree",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Bonbon Tree Seed",
       "worlds": [
         "Blasted Ceres",
@@ -2149,6 +2224,7 @@
       "mutable": true,
       "name": "Pincha Pepperplant",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Pincha Pepper Seed",
       "worlds": [
         "Arboria",
@@ -2228,6 +2304,7 @@
       "mutable": true,
       "name": "Grubfruit Plant",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Grubfruit Seed",
       "worlds": []
     },
@@ -2268,6 +2345,7 @@
       "mutable": true,
       "name": "Bog Bucket",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Bog Bucket Seed",
       "worlds": [
         "Arboria Asteroid",
@@ -2316,6 +2394,7 @@
       "mutable": true,
       "name": "Balm Lily",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Balm Lily Seed",
       "worlds": [
         "Arboria",
@@ -2369,6 +2448,7 @@
       "mutable": false,
       "name": "Tranquil Toes",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Tranquil Toe Seed",
       "worlds": [
         "Blasted Ceres",
@@ -2443,6 +2523,7 @@
       "mutable": true,
       "name": "Tublia",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Tublia Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -2489,6 +2570,7 @@
       "mutable": true,
       "name": "Pinpoket",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Pinpoket Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -2529,6 +2611,7 @@
       "mutable": false,
       "name": "Ovagro Node",
       "pressure": -3.4028235e38,
+      "prey": [],
       "seed": "Ovagro Node Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
@@ -2555,6 +2638,7 @@
       "mutable": false,
       "name": "Husha Cups",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Husha Cups Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
@@ -2581,6 +2665,7 @@
       "mutable": false,
       "name": "Mellow Mallow",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Mallow Seed",
       "worlds": [
         "Arboria Asteroid",
@@ -2634,6 +2719,7 @@
       "mutable": true,
       "name": "Spindly Grubfruit Plant",
       "pressure": 0.15,
+      "prey": [],
       "seed": "Grubfruit Seed",
       "worlds": [
         "Aridio Asteroid",
