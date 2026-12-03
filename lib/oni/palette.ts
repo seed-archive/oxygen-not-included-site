@@ -170,14 +170,18 @@ function fluidTextures() {
 // Everything a world starts with in its game picture, on one sheet the
 // Oxygen Not Included generator writes from the game's animations: a box a
 // kind, six numbers (sheet x, y, width, height and the origin's pixel inside
-// it), in the order of the generator's kinds. A kind with no picture is six
-// zeros, which the viewer skips. The pictures' places come from the
-// generator for each asteroid.
+// it), in the order of the generator's kinds, then the boxes of the tiles'
+// and ladders' variants (one for each set of neighbours, which the generator
+// picks). A box with no picture is six zeros, which the viewer skips. The
+// pictures' places come from the generator for each asteroid.
 export function mapSprites() {
   return {
     url: `${BASE_PATH}/textures/sprites.png`,
     cellPixels: sprites.cellPixels,
     boxes: sprites.boxes.flatMap((b) => b ?? [0, 0, 0, 0, 0, 0]),
+    // Each box's layer: 0 a back wall (behind the liquids and gases), 1 a
+    // building, 2 a tile (over the ground).
+    layers: Uint8Array.from(sprites.layers),
   };
 }
 

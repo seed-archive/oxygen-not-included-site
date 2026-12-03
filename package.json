@@ -9,7 +9,7 @@
     "@mui/icons-material": "9.5.0",
     "@mui/material": "9.5.0",
     "@mui/material-nextjs": "9.5.0",
-    "@seed-archive/map": "1.17.0",
+    "@seed-archive/map": "1.18.0",
     "@seed-archive/ui": "2.13.0",
     "@sentry/core": "11.9.0",
     "@sentry/nextjs": "11.9.0",
