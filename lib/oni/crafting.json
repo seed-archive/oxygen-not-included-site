@@ -7440,6 +7440,10 @@
       "Mechanized Airlock",
       "STRINGS.BUILDINGS.PREFABS.PRESSUREDOOR.NAME"
     ],
+    "PrickleFlowerSeed": [
+      "Blossom Seed",
+      "STRINGS.CREATURES.SPECIES.SEEDS.PRICKLEFLOWER.NAME"
+    ],
     "PrickleFruit": ["Bristle Berry", "STRINGS.ITEMS.FOOD.PRICKLEFRUIT.NAME"],
     "Quiche": ["Mushroom Quiche", "STRINGS.ITEMS.FOOD.QUICHE.NAME"],
     "RadiationLight": [

@@ -38,6 +38,12 @@ describe("the plants table", () => {
     expect(arbor[0].crop?.products[0].item).toEqual("Wood");
   });
 
+  it("names a plant's seed as the game does", () => {
+    // BasicFabricMaterialPlantConfig registers its seed inside its own
+    // prefab: "Thimble Reed Seed", never its id.
+    expect(plant("Thimble Reed").seed).toEqual("Thimble Reed Seed");
+  });
+
   it("gives the Ovagro Node the fig its vines bear", () => {
     // VineBranch grows from the Node's seed and bears one Ovagro Fig every
     // 1800 s, three cycles (the game's VineBranchConfig).

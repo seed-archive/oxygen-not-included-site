@@ -37,7 +37,7 @@
       "light": null,
       "name": "Thimble Reed",
       "pressure": -3.4028235e38,
-      "seed": "BasicFabricMaterialPlantSeed",
+      "seed": "Thimble Reed Seed",
       "worlds": [
         "Aridio",
         "Aridio Asteroid",
@@ -230,7 +230,7 @@
       "light": null,
       "name": "Alveo Vera",
       "pressure": 0,
-      "seed": "BlueGrassSeed",
+      "seed": "Alveo Vera Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres",
@@ -264,7 +264,7 @@
       "light": null,
       "name": "Buddy Bud",
       "pressure": 0.15,
-      "seed": "BulbPlantSeed",
+      "seed": "Buddy Bud Seed",
       "worlds": [
         "Aridio",
         "Aridio Asteroid",
@@ -317,7 +317,7 @@
       "light": null,
       "name": "Bulbloom",
       "pressure": -3.4028235e38,
-      "seed": "BulbloomSeed",
+      "seed": "Bulbloom Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -377,7 +377,7 @@
       "light": null,
       "name": "Jumping Joya",
       "pressure": -3.4028235e38,
-      "seed": "CactusPlantSeed",
+      "seed": "Joya Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -442,7 +442,7 @@
       "light": null,
       "name": "Plume Squash Plant",
       "pressure": 0.15,
-      "seed": "CarrotPlantSeed",
+      "seed": "Plume Squash Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres",
@@ -488,7 +488,7 @@
       "light": null,
       "name": "Clampum",
       "pressure": -3.4028235e38,
-      "seed": "ClamSeed",
+      "seed": "Clampum Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -520,7 +520,7 @@
       "light": null,
       "name": "Wheezewort",
       "pressure": null,
-      "seed": "ColdBreatherSeed",
+      "seed": "Wort Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -661,7 +661,7 @@
       "light": null,
       "name": "Saturn Critter Trap",
       "pressure": -3.4028235e38,
-      "seed": "CritterTrapPlantSeed",
+      "seed": "Saturn Critter Trap Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres Asteroid",
@@ -700,7 +700,7 @@
       "light": null,
       "name": "Bliss Burst",
       "pressure": 0.15,
-      "seed": "CylindricaSeed",
+      "seed": "Bliss Burst Seed",
       "worlds": [
         "Aridio Asteroid",
         "Ceres Minor",
@@ -750,7 +750,7 @@
       "light": null,
       "name": "Dew Dripper",
       "pressure": 0.25,
-      "seed": "DewDripperPlantSeed",
+      "seed": "Dew Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -784,7 +784,7 @@
       "light": null,
       "name": "Gum Palm",
       "pressure": 0.15,
-      "seed": "DewPalmSeed",
+      "seed": "Gum Palm Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -813,7 +813,7 @@
       "light": null,
       "name": "Megafrond",
       "pressure": 0.5,
-      "seed": "DinofernSeed",
+      "seed": "Megafrond Spore",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -834,7 +834,7 @@
       "light": null,
       "name": "Sporechid",
       "pressure": 0.15,
-      "seed": "EvilFlowerSeed",
+      "seed": "Sporechid Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -892,7 +892,7 @@
       "light": null,
       "name": "Petta Pouf",
       "pressure": -3.4028235e38,
-      "seed": "FilamentPlantSeed",
+      "seed": "Petta Pouf Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -931,7 +931,7 @@
       "light": null,
       "name": "Hydrocactus",
       "pressure": 0.025,
-      "seed": "FilterPlantSeed",
+      "seed": "Hydrocactus Seed",
       "worlds": []
     },
     {
@@ -960,7 +960,7 @@
       "light": null,
       "name": "Lura Plant",
       "pressure": 0.15,
-      "seed": "FlyTrapPlantSeed",
+      "seed": "Lura Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -999,7 +999,7 @@
       "light": null,
       "name": "Arbor Tree",
       "pressure": 0.15,
-      "seed": "ForestTreeSeed",
+      "seed": "Arbor Acorn",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -1047,7 +1047,7 @@
       "light": null,
       "name": "Ring Rosebush",
       "pressure": -3.4028235e38,
-      "seed": "GardenDecorPlantSeed",
+      "seed": "Rosebush Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -1081,7 +1081,7 @@
       "light": null,
       "name": "Sweatcorn Stalk",
       "pressure": 0.15,
-      "seed": "GardenFoodPlantSeed",
+      "seed": "Sweatcorn Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -1120,7 +1120,7 @@
       "light": "light",
       "name": "Gas Grass",
       "pressure": -3.4028235e38,
-      "seed": "GasGrassSeed",
+      "seed": "Gas Grass Seed",
       "worlds": ["Moo Asteroid"]
     },
     {
@@ -1154,7 +1154,7 @@
       "light": null,
       "name": "Pikeapple Bush",
       "pressure": 0.15,
-      "seed": "HardSkinBerryPlantSeed",
+      "seed": "Pikeapple Bush Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres",
@@ -1187,7 +1187,7 @@
       "light": null,
       "name": "Idylla Flower",
       "pressure": 0.15,
-      "seed": "IceFlowerSeed",
+      "seed": "Idylla Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres",
@@ -1236,7 +1236,7 @@
       "light": null,
       "name": "Seakomb",
       "pressure": -3.4028235e38,
-      "seed": "KelpPlantSeed",
+      "seed": "Seakomb Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -1263,7 +1263,7 @@
       "light": null,
       "name": "Mirth Leaf",
       "pressure": 0.15,
-      "seed": "LeafyPlantSeed",
+      "seed": "Mirth Leaf Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -1397,7 +1397,7 @@
       "light": null,
       "name": "Flue Coral",
       "pressure": -3.4028235e38,
-      "seed": "OxyCoralSeed",
+      "seed": "Flue Coral Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -1428,7 +1428,7 @@
       "light": null,
       "name": "Oxyfern",
       "pressure": 0.025,
-      "seed": "OxyfernSeed",
+      "seed": "Oxyfern Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -1493,7 +1493,7 @@
       "light": null,
       "name": "Starnacle",
       "pressure": -3.4028235e38,
-      "seed": "PlanktonCoralSeed",
+      "seed": "Starnacle Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -1569,7 +1569,7 @@
       "light": null,
       "name": "Bluff Briar",
       "pressure": 0.15,
-      "seed": "PrickleGrassSeed",
+      "seed": "Briar Seed",
       "worlds": [
         "Flipped Asteroid",
         "Oasisse",
@@ -1624,7 +1624,7 @@
       "light": null,
       "name": "Dasha Saltvine",
       "pressure": 0.025,
-      "seed": "SaltPlantSeed",
+      "seed": "Dasha Saltvine Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -1682,7 +1682,7 @@
       "light": null,
       "name": "Sodicane",
       "pressure": 0.15,
-      "seed": "SaltySticksPlantSeed",
+      "seed": "Sodicane Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -1790,7 +1790,7 @@
       "light": null,
       "name": "Tower Kelp",
       "pressure": -3.4028235e38,
-      "seed": "SeaTreeSeed",
+      "seed": "Tower Kelp Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -1830,7 +1830,7 @@
       "light": null,
       "name": "Bonbon Tree",
       "pressure": -3.4028235e38,
-      "seed": "SpaceTreeSeed",
+      "seed": "Bonbon Tree Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres",
@@ -1875,7 +1875,7 @@
       "light": null,
       "name": "Pincha Pepperplant",
       "pressure": 0.15,
-      "seed": "SpiceVineSeed",
+      "seed": "Pincha Pepper Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -1946,7 +1946,7 @@
       "light": null,
       "name": "Grubfruit Plant",
       "pressure": 0.15,
-      "seed": "WormPlantSeed",
+      "seed": "Grubfruit Seed",
       "worlds": []
     },
     {
@@ -1980,7 +1980,7 @@
       "light": "dark",
       "name": "Bog Bucket",
       "pressure": 0.15,
-      "seed": "SwampHarvestPlantSeed",
+      "seed": "Bog Bucket Seed",
       "worlds": [
         "Arboria Asteroid",
         "Irradiated Swampy Asteroid",
@@ -2022,7 +2022,7 @@
       "light": null,
       "name": "Balm Lily",
       "pressure": 0.15,
-      "seed": "SwampLilySeed",
+      "seed": "Balm Lily Seed",
       "worlds": [
         "Arboria",
         "Arboria Asteroid",
@@ -2070,7 +2070,7 @@
       "light": null,
       "name": "Tranquil Toes",
       "pressure": 0.15,
-      "seed": "ToePlantSeed",
+      "seed": "Tranquil Toe Seed",
       "worlds": [
         "Blasted Ceres",
         "Ceres Asteroid",
@@ -2138,7 +2138,7 @@
       "light": null,
       "name": "Tublia",
       "pressure": -3.4028235e38,
-      "seed": "TubeWormSeed",
+      "seed": "Tublia Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -2178,7 +2178,7 @@
       "light": null,
       "name": "Pinpoket",
       "pressure": -3.4028235e38,
-      "seed": "UrchinPlantSeed",
+      "seed": "Pinpoket Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -2212,7 +2212,7 @@
       "light": null,
       "name": "Ovagro Node",
       "pressure": -3.4028235e38,
-      "seed": "VineMotherSeed",
+      "seed": "Ovagro Node Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
@@ -2233,7 +2233,7 @@
       "light": null,
       "name": "Husha Cups",
       "pressure": 0.15,
-      "seed": "WaterCupsSeed",
+      "seed": "Husha Cups Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
@@ -2254,7 +2254,7 @@
       "light": null,
       "name": "Mellow Mallow",
       "pressure": 0.15,
-      "seed": "WineCupsSeed",
+      "seed": "Mallow Seed",
       "worlds": [
         "Arboria Asteroid",
         "Irradiated Swampy Asteroid",
@@ -2301,7 +2301,7 @@
       "light": null,
       "name": "Spindly Grubfruit Plant",
       "pressure": 0.15,
-      "seed": "WormPlantSeed",
+      "seed": "Grubfruit Seed",
       "worlds": [
         "Aridio Asteroid",
         "Ceres Minor",
