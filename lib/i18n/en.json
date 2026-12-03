@@ -30,6 +30,7 @@
     "asteroids": "Asteroids",
     "meteorShowers": "Meteor showers",
     "spacedOut": "Spaced Out!",
+    "worldMixing": "World mixing",
     "frostyPlanetPack": "The Frosty Planet Pack",
     "bionicBoosterPack": "The Bionic Booster Pack",
     "prehistoricPlanetPack": "The Prehistoric Planet Pack",
@@ -180,7 +181,19 @@
       "frostyPlanetPack": "<link>The Frosty Planet Pack</link>: the frozen worlds, biomes, critters and buildings it adds to the base game.",
       "bionicBoosterPack": "<link>The Bionic Booster Pack</link>: the power banks, bionic Duplicants and remote work it adds to the base game.",
       "prehistoricPlanetPack": "<link>The Prehistoric Planet Pack</link>: the prehistoric worlds, biomes, critters and buildings it adds to the base game.",
-      "aquaticPlanetPack": "<link>The Aquatic Planet Pack</link>: the ocean worlds, biomes, critters and buildings it adds to the base game."
+      "aquaticPlanetPack": "<link>The Aquatic Planet Pack</link>: the ocean worlds, biomes, critters and buildings it adds to the base game.",
+      "worldMixing": "<link>World mixing</link>: which asteroid of each cluster a pack's asteroid can replace, and how many biome slots each one has."
+    },
+    "mixing": {
+      "baseHeading": "Base game clusters",
+      "spacedOutHeading": "Spaced Out! clusters",
+      "asteroid": "Asteroid",
+      "replacedBy": "Can be replaced by",
+      "biomeSlots": "Biome slots",
+      "startWorld": "{name} (start)",
+      "none": "—",
+      "biomesFit": "Pack biomes its slots take: {biomes}.",
+      "noBiomes": "Its slots take no pack biome."
     },
     "meteors": {
       "showersHeading": "What falls on each asteroid",

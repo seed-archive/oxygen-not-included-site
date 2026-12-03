@@ -104,6 +104,11 @@ export const MENU: MenuItem[] = [
         line: "pages.guides.spacedOut",
       },
       {
+        href: "/guides/world-mixing",
+        id: "archive.worldMixing",
+        line: "pages.guides.worldMixing",
+      },
+      {
         href: "/guides/frosty-planet-pack",
         id: "archive.frostyPlanetPack",
         line: "pages.guides.frostyPlanetPack",
