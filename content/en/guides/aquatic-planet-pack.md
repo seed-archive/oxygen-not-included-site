@@ -6,6 +6,10 @@
 
 Marinea is flooded, and one member of an earlier party is still alive on it: Minnow. She joins your colony once you prove it is worth joining, with three deliveries: Pearls to her in the Reef biome, Sushi in the Kelp Forest biome and Caviar in the Abyss biome. The reward is a Duplicant who goes long stretches without oxygen, the one you want in the deep water, and recruiting her wins the game's Better Together achievement, one of its victory conditions.
 
+## Diving
+
+Much of what Marinea holds lies under water, and a Duplicant has to learn to go after it. The Basic Swimming skill lets them move safely through liquid, and Divemaster makes them experts at it; the swimming skills also make them faster in the water and spend less stamina there. Swimwear keeps a diver dry: it spares them Soggy Feet and the Sopping Wet that follow a swim.
+
 ## Where you meet it
 
 You can start on Marinea, in the base game or in Spaced Out!. Or keep your usual start and mix the pack in: its asteroid in place of one of a cluster's, or its biomes into your own worlds.

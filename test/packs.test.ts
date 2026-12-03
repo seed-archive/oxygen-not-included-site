@@ -110,6 +110,28 @@ describe("the packs' guides", () => {
     expect(engine?.tankHexes).toEqual(tankHexes);
   });
 
+  // RadiationMonitor: deadly at 900 rads, times 0.33 on Hardest (297).
+  // elements/liquid.yaml: Mercury liquid from −38.85 to 356.75 °C, conducting
+  // 8.3 W/m/K against water's 0.609 (13.6 times).
+  it.each([
+    [
+      "spaced-out",
+      [
+        "900 the game calls it deadly",
+        "Hardest the deadly mark comes at 297 rads",
+      ],
+    ],
+    [
+      "frosty-planet-pack",
+      ["from -38.85 to 356.75 °C", "13.6 times as well as water"],
+    ],
+  ])("writes %s's game numbers into its text", async (slug, phrases) => {
+    const page = await readPage("guides", slug, "en");
+    for (const phrase of phrases) {
+      expect(page.html).toContain(phrase);
+    }
+  });
+
   it("lists engines for Spaced Out! alone", () => {
     expect(packById(SPACED_OUT).engines).toHaveLength(8);
     expect(packById(AQUATIC).engines).toEqual([]);

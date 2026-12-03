@@ -36,6 +36,23 @@ export const BIONIC_POWER_BANKS = 6;
 export const POWER_BANK_JOULES = 120000;
 export const BIONIC_OIL_CYCLES = 10;
 export const BIONIC_OXYGEN_CYCLES = 4;
+// Radiation (Spaced Out!): the rads a Duplicant has absorbed at which its
+// sickness turns minor, major, extreme and deadly (RadiationMonitor,
+// DUPLICANTSTATS.RADIATION_EXPOSURE_LEVELS), each times the Radiation setting's
+// factor (RADIATION_DIFFICULTY_MODIFIERS: 0.33 at Hardest, 2 at Easier).
+export const RADIATION_LEVELS = {
+  minor: 100,
+  major: 300,
+  extreme: 600,
+  deadly: 900,
+};
+export const RADIATION_FACTOR = { hardest: 0.33, easier: 2 };
+// The Frosty Planet Pack's heat-control liquids (elements/liquid.yaml):
+// thermal conductivity (W/m/K) and the °C a liquid freezes and boils at
+// (lowTemp and highTemp − 273.15); water for comparison.
+export const MERCURY = { conductivity: 8.3, freezes: -38.85, boils: 356.75 };
+export const ETHANOL = { conductivity: 0.171, freezes: -114.05 };
+export const WATER = { conductivity: 0.609, freezes: -0.65 };
 
 const n = (v: number) => v.toLocaleString("en", { maximumFractionDigits: 2 });
 
@@ -73,4 +90,17 @@ export const TEXT_VALUES: Record<string, string> = {
   powerBankCycles: n(POWER_BANK_JOULES / BIONIC_WATTS.default / CYCLE_SECONDS),
   bionicOilCycles: n(BIONIC_OIL_CYCLES),
   bionicOxygenCycles: n(BIONIC_OXYGEN_CYCLES),
+  radMinor: n(RADIATION_LEVELS.minor),
+  radMajor: n(RADIATION_LEVELS.major),
+  radExtreme: n(RADIATION_LEVELS.extreme),
+  radDeadly: n(RADIATION_LEVELS.deadly),
+  radDeadlyHardest: n(RADIATION_LEVELS.deadly * RADIATION_FACTOR.hardest),
+  radDeadlyEasier: n(RADIATION_LEVELS.deadly * RADIATION_FACTOR.easier),
+  mercuryFreezes: n(MERCURY.freezes),
+  mercuryBoils: n(MERCURY.boils),
+  mercuryVsWater: n(
+    Math.round((MERCURY.conductivity / WATER.conductivity) * 10) / 10,
+  ),
+  ethanolFreezes: n(ETHANOL.freezes),
+  waterFreezes: n(WATER.freezes),
 };
