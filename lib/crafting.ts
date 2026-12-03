@@ -9,6 +9,7 @@ import type {
 } from "@seed-archive/ui/crafting";
 
 import book from "@/lib/oni/crafting.json";
+import icons from "@/lib/oni/icons.json";
 
 // The crafting book the Oxygen Not Included generator writes (`crafting.json`:
 // the game's own code run outside the game, its docs/crafting.md → The book),
@@ -204,8 +205,10 @@ export function bookOf(
   const items: Record<string, Item> = {};
   for (const [id, [kind, raw]] of Object.entries(ITEMS)) {
     const home = homeOf(id);
+    const icon = ICON_TILES[id];
     items[id] = {
       name: nameOf(id),
+      ...(icon ? { icon } : {}),
       ...(home ? { href: href(home) } : {}),
       ...(raw ? { raw: true } : {}),
       ...(kind === "group" ? { members: GROUPS[id] } : {}),
@@ -231,8 +234,16 @@ export function bookOf(
 // longest; our own reading of the book).
 export const SLOTS = Math.max(...RECIPES.map((r) => r[2].length));
 
-// No picture sheet yet: an item keeps its name and an empty slot.
-export const SHEETS: Record<string, Sheet> = {};
+// The game's own pictures, a sheet a kind (`public/crafting/<sheet>.png`,
+// written by the Oxygen Not Included generator from each item's animation),
+// and each item's sheet and tile; an item with none keeps an empty slot.
+const ICON_TILES: Record<string, { sheet: string; tile: number }> = icons.tiles;
+export const SHEETS: Record<string, Sheet> = Object.fromEntries(
+  [...new Set(Object.values(ICON_TILES).map((t) => t.sheet))].map((sheet) => [
+    sheet,
+    { src: `/crafting/${sheet}.png`, columns: icons.columns },
+  ]),
+);
 
 // The build menu's categories in the game's order (TUNING.BUILDINGS.PLANORDER).
 export const MENUS_IN_ORDER = [
