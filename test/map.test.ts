@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest";
 import { serverIntl } from "@/lib/i18n/server";
 import { GEYSER_NAMES, KINDS, SEEDS } from "@/lib/oni/generator";
 import {
+  BIOMES,
   ELEMENTS,
   mapPalette,
   mapTextures,
@@ -77,6 +78,51 @@ describe("the map of any seed", () => {
     expect(stacked).toBeLessThanOrEqual(textured);
     // A box per biome, shape and slot: four numbers each.
     expect(masks.boxes.length % (16 * masks.slots * 4)).toEqual(0);
+  });
+
+  it("tints each liquid and gas as its own kind and leaves solids to their pictures", () => {
+    const { fluids } = mapTextures();
+    const alpha = (colours: number[], id: string) =>
+      colours[(ELEMENTS.indexOf(id) + 1) * 4 + 3];
+    // Water is a liquid, Oxygen a gas, Granite a solid (alpha 0: not this fluid).
+    const cases: [string, boolean, boolean][] = [
+      ["Water", true, false],
+      ["Oxygen", false, true],
+      ["Granite", false, false],
+    ];
+    for (const [id, liquid, gas] of cases) {
+      expect(alpha(fluids.liquid.colours, id) > 0).toEqual(liquid);
+      expect(alpha(fluids.gas.colours, id) > 0).toEqual(gas);
+    }
+    expect(fluids.liquid.colours.length).toEqual(256 * 4);
+  });
+
+  it("gives magma the game's magma pattern and water none", () => {
+    // The game's pattern enum: Magma is 1, the first layer; Water has none.
+    const { fluids } = mapTextures();
+    const index = (id: string) => ELEMENTS.indexOf(id) + 1;
+    expect(fluids.liquid.patterns[index("Magma")]).toEqual(
+      "/oxygen-not-included/textures/liquid/0.png",
+    );
+    expect(fluids.liquid.patterns[index("Water")]).toEqual(null);
+    expect(existsSync("public/textures/liquid/0.png")).toEqual(true);
+    expect(existsSync("public/textures/gas.png")).toEqual(true);
+  });
+
+  it("puts a background behind every biome but space", () => {
+    const { fluids } = mapTextures();
+    const { urls, biomeLayer } = fluids.background;
+    // One picture a map biome, read through the biome overlay layer.
+    expect(urls.length).toEqual(BIOMES.length);
+    expect(biomeLayer).toEqual(2);
+    expect(urls[BIOMES.indexOf("Space")]).toEqual(null);
+    const drawn = urls.filter((u): u is string => u !== null);
+    for (const url of drawn) {
+      expect(
+        existsSync(url.replace("/oxygen-not-included/", "public/")),
+      ).toEqual(true);
+    }
+    expect(urls[BIOMES.indexOf("Sandstone")]).not.toEqual(null);
   });
 
   it("offers the recorded clusters as examples", () => {

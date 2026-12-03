@@ -60,6 +60,14 @@ game settings that differ from the default, and each asteroid by the game's name
   overlay layers 2 (each cell's biome) and 3 (each corner's variation slot), and each palette index's stacking order
   (`-1` for flat indices). The viewer (`@seed-archive/map` 1.11.0) draws each solid on the grid of cell corners
   through those shapes, a higher order over a lower.
+- Liquids, gases and backgrounds (`mapTextures().fluids`, `@seed-archive/map` 1.12.0, from `lib/oni/fluids.json`
+  and `public/textures/{background,liquid}/<layer>.png`, `gas.png`, written by the generator from the game's
+  materials): behind every flat cell, its biome's background picture (`background.urls`, one a map biome, read
+  through overlay layer 2; none for space); over it, a liquid's colour times its pattern (`liquid.patterns`, one a
+  palette index, null for a plain colour) at the game's liquid opacity, or a gas's colour times the one gas picture
+  at the game's gas alpha. Colours are four numbers a palette index; alpha 0 means not that fluid. Each picture
+  repeats every `worldUVScale` cells (`liquidUVScale` for the patterns); the gas picture's repeat is our own choice.
+  The textured ground with its rounded edges draws over all of it.
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
 - A click on a cell: its element by the game's name (or Vacuum), its biome, and what is built there.
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
@@ -73,8 +81,9 @@ game settings that differ from the default, and each asteroid by the game's name
 
 ## Limits
 
-- Far out, cells are coloured by each element's average colour; liquids and gases stay flat at every zoom (the
-  game's moving liquid and gas look is not drawn). The game also lights its ground; the map does not.
+- Far out, cells are coloured by each element's average colour. Liquids and gases stand still: the game scrolls
+  its liquid patterns and moves its gas, and how its shaders blend the layers is not readable from its files, so the
+  blend is our approximation. The game also lights its ground; the map does not.
 - Names are English on every language's page: the generator writes English only.
 - The map shows the world before the game's settle simulation (native code, not ported): liquids and gases sit where
   the world generation put them.
