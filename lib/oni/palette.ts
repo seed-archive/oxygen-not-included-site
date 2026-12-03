@@ -69,6 +69,15 @@ const GAS_HAZE = 0.5;
 // bottom-left corner.
 const BIOME_LAYER = 2;
 const SLOT_LAYER = 3;
+// The overlay layers the generator writes from the game's own fluid textures:
+// how full each liquid cell is, and each gas cell's pressure.
+const LIQUID_FILL_LAYER = 4;
+const GAS_PRESSURE_LAYER = 5;
+
+// The screen height the game's camera is taken at, in pixels (our own choice:
+// the common 1080 p screen). The game's ortho size is half the cells its view
+// shows top to bottom, so a cell spans this height / (2 · ortho size) pixels.
+const GAME_VIEW_HEIGHT = 1080;
 
 // The game's rounded edges where elements meet: the edge shapes' sheet, a box
 // per biome, shape and variation, and each palette index's stacking order (a
@@ -128,6 +137,16 @@ function fluidTextures() {
       patterns,
       cells: fluids.liquidUVScale,
       opacity: fluids.liquidOpacity,
+      // The game's liquid edge: a smoothed contour of each cell's fill, its
+      // softness growing as the camera zooms out.
+      fill: {
+        layer: LIQUID_FILL_LAYER,
+        start: fluids.liquidEdge.start,
+        range: fluids.liquidEdge.range as [number, number],
+        pixels: fluids.liquidEdge.orthoSize.map(
+          (ortho) => GAME_VIEW_HEIGHT / (2 * ortho),
+        ) as [number, number],
+      },
       shine: {
         url: `${BASE_PATH}/textures/liquid-shine.png`,
         cells: [
@@ -141,6 +160,7 @@ function fluidTextures() {
       detail: `${BASE_PATH}/textures/gas.png`,
       cells: fluids.worldUVScale,
       opacity: fluids.gasAlpha * GAS_HAZE,
+      pressureLayer: GAS_PRESSURE_LAYER,
     },
   };
 }
