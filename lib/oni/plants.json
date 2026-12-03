@@ -2191,7 +2191,15 @@
         "warningLow": 25.0
       },
       "content": "The Prehistoric Planet Pack",
-      "crop": null,
+      "crop": {
+        "cycles": 3.0,
+        "products": [
+          {
+            "count": 1,
+            "item": "Ovagro Fig"
+          }
+        ]
+      },
       "description": "Ovagro Nodes are trellis plants that spread onto nearby available surfaces.\n\nA single Ovagro Node can support several Ovagro Vines without any increase in its Water requirements.",
       "fertilizer": [],
       "id": "VineMother",

@@ -38,6 +38,14 @@ describe("the plants table", () => {
     expect(arbor[0].crop?.products[0].item).toEqual("Wood");
   });
 
+  it("gives the Ovagro Node the fig its vines bear", () => {
+    // VineBranch grows from the Node's seed and bears one Ovagro Fig every
+    // 1800 s, three cycles (the game's VineBranchConfig).
+    const node = plant("Ovagro Node");
+    expect(node.crop?.products).toEqual([{ count: 1, item: "Ovagro Fig" }]);
+    expect(node.crop?.cycles).toEqual(3);
+  });
+
   it("leaves out what is no plant a player grows", () => {
     // BeeHive has neither seed nor crop.
     expect(PLANTS.find((p) => p.id === "BeeHive")).toBeUndefined();
