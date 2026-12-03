@@ -92,7 +92,9 @@ function edgeMasks() {
 // each gas's colour times the one gas picture, laid over at the game's
 // opacities. Every picture repeats every `worldUVScale` (`liquidUVScale` for
 // the liquid patterns) cells, as the game's materials do; the gas picture's
-// repeat is our own choice, the same as the background's.
+// repeat is our own choice, the same as the background's. Every liquid also
+// shines along the ripples of the game's liquid normal map, which repeats
+// every `liquidUVScale` cells divided by the material's tiling of it.
 function fluidTextures() {
   const colours = {
     liquid: Array(256 * 4).fill(0),
@@ -120,6 +122,13 @@ function fluidTextures() {
       patterns,
       cells: fluids.liquidUVScale,
       opacity: fluids.liquidOpacity,
+      shine: {
+        url: `${BASE_PATH}/textures/liquid-shine.png`,
+        cells: [
+          fluids.liquidUVScale / fluids.liquidShineScale[0],
+          fluids.liquidUVScale / fluids.liquidShineScale[1],
+        ] as [number, number],
+      },
     },
     gas: {
       colours: colours.gas,

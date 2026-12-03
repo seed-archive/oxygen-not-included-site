@@ -109,6 +109,17 @@ describe("the map of any seed", () => {
     expect(existsSync("public/textures/gas.png")).toEqual(true);
   });
 
+  it("gives every liquid the game's shine, repeating at the material's tiling", () => {
+    const { fluids } = mapTextures();
+    const { shine } = fluids.liquid;
+    expect(shine.url).toEqual("/oxygen-not-included/textures/liquid-shine.png");
+    expect(existsSync("public/textures/liquid-shine.png")).toEqual(true);
+    // The liquid material repeats every 5 cells and tiles its normal map
+    // 0.4 × 0.6 times (the game's material, read by the generator).
+    expect(shine.cells[0]).toBeCloseTo(12.5);
+    expect(shine.cells[1]).toBeCloseTo(8.333, 2);
+  });
+
   it("puts a background behind every biome but space", () => {
     const { fluids } = mapTextures();
     const { urls, biomeLayer } = fluids.background;

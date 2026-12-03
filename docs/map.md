@@ -67,6 +67,10 @@ game settings that differ from the default, and each asteroid by the game's name
   palette index, null for a plain colour) at the game's liquid opacity, or a gas's colour times the one gas picture
   at the game's gas alpha. Colours are four numbers a palette index; alpha 0 means not that fluid. Each picture
   repeats every `worldUVScale` cells (`liquidUVScale` for the patterns); the gas picture's repeat is our own choice.
+  Every liquid, water included, shines along the ripples of the game's liquid normal map
+  (`public/textures/liquid-shine.png`, `liquid.shine`, `@seed-archive/map` 1.13.0), repeating every `liquidUVScale`
+  cells divided by `liquidShineScale`, the material's tiling of it; the light, its strength and sharpness are the
+  package's own choice.
   The textured ground with its rounded edges draws over all of it.
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
 - A click on the ground opens nothing, as on the Valheim map: the page passes the viewer no `describe`, so panning
