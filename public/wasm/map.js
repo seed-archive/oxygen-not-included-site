@@ -82,6 +82,30 @@ export function point(seed, world, x, y) {
 }
 
 /**
+ * Every picture the map draws on the asteroid, four numbers each: the prefab's index in the page's list of kinds
+ * (`terrain::map::sprite_kinds`), the point in cells, y up, where its picture's origin goes (the bottom centre of
+ * its anchor cell), and its orientation as the game numbers it (0 as drawn; 1, 2, 3 turned 90°, 180°, 270°
+ * clockwise about the point half a cell above; 5 mirrored about the vertical line through the point; 6 mirrored
+ * about the horizontal line half a cell above). Back to front.
+ * @param {string} seed
+ * @param {number} world
+ * @returns {Float32Array}
+ */
+export function sprites(seed, world) {
+  const val2 = +world;
+  const ptr0 = passStringToWasm0(
+    seed,
+    wasm.__wbindgen_malloc,
+    wasm.__wbindgen_realloc,
+  );
+  const len0 = WASM_VECTOR_LEN;
+  const ret = wasm.sprites(ptr0, len0, val2);
+  var v3 = getArrayF32FromWasm0(ret[0], ret[1]).slice();
+  wasm.__wbindgen_free(ret[0], ret[1] * 4, 4);
+  return v3;
+}
+
+/**
  * The map itself, `size`² palette indices: the top-left pixel centred at (`x0`, `y0`), `step` cells a pixel, rows
  * going down. Index `n` is element `n − 1` of the element table, then the built classes; 0 is vacuum or space.
  * @param {string} seed

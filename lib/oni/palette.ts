@@ -3,6 +3,7 @@ import { BASE_PATH } from "@/lib/site";
 import fluids from "./fluids.json";
 import generator from "./generator.json";
 import masks from "./masks.json";
+import sprites from "./sprites.json";
 import textures from "./textures.json";
 
 // A built class the table lacks is grey.
@@ -162,6 +163,20 @@ function fluidTextures() {
       opacity: fluids.gasAlpha * GAS_HAZE,
       pressureLayer: GAS_PRESSURE_LAYER,
     },
+  };
+}
+
+// Everything a world starts with in its game picture, on one sheet the
+// Oxygen Not Included generator writes from the game's animations: a box a
+// kind, six numbers (sheet x, y, width, height and the origin's pixel inside
+// it), in the order of the generator's kinds. A kind with no picture is six
+// zeros, which the viewer skips. The pictures' places come from the
+// generator for each asteroid.
+export function mapSprites() {
+  return {
+    url: `${BASE_PATH}/textures/sprites.png`,
+    cellPixels: sprites.cellPixels,
+    boxes: sprites.boxes.flatMap((b) => b ?? [0, 0, 0, 0, 0, 0]),
   };
 }
 

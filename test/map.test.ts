@@ -8,10 +8,12 @@ import {
   BIOMES,
   ELEMENTS,
   mapPalette,
+  mapSprites,
   mapTextures,
   XRAY_CLASSES,
   xrayPalette,
 } from "@/lib/oni/palette";
+import spritesData from "@/lib/oni/sprites.json";
 
 // The map of any seed: the page names everything the Oxygen Not Included
 // generator's map can return.
@@ -136,6 +138,24 @@ describe("the map of any seed", () => {
     expect(fill.range[0]).toBeCloseTo(0.04);
     expect(fill.range[1]).toBeCloseTo(0.09);
     expect(fill.pixels).toEqual([135, 27]);
+  });
+
+  it("gives every kind of picture a box on the sheet, six zeros for one with none", () => {
+    const { url, cellPixels, boxes } = mapSprites();
+    const { kinds } = spritesData;
+    expect(url).toEqual("/oxygen-not-included/textures/sprites.png");
+    expect(existsSync("public/textures/sprites.png")).toEqual(true);
+    expect(cellPixels).toEqual(32);
+    expect(boxes.length).toEqual(kinds.length * 6);
+    // The printing pod has its picture; a kind the generator could not draw
+    // is skipped by the viewer through its zero width.
+    const box = (id: string) =>
+      boxes.slice(kinds.indexOf(id) * 6, kinds.indexOf(id) * 6 + 6);
+    expect(box("Headquarters")[2]).toBeGreaterThan(0);
+    const none = kinds.filter((_, i) => spritesData.boxes[i] === null);
+    for (const id of none) {
+      expect(box(id)).toEqual([0, 0, 0, 0, 0, 0]);
+    }
   });
 
   it("puts a background behind every biome but space", () => {
