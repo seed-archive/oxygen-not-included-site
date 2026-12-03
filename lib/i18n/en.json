@@ -84,13 +84,13 @@
       "toMap": "Type a seed on the <link>Oxygen Not Included seed map</link> to see its world."
     },
     "database": {
-      "geysers": "<link>Geysers</link>: every geyser, vent and volcano, what it emits, how hot and how much.",
-      "recipes": "<link>Recipes</link>: what every fabricator makes, from what, and what it takes from your asteroid down to the raw ore.",
-      "buildings": "<link>Buildings</link>: what each building is made of, what research opens it, and what a converter turns into what every second.",
-      "elements": "<link>Elements</link>: every element, and which recipe or converter makes it.",
-      "worldTraits": "<link>World traits</link>: every trait an asteroid can draw, and what it adds, scales or rules out.",
-      "critters": "<link>Critters</link>: every critter and its morphs, where it lives, what it eats, and what makes a morph hatch.",
-      "plants": "<link>Plants</link>: every plant, where it grows wild, what it needs a cycle and what it yields.",
+      "geysers": "Every geyser, vent and volcano, what it emits, how hot and how much.",
+      "recipes": "What every fabricator makes, from what, and what it takes from your asteroid down to the raw ore.",
+      "buildings": "What each building is made of, what research opens it, and what a converter turns into what every second.",
+      "elements": "Every element, and which recipe or converter makes it.",
+      "worldTraits": "Every trait an asteroid can draw, and what it adds, scales or rules out.",
+      "critters": "Every critter and its morphs, where it lives, what it eats, and what makes a morph hatch.",
+      "plants": "Every plant, where it grows wild, what it needs a cycle and what it yields.",
       "plantTable": {
         "lead": "<b>What does a plant need, and what does it give?</b> Each plant with where it grows wild, the temperatures it grows in, the air and light it needs and what it does to the air, what it drinks and is fed a cycle, its crop tended and wild, and in Spaced Out! the radiation it bears and whether it mutates.",
         "name": "Plant",
@@ -196,17 +196,17 @@
       }
     },
     "guides": {
-      "firstCycles": "<link>First cycles</link>: what a new colony needs from its world to breathe and eat.",
-      "geysers": "<link>Geysers</link>: how much a geyser really gives, the tank for its dormancy, and what it feeds.",
-      "choosingASeed": "<link>Choosing a seed</link>: what makes a seed good for a colony, and how to read it on the map.",
-      "asteroids": "<link>Asteroids</link>: what each kind of asteroid is made of, its sun and radiation, and the geysers and buildings it brings.",
-      "meteorShowers": "<link>Meteor showers</link>: what falls on each asteroid, how much a cycle, how hot it lands, and where to put it.",
-      "spacedOut": "<link>Spaced Out!</link>: what the expansion changes from the base game, from clusters of asteroids to the buildings it takes away.",
-      "frostyPlanetPack": "<link>The Frosty Planet Pack</link>: the frozen worlds, biomes, critters and buildings it adds to the base game.",
-      "bionicBoosterPack": "<link>The Bionic Booster Pack</link>: the power banks, bionic Duplicants and remote work it adds to the base game.",
-      "prehistoricPlanetPack": "<link>The Prehistoric Planet Pack</link>: the prehistoric worlds, biomes, critters and buildings it adds to the base game.",
-      "aquaticPlanetPack": "<link>The Aquatic Planet Pack</link>: the ocean worlds, biomes, critters and buildings it adds to the base game.",
-      "worldMixing": "<link>World mixing</link>: which asteroid of each cluster a pack's asteroid can replace, and how many biome slots each one has."
+      "firstCycles": "What a new colony needs from its world to breathe and eat.",
+      "geysers": "How much a geyser really gives, the tank for its dormancy, and what it feeds.",
+      "choosingASeed": "What makes a seed good for a colony, and how to read it on the map.",
+      "asteroids": "What each kind of asteroid is made of, its sun and radiation, and the geysers and buildings it brings.",
+      "meteorShowers": "What falls on each asteroid, how much a cycle, how hot it lands, and where to put it.",
+      "spacedOut": "What the expansion changes from the base game, from clusters of asteroids to the buildings it takes away.",
+      "frostyPlanetPack": "The frozen worlds, biomes, critters and buildings it adds to the base game.",
+      "bionicBoosterPack": "The power banks, bionic Duplicants and remote work it adds to the base game.",
+      "prehistoricPlanetPack": "The prehistoric worlds, biomes, critters and buildings it adds to the base game.",
+      "aquaticPlanetPack": "The ocean worlds, biomes, critters and buildings it adds to the base game.",
+      "worldMixing": "Which asteroid of each cluster a pack's asteroid can replace, and how many biome slots each one has."
     },
     "mixing": {
       "baseHeading": "Base game clusters",
@@ -311,10 +311,10 @@
       "materials": "Materials it adds"
     },
     "quests": {
-      "storyTraits": "<link>Story traits</link>: the Gravitas stories a world can hold, and where they come from."
+      "storyTraits": "The Gravitas stories a world can hold, and where they come from."
     },
     "tools": {
-      "map": "<b>How do I see the world of a seed?</b> Type it on the <link>Oxygen Not Included seed map</link>."
+      "map": "Type a seed to see every asteroid of its cluster, with its biomes, geysers and buildings, cell by cell."
     },
     "map": {
       "title": "Oxygen Not Included seed map",

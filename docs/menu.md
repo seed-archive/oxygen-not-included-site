@@ -6,8 +6,10 @@ header, the four index pages, the trails of the pages under them, and the sitema
 ## The data
 
 - `MENU` holds the four menu items (Database, Guides, Tools, Quests; D15). Each item has its message id, its index
-  path, and its pages. Each page has its path, its message id, and `line`: the message id of the one sentence its
-  index gives it. In that sentence, `<link>` marks the words that lead to the page and `<b>` marks bold ones.
+  path, and its pages. Each page has its path, its message id, and `line`: the message id of its description on
+  the index. The description stands alone under the page's name (the portal's `docs/seo.md` → An index line): it
+  starts with a capital, holds no `<link>` or `<b>` mark, no question and no colon, is at most `LINE_MAX` characters,
+  and does not repeat the page's name.
 - Paths are without the language (`/tools/map`). Links add it (D20).
 - `siteMenu(intl, lang)` turns `MENU` into the shared package's `MenuItem` shape (`@seed-archive/ui/menu`):
   - each label is formatted in the page's language;
@@ -40,7 +42,7 @@ holds the header, the package's `SectionIndex`, and the footer. `SectionIndex` d
 
 - the trail Home › item;
 - the item's name as the `h1`;
-- every page of the item in its sentence.
+- every page of the item: its name as a bold link on a line of its own, its description below in plain text.
 
 Each index page sets its own metadata and its alternates (`lib/alternates.ts`).
 
@@ -50,4 +52,5 @@ Each index page sets its own metadata and its alternates (`lib/alternates.ts`).
 
 - every entry of `siteMenu` leads to its address in the page's language, in the order of `MENU`;
 - every label is a word, not a message id;
-- every page's sentence exists in the messages.
+- every page's sentence exists in the messages;
+- in every published language, every page's description follows the index line's rule above.
