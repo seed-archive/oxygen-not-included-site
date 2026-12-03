@@ -8,6 +8,10 @@ Every Spaced Out! game is a cluster: a starting asteroid with its neighbours, ea
 
 The expansion also brings its own rules: rockets built from modules, radiation and the buildings that use it, and it takes some of the base game's buildings away.
 
+## Rockets
+
+A rocket is an engine at the bottom with modules stacked on it, and the engine decides how far it goes. Each engine lifts only so tall a stack, and every hex of the starmap costs it fuel, so the cheap early engines reach the neighbouring asteroids and the big ones the far side of the cluster. The table of engines below gives each one's fuel, power, height and the fuel a hex costs; an engine with a tank of its own also flies on that tank alone, without a fuel module.
+
 ## What it adds and takes away
 
 The lists below come from the game's own files: the clusters you can start, the buildings and recipes the expansion adds, the base-game buildings it takes away, and the critters, plants and materials it adds to the Database.

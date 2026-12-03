@@ -53,8 +53,64 @@ export const PackContents: FC<IPackContentsProps> = ({ lang, pack }) => {
     ["plants", data.plants],
     ["materials", data.materials],
   ];
+  const n = (v: number) => intl.formatNumber(v, { maximumFractionDigits: 1 });
+  const e = (id: string, values?: Record<string, string>) =>
+    intl.formatMessage({ id: `pages.packs.engine.${id}` }, values);
   return (
     <>
+      {data.engines.length > 0 && (
+        <section>
+          <h2>{t("engines")}</h2>
+          <table>
+            <thead>
+              <tr>
+                {["name", "fuel", "power", "height", "perHex", "tank"].map(
+                  (h) => (
+                    <th key={h}>{e(h)}</th>
+                  ),
+                )}
+              </tr>
+            </thead>
+            <tbody>
+              {data.engines.map((engine) => (
+                <tr key={engine.name}>
+                  <td>{engine.name}</td>
+                  <td>
+                    {engine.oxidizer
+                      ? e("fuelOxidizer", { fuel: engine.fuel })
+                      : engine.fuel}
+                  </td>
+                  <td>
+                    {e("powerValue", {
+                      power: n(engine.power),
+                      burden: n(engine.burden),
+                    })}
+                  </td>
+                  <td>
+                    {e("heightValue", {
+                      cells: n(engine.maxHeight),
+                      modules: n(engine.maxModules),
+                    })}
+                  </td>
+                  <td>
+                    {e(engine.radbolts ? "perHexRadbolts" : "perHexKg", {
+                      amount: n(engine.fuelPerHex),
+                    })}
+                  </td>
+                  <td>
+                    {engine.tank !== null && engine.tankHexes !== null
+                      ? e("tankValue", {
+                          kg: n(engine.tank),
+                          hexes: n(engine.tankHexes),
+                        })
+                      : ""}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
       {sections
         .filter(([, items]) => items.length > 0)
         .map(([key, items]) => (
