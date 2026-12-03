@@ -153,12 +153,20 @@ describe("the map of any seed", () => {
   });
 
   it("gives every kind of picture a box on the sheet, six zeros for one with none", () => {
-    const { url, cellPixels, boxes } = mapSprites();
-    const { kinds } = spritesData;
+    const { url, cellPixels, boxes, layers } = mapSprites();
+    const { kinds, connected } = spritesData;
     expect(url).toEqual("/oxygen-not-included/textures/sprites.png");
     expect(existsSync("public/textures/sprites.png")).toEqual(true);
     expect(cellPixels).toEqual(32);
-    expect(boxes.length).toEqual(kinds.length * 6);
+    // A box a kind, then 256 a connected kind (one a set of neighbours), and
+    // a layer a box.
+    const total = kinds.length + connected.length * 256;
+    expect(boxes.length).toEqual(total * 6);
+    expect(layers.length).toEqual(total);
+    // A tile over the ground, a back wall behind the fluids.
+    expect(layers[kinds.indexOf("TilePOI")]).toEqual(2);
+    expect(layers[kinds.indexOf("ExteriorWall")]).toEqual(0);
+    expect(layers[kinds.indexOf("Headquarters")]).toEqual(1);
     // The printing pod has its picture; a kind the generator could not draw
     // is skipped by the viewer through its zero width.
     const box = (id: string) =>
