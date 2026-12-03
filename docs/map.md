@@ -13,7 +13,9 @@ itself: the shared `LayerSwitch` (`@seed-archive/map/layer-switch`) in the share
 `pages.map.xrayHide`, and it writes the address with `withSwitches`. A seed missing from the address falls back to the first
 example (`SEEDS`). The seed field (`components/oni/SeedField`, React Hook Form) takes any coordinate the reader
 types, upper-cased, sent when it reads as one (cluster prefix, seed, then three codes; `pages.map.seedInvalid`
-otherwise); the recorded clusters are offered as examples. A seed the generator gives no worlds for (an unknown
+otherwise); the recorded clusters are offered as examples, at least one of every pack's, each with its cluster's
+name as the game's cluster picker shows it (`clusterName`: the coordinate's prefix, every part but the last four,
+looked up in the generator's `clusters`). A seed the generator gives no worlds for (an unknown
 cluster, or a guaranteed mix the cluster has no slot for, which the game refuses too) shows
 `pages.map.unknownSeed`. A seed with a mixing code draws its mixed worlds: a pack's asteroid in a mixing slot, a
 pack's biomes in a world's mixing slots.
