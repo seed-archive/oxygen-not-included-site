@@ -2,7 +2,9 @@
  * A layer over the map, `size`² bytes as [`tile`] lays them out. Layer 1 is the x-ray of the buildings already on
  * the asteroid (`terrain::map::XRAY_*`): 1 a veil over solid rock, then each cell a placed building or entity covers
  * by its class, 0 elsewhere. Layer 2 is each cell's biome index plus one (as [`point`]'s), 0 outside. Layer 3 is
- * the ground masks' variation slot of each cell's bottom-left corner (`terrain::map::MapWorld::slot_at`). Every
+ * the ground masks' variation slot of each cell's bottom-left corner (`terrain::map::MapWorld::slot_at`). Layer 4
+ * is each liquid cell's fill, 0 to 255 (255 under a liquid or a solid cell), 0 on every other cell. Layer 5 is each
+ * gas cell's pressure share, 0 to 255, a liquid cell taking the share of the gas cell above it, 0 elsewhere. Every
  * other layer is empty.
  * @param {string} seed
  * @param {number} world
