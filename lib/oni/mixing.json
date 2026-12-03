@@ -1,0 +1,4708 @@
+{
+  "clusters": [
+    {
+      "name": "The Badlands",
+      "prefix": "BAD-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Badlands",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Arboria",
+      "prefix": "FRST-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Arboria",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Aridio",
+      "prefix": "HTFST-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Aridio",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Verdante",
+      "prefix": "LUSH-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Verdante",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Skewed Asteroid",
+      "prefix": "KF23-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Skewed Asteroid",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Oasisse",
+      "prefix": "OASIS-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Oasisse",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Oceania",
+      "prefix": "OCAN-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Oceania",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Terra",
+      "prefix": "SNDST-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Terra",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Rime",
+      "prefix": "S-FRZ",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Rime",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Volcanea",
+      "prefix": "VOLCA",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Volcanea",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Folia Cluster",
+      "prefix": "FRST-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 3,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Folia Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Irradiated Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Rusty Oil Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Skewed Asteroid",
+      "prefix": "KF23-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Skewed Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Moonlet Cluster - The Desolands",
+      "prefix": "M-BAD-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Desolands Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Ocean Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Metallic Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Frozen Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Flipped Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Moonlet Cluster - Flipped",
+      "prefix": "M-FLIP-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Desolands Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Flipped Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Metallic Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Frozen Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Ocean Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Moonlet Cluster - Frozen Forest",
+      "prefix": "M-FRZ-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Desolands Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Frozen Forest Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Metallic Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Flipped Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Ocean Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Moonlet Cluster - Metallic Swampy",
+      "prefix": "M-SWMP-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Desolands Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Metallic Swampy Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Frozen Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Flipped Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Ocean Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Moonlet Cluster - Radioactive Ocean",
+      "prefix": "M-RAD-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Desolands Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Ocean Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Flipped Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Metallic Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Frozen Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Terrania Cluster",
+      "prefix": "SNDST-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 3,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Terrania Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Irradiated Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Oily Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Quagmiris Cluster",
+      "prefix": "SWMP-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 3,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Quagmiris Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Irradiated Marsh Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Rusty Oil Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Arboria Cluster",
+      "prefix": "V-FRST-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Arboria Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Terra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Aridio Cluster",
+      "prefix": "V-HTFST-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Aridio Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Terrabog Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "The Badlands Cluster",
+      "prefix": "V-BAD-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "The Badlands Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Verdante Cluster",
+      "prefix": "V-LUSH-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Verdante Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Terra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Oasisse Cluster",
+      "prefix": "V-OASIS-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 4,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Oasisse Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Oceania Cluster",
+      "prefix": "V-OCAN-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Oceania Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Glowood Wasteland Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Terra Cluster",
+      "prefix": "V-SNDST-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Terra Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Rime Cluster",
+      "prefix": "V-SFRZ-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Rime Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Stinko Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Squelchy Cluster",
+      "prefix": "V-SWMP-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Squelchy Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Volcanea Cluster",
+      "prefix": "V-VOLCA-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Volcanea Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Radioactive Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [
+            "Ceres Fragment",
+            "Relica Fragment",
+            "Marinea Fragment"
+          ],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Ceres",
+      "prefix": "CER-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Ceres",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Blasted Ceres",
+      "prefix": "CERS-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Blasted Ceres",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Ceres Cluster",
+      "prefix": "V-CER-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Ceres Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Stinko Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Blasted Ceres Cluster",
+      "prefix": "V-CERS-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Blasted Ceres",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Stinko Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Ceres Minor Cluster",
+      "prefix": "CER-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 3,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Ceres Minor",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Irradiated Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Rusty Oil Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Mini Cluster - Ceres Mantle",
+      "prefix": "M-CERS-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Ceres Mantle Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Sweet Ceres Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Ceres Core Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Irradiated Swampy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Relica",
+      "prefix": "PRE-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Relica",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Relica Cluster",
+      "prefix": "V-PRE-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Relica Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Stinko Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "RelicAAAAAAAGHH",
+      "prefix": "PRES-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "RelicAAAAAAAGHH",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "RelicAAAAAAAGHH Cluster",
+      "prefix": "V-PRES-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "RelicAAAAAAAGHH",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Stinko Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Relica Minor Cluster",
+      "prefix": "PRE-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 3,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Relica Minor",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Irradiated Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Oily Sandy Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Marinea Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Reef Biome",
+            "Kelp Forest Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Marinea Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Beach Biome",
+            "Reef Biome",
+            "Kelp Forest Biome",
+            "Abyss Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Marinea",
+      "prefix": "AQU-A",
+      "spacedOut": false,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Marinea",
+          "start": true
+        }
+      ]
+    },
+    {
+      "name": "Marinea Cluster",
+      "prefix": "V-AQU-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 6,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Marinea Asteroid",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Stinko Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    },
+    {
+      "name": "Marinea Minor Cluster",
+      "prefix": "AQU-C",
+      "spacedOut": true,
+      "worlds": [
+        {
+          "asteroids": [],
+          "biomeSlots": 3,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Marinea Minor",
+          "start": true
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Irradiated Forest Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Oily Sandy Swamp Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Tundra Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 0,
+          "biomes": [],
+          "name": "Marshy Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Moo Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Ceres Fragment", "Relica Fragment"],
+          "biomeSlots": 2,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Water Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": [],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Superconductive Asteroid",
+          "start": false
+        },
+        {
+          "asteroids": ["Relica Fragment"],
+          "biomeSlots": 1,
+          "biomes": [
+            "Ice Cave Biome",
+            "Cool Pool Biome",
+            "Nectar Biome",
+            "Garden Biome",
+            "Feather Biome",
+            "Wetlands Biome"
+          ],
+          "name": "Regolith Asteroid",
+          "start": false
+        }
+      ]
+    }
+  ]
+}
