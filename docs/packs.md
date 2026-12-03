@@ -6,10 +6,12 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
 ## How a page is made
 
 - The text is Markdown in `content/en/guides/<slug>.md` (h1, the bold question and its answer, then sections on how
-  the pack plays: Demolior, bionic Duplicants and power banks, Minnow, Ceres), read by `markdownPage`
-  (`components/archive/MarkdownPage.tsx`). Its numbers are `{{name}}` slots filled from `lib/oni/constants.ts` →
-  `TEXT_VALUES` (Demolior's cycles by difficulty, its health, a Blastshot's damage; a bionic Duplicant's watts by
-  difficulty, its power banks, a bank's joules, its oil and oxygen cycles), never typed.
+  the pack plays: Spaced Out!'s radiation and rockets; Ceres and the Frosty pack's mercury and ethanol; Demolior, the
+  Prehistoric pack's hunting critters and biodiesel; bionic Duplicants and power banks; Minnow and diving), read by
+  `markdownPage` (`components/archive/MarkdownPage.tsx`). Its numbers are `{{name}}` slots filled from
+  `lib/oni/constants.ts` → `TEXT_VALUES` (radiation's sickness marks and the setting's factor; Mercury's, Ethanol's
+  and water's freezing points and conductivity; Demolior's cycles by difficulty, its health, a Blastshot's damage; a
+  bionic Duplicant's watts by difficulty, its power banks, a bank's joules, its oil and oxygen cycles), never typed.
 - The lists include the elements a pack's biomes bring (`elements`, `pages.packs.elements`).
 - Spaced Out!'s page opens `PackContents` with its rocket engines (`pages.packs.engines`, one row an engine,
   `pages.packs.engine.*`): fuel (with an oxidizer where it needs one), power and burden, the tallest rocket in cells
@@ -43,4 +45,5 @@ the generator holds their keys.
 
 `test/packs.test.ts`: a building goes to the pack it needs, one needing Spaced Out! and a pack goes to the pack,
 Spaced Out!'s removed buildings, each pack's clusters (none for the Bionic Booster Pack, no developers' test cluster),
-and every guide opens with its question.
+every guide opens with its question, the engines' fuel a hex, and the game's numbers written into Spaced Out!'s and
+the Frosty pack's text.

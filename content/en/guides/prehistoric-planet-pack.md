@@ -10,6 +10,14 @@ Demolior has {{demoliorHealth}} health and every Intracosmic Blastshot takes {{b
 
 If it lands, a huge chunk of rock, metal and diamond is set into your world above the Printing Pod, right where your colony began.
 
+## Hunters among the critters
+
+Two of the pack's critters eat other critters, so keep them out of your ranches. The Rhex eats meat and, when it can catch them, live critters: Hatches, Dreckos, Pips, Voles, Slicksters and their young. The Jawbo hunts in the water, on Pacu and the other fish. Every critter's prey is listed under [Critters](/database/critters).
+
+## Biodiesel
+
+Biodiesel is the pack's fuel. An Emulsifier mixes Phyto Oil with Bleach Stone into it, and the Blastshot Maker takes it, as it takes Petroleum, to make the Blastshots that bring Demolior down.
+
 ## Where you meet it
 
 You can start on Relica, in the base game or in Spaced Out!, or on its shattered form. Or keep your usual start and mix the pack in: its asteroid in place of one of a cluster's, or its biomes into your own worlds.
