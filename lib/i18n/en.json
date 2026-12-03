@@ -92,7 +92,7 @@
       "critters": "<link>Critters</link>: every critter and its morphs, where it lives, what it eats, and what makes a morph hatch.",
       "plants": "<link>Plants</link>: every plant, where it grows wild, what it needs a cycle and what it yields.",
       "plantTable": {
-        "lead": "<b>What does a plant need, and what does it give?</b> Each plant with where it grows wild, the temperatures it grows in, the air it needs, what it drinks and is fed a cycle, and its crop when a farmer tends it.",
+        "lead": "<b>What does a plant need, and what does it give?</b> Each plant with where it grows wild, the temperatures it grows in, the air and light it needs and what it does to the air, what it drinks and is fed a cycle, its crop tended and wild, and in Spaced Out! the radiation it bears and whether it mutates.",
         "name": "Plant",
         "lives": "Grows wild",
         "livesValue": "{biomes} on {worlds}",
@@ -100,13 +100,22 @@
         "temperatureValue": "{low} to {high} °C (dies below {lethalLow} or above {lethalHigh})",
         "air": "Air",
         "light": "Needs light",
+        "lux": "Needs at least {lux} lux",
         "dark": "Needs darkness",
+        "takesGives": "Takes in {takes}, gives off {gives}",
+        "takes": "Takes in {takes}",
+        "cools": "Cools {kg} kg of gas a cycle by {degrees} °C",
         "needs": "Needs a cycle",
         "needsItem": "{item}: {kg} kg",
         "crop": "Crop",
         "cropValue": "{products} every {cycles} cycles",
         "cropItem": "{item} ×{count}",
-        "seed": "Seed: {seed}"
+        "cropWild": "Wild: every {cycles} cycles",
+        "seed": "Seed: {seed}",
+        "spacedOut": "In Spaced Out!",
+        "radiation": "Bears up to {max} rads",
+        "radiationRange": "Bears {min} to {max} rads",
+        "mutable": "Can mutate"
       },
       "critterTable": {
         "lead": "<b>Which critters does an asteroid hold, and how do you breed their morphs?</b> Each family with its morphs: where it lives wild, what it eats and makes of it a cycle, how long it lives and how often it lays, the eggs it starts out laying, and how much each condition adds to a morph's egg.",

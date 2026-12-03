@@ -5,8 +5,10 @@ import data from "./plants.json";
 // description, the content it needs, the temperatures it grows in (wilting
 // outside the warning bounds, dying beyond the lethal ones, °C), the gases it
 // lives in and the lowest pressure it grows at (kg), what it drinks and is
-// fertilised with a cycle (kg), its crop when tended, its seed, whether it
-// needs light or darkness, and where it grows wild.
+// fertilised with a cycle (kg), its crop when tended and how long it takes
+// wild, its seed, whether it needs light (and how many lux) or darkness, what
+// it takes from and gives to the air, the radiation it bears and whether it
+// can mutate (Spaced Out!), and where it grows wild.
 export type Plant = {
   id: string;
   name: string;
@@ -22,9 +24,25 @@ export type Plant = {
   pressure: number | null;
   irrigation: { item: string; kg: number }[];
   fertilizer: { item: string; kg: number }[];
-  crop: { products: { item: string; count: number }[]; cycles: number } | null;
+  crop: {
+    products: { item: string; count: number }[];
+    cycles: number;
+    wildCycles: number | null;
+  } | null;
   seed: string | null;
   light: "light" | "dark" | null;
+  lux: number | null;
+  // What it takes from the air (null: any gas) and gives off; a Wheezewort
+  // cools the gas it takes in, kg a cycle, by `coolsBy` °C.
+  air: {
+    takes: string | null;
+    gives: string[];
+    coolsBy: number | null;
+    kgPerCycle: number | null;
+  } | null;
+  maxRadiation: number | null;
+  minRadiation: number | null;
+  mutable: boolean;
   worlds: string[];
   biomes: string[];
 };

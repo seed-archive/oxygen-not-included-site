@@ -18,7 +18,7 @@ export async function generateMetadata(
   return {
     title: "Plants in Oxygen Not Included — Seed Archive",
     description:
-      "Every plant: where it grows wild, the temperatures and air it grows in, what it needs a cycle, and what it yields.",
+      "Every plant: where it grows wild, the temperatures, air and light it grows in, what it does to the air, what it needs a cycle, what it yields tended and wild, and its radiation and mutations.",
     alternates: alternates(lang, PATH),
   };
 }
@@ -49,6 +49,39 @@ export default async function PlantsPage(
           cycles: n(p.crop.cycles),
         })
       : "";
+  // What it does to the air: the gas it takes in and what it gives off, or a
+  // Wheezewort's cooling.
+  const air = (p: Plant) => {
+    if (!p.air) {
+      return [];
+    }
+    const { takes, gives, coolsBy, kgPerCycle } = p.air;
+    const lines = [];
+    if (takes !== null) {
+      lines.push(
+        gives.length > 0
+          ? t("takesGives", { takes, gives: list(gives) })
+          : t("takes", { takes }),
+      );
+    }
+    if (coolsBy !== null && kgPerCycle !== null) {
+      lines.push(t("cools", { kg: n(kgPerCycle), degrees: n(coolsBy) }));
+    }
+    return lines;
+  };
+  // In Spaced Out!: the radiation it bears and whether it mutates.
+  const spacedOut = (p: Plant) =>
+    [
+      p.maxRadiation === null
+        ? null
+        : p.minRadiation === null
+          ? t("radiation", { max: n(p.maxRadiation) })
+          : t("radiationRange", {
+              min: n(p.minRadiation),
+              max: n(p.maxRadiation),
+            }),
+      p.mutable ? t("mutable") : null,
+    ].filter((line) => line !== null);
   return (
     <PageFrame
       lang={lang}
@@ -65,11 +98,17 @@ export default async function PlantsPage(
       <table>
         <thead>
           <tr>
-            {["name", "lives", "temperature", "air", "needs", "crop"].map(
-              (h) => (
-                <th key={h}>{t(h)}</th>
-              ),
-            )}
+            {[
+              "name",
+              "lives",
+              "temperature",
+              "air",
+              "needs",
+              "crop",
+              "spacedOut",
+            ].map((h) => (
+              <th key={h}>{t(h)}</th>
+            ))}
           </tr>
         </thead>
         <tbody>
@@ -98,7 +137,14 @@ export default async function PlantsPage(
               </td>
               <td>
                 {list(p.atmospheres)}
-                {p.light && <div>{t(p.light)}</div>}
+                {p.light && (
+                  <div>
+                    {p.lux === null ? t(p.light) : t("lux", { lux: n(p.lux) })}
+                  </div>
+                )}
+                {air(p).map((line) => (
+                  <div key={line}>{line}</div>
+                ))}
               </td>
               <td>
                 {needs(p).map((line) => (
@@ -107,7 +153,15 @@ export default async function PlantsPage(
               </td>
               <td>
                 {crop(p)}
+                {p.crop?.wildCycles != null && (
+                  <div>{t("cropWild", { cycles: n(p.crop.wildCycles) })}</div>
+                )}
                 {p.seed && <div>{t("seed", { seed: p.seed })}</div>}
+              </td>
+              <td>
+                {spacedOut(p).map((line) => (
+                  <div key={line}>{line}</div>
+                ))}
               </td>
             </tr>
           ))}
