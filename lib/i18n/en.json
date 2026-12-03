@@ -110,16 +110,26 @@
         "seed": "Seed: {seed}"
       },
       "critterTable": {
-        "lead": "<b>Which critters does an asteroid hold, and how do you breed their morphs?</b> Each family with its morphs: where it lives wild, what it eats and makes of it, the eggs it starts out laying, and what the game counts towards a morph's egg.",
+        "lead": "<b>Which critters does an asteroid hold, and how do you breed their morphs?</b> Each family with its morphs: where it lives wild, what it eats and makes of it a cycle, how long it lives and how often it lays, the eggs it starts out laying, and how much each condition adds to a morph's egg.",
         "name": "Critter",
         "lives": "Lives wild",
         "livesValue": "{biomes} on {worlds}",
         "eats": "Eats, and makes",
         "eatsMakes": "{eats} → {makes}",
+        "eatsMakesShare": "{eats} → {makes}, {share} of the mass",
+        "eatsMakesRate": "{eats} → {makes}: {eaten} kg into {made} kg a cycle",
         "eatsOnly": "{eats}",
+        "eatsOnlyRate": "{eats}: {eaten} kg a cycle",
+        "life": "Life",
+        "lifespan": "Lives {cycles, plural, one {# cycle} other {# cycles}}",
+        "burns": "Burns {kcal} kcal a cycle",
+        "laysEvery": "An egg every {cycles, plural, one {# cycle} other {# cycles}}",
         "lays": "Lays at first",
         "egg": "{critter} {share}",
-        "favoured": "Its egg comes more often when"
+        "favoured": "Its egg comes more often when",
+        "favouredCycle": "{text}: {shift} a cycle",
+        "favouredCycleBoth": "{text}: {shift} a cycle, as much less without it",
+        "favouredTend": "{text}: {shift} each time it tends one"
       },
       "traitTable": {
         "lead": "<b>What can a world trait do to an asteroid?</b> Each trait the seed may draw, with the biomes it adds, the ores it makes richer or poorer, the finds it places and the traits it rules out.",
