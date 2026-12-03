@@ -7,6 +7,7 @@ import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 import type { TreeNode } from "@seed-archive/ui/crafting";
 
 import { bookOf, CONSTRUCTION, Game, nameOf, SHEETS } from "@/lib/crafting";
+import crafting from "@/lib/oni/crafting.json";
 import { serverIntl } from "@/lib/i18n/server";
 
 // The recipe components' own words (their column heads, buttons, units) come
@@ -43,6 +44,22 @@ describe("the game's pictures", () => {
     expect(icon?.sheet).toEqual(sheet);
     expect(SHEETS[sheet].src).toEqual(`/crafting/${sheet}.png`);
     expect(existsSync(`public/crafting/${sheet}.png`)).toEqual(true);
+  });
+
+  it("leaves no item without its picture, a group aside", () => {
+    // The fetch drone (Flydo), the launch pad and a worn suit were the hardest:
+    // a config that fails outside the game, an animation whose `ui` symbol
+    // comes last, a worn form built from its suit's animation.
+    const bare = Object.entries(crafting.items)
+      .filter(([id, [kind]]) => kind !== "group" && !book.items[id].icon)
+      .map(([id]) => id);
+    expect(bare).toEqual([]);
+  });
+
+  it("turns a converter's tag into a group of what carries it", () => {
+    // The water sieve's and gas filter's Filter: sand and regolith (the
+    // elements' tags in the game's element tables).
+    expect(book.items.Filter.members).toEqual(["Regolith", "Sand"]);
   });
 });
 

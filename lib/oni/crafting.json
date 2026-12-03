@@ -5381,7 +5381,9 @@
     "BuildingFiber": ["BasicFabric", "FeatherFabric"],
     "BuildingGasket": ["PlasticGasket", "RubberGasket"],
     "BuildingWood": ["FabricatedWood", "PalmWood", "WoodLog"],
+    "Compostable": ["ToxicSand"],
     "Farmable": ["Clay", "Dirt"],
+    "Filter": ["Regolith", "Sand"],
     "Fossils": ["Amber", "Fossil"],
     "Glasses": ["Amber", "Diamond", "Glass", "Pearl"],
     "Metal": [
@@ -5403,6 +5405,7 @@
       "ZincOre"
     ],
     "Plastic": ["HardPolypropylene", "Polypropylene", "SolidViscoGel"],
+    "PlastifiableLiquid": ["NaturalResin", "Petroleum", "SugarWater"],
     "Plumbable": [
       "Basalt",
       "Ceramic",
@@ -5563,7 +5566,7 @@
     "CometDetector": ["building", 0],
     "CommandModule": ["building", 0],
     "Compost": ["building", 0],
-    "Compostable": ["item", 0],
+    "Compostable": ["group", 0],
     "ContactConductivePipeBridge": ["building", 0],
     "ContaminatedOxygen": ["gas", 1],
     "CookedEgg": ["item", 0],
@@ -5653,7 +5656,7 @@
     "Fertilizer": ["solid", 1],
     "FertilizerMaker": ["building", 0],
     "FetchDrone": ["item", 0],
-    "Filter": ["item", 0],
+    "Filter": ["group", 0],
     "FirePole": ["building", 0],
     "FishDeliveryPoint": ["building", 0],
     "FishFeeder": ["building", 0],
@@ -5947,7 +5950,7 @@
     "Plastic": ["group", 0],
     "PlasticGasket": ["item", 0],
     "PlasticTile": ["building", 0],
-    "PlastifiableLiquid": ["item", 0],
+    "PlastifiableLiquid": ["group", 0],
     "Plumbable": ["group", 0],
     "Plumbable&Metal": ["group", 0],
     "Polymerizer": ["building", 0],
@@ -5972,6 +5975,7 @@
     "RefinedLipid": ["liquid", 0],
     "RefinedMetal": ["group", 0],
     "Refrigerator": ["building", 0],
+    "Regolith": ["solid", 1],
     "RemoteWorkTerminal": ["building", 0],
     "RemoteWorkerDock": ["building", 0],
     "ResearchArchives": ["building", 0],
@@ -6070,6 +6074,7 @@
     "SublimationStation": ["building", 0],
     "Sucrose": ["solid", 1],
     "SugarEngine": ["building", 0],
+    "SugarWater": ["liquid", 0],
     "SuitFabricator": ["building", 0],
     "SuitLocker": ["building", 0],
     "SuitMarker": ["building", 0],
@@ -7475,6 +7480,7 @@
       "Refrigerator",
       "STRINGS.BUILDINGS.PREFABS.REFRIGERATOR.NAME"
     ],
+    "Regolith": ["Regolith", "STRINGS.ELEMENTS.REGOLITH.NAME"],
     "RemoteWorkTerminal": [
       "Remote Controller",
       "STRINGS.BUILDINGS.PREFABS.REMOTEWORKTERMINAL.NAME"
@@ -7756,6 +7762,7 @@
       "Sugar Engine",
       "STRINGS.BUILDINGS.PREFABS.SUGARENGINE.NAME"
     ],
+    "SugarWater": ["Nectar", "STRINGS.ELEMENTS.SUGARWATER.NAME"],
     "SuitFabricator": [
       "Exosuit Forge",
       "STRINGS.BUILDINGS.PREFABS.SUITFABRICATOR.NAME"
