@@ -14,6 +14,8 @@ If it lands, a huge chunk of rock, metal and diamond is set into your world abov
 
 Two of the pack's critters eat other critters, so keep them out of your ranches. The Rhex eats meat and, when it can catch them, live critters: Hatches, Dreckos, Pips, Voles, Slicksters and their young. The Jawbo hunts in the water, on Pacu and the other fish. Every critter's prey is listed under [Critters](/database/critters).
 
+One of the pack's plants hunts too. The Lura Plant stops growing until it catches a flying critter, a Puft, a Shine Bug or a Gnit among them, so plant it where the flyers you can spare pass by, and away from the ones you breed. What else it catches is under [Plants](/database/plants).
+
 ## Biodiesel
 
 Biodiesel is the pack's fuel. An Emulsifier mixes Phyto Oil with Bleach Stone into it, and the Blastshot Maker takes it, as it takes Petroleum, to make the Blastshots that bring Demolior down.

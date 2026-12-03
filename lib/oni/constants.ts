@@ -47,12 +47,29 @@ export const RADIATION_LEVELS = {
   deadly: 900,
 };
 export const RADIATION_FACTOR = { hardest: 0.33, easier: 2 };
+// How rads leave a Duplicant: nothing by itself (RadiationRecovery is 0), up
+// to 100 at each toilet visit (ToiletWorkableUse, PeeChore), a Triage Cot
+// drops a deadly Duplicant to 600 (Clinic.InstantExtremeRadiationRecovery),
+// all times the setting's factor; the Radiation Eater trait sheds 0.25 a
+// second (TRAITS.RADIATION_EATER_RECOVERY), 150 a cycle.
+export const RADIATION_FLUSH = 100;
+export const RADIATION_TRIAGE = 600;
+export const RADIATION_EATER_PER_CYCLE = 150;
 // The Frosty Planet Pack's heat-control liquids (elements/liquid.yaml):
 // thermal conductivity (W/m/K) and the °C a liquid freezes and boils at
 // (lowTemp and highTemp − 273.15); water for comparison.
 export const MERCURY = { conductivity: 8.3, freezes: -38.85, boils: 356.75 };
 export const ETHANOL = { conductivity: 0.171, freezes: -114.05 };
 export const WATER = { conductivity: 0.609, freezes: -0.65 };
+// Swimming (SwimMonitor, the skills Swimming and Swimming2): a Duplicant in
+// liquid loses 1/15 stamina a second (40 a cycle); Divemaster's perks give it
+// back while swimming and add 3 Athletics; Basic Swimming adds 100 breath
+// (DUPLICANTSTATS Breath.SWIMMING_SKILL_LUNG_CAPACITY_BONUS).
+export const SWIMMING = {
+  staminaLossPerCycle: 40,
+  divemasterAthletics: 3,
+  lungBonus: 100,
+};
 
 const n = (v: number) => v.toLocaleString("en", { maximumFractionDigits: 2 });
 
@@ -96,6 +113,9 @@ export const TEXT_VALUES: Record<string, string> = {
   radDeadly: n(RADIATION_LEVELS.deadly),
   radDeadlyHardest: n(RADIATION_LEVELS.deadly * RADIATION_FACTOR.hardest),
   radDeadlyEasier: n(RADIATION_LEVELS.deadly * RADIATION_FACTOR.easier),
+  radFlush: n(RADIATION_FLUSH),
+  radTriage: n(RADIATION_TRIAGE),
+  radEater: n(RADIATION_EATER_PER_CYCLE),
   mercuryFreezes: n(MERCURY.freezes),
   mercuryBoils: n(MERCURY.boils),
   mercuryVsWater: n(
@@ -103,4 +123,7 @@ export const TEXT_VALUES: Record<string, string> = {
   ),
   ethanolFreezes: n(ETHANOL.freezes),
   waterFreezes: n(WATER.freezes),
+  swimStaminaLoss: n(SWIMMING.staminaLossPerCycle),
+  divemasterAthletics: n(SWIMMING.divemasterAthletics),
+  swimLungBonus: n(SWIMMING.lungBonus),
 };

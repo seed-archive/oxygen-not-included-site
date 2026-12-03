@@ -8,7 +8,7 @@ Marinea is flooded, and one member of an earlier party is still alive on it: Min
 
 ## Diving
 
-Much of what Marinea holds lies under water, and a Duplicant has to learn to go after it. The Basic Swimming skill lets them move safely through liquid, and Divemaster makes them experts at it; the swimming skills also make them faster in the water and spend less stamina there. Swimwear keeps a diver dry: it spares them Soggy Feet and the Sopping Wet that follow a swim.
+Much of what Marinea holds lies under water, and a Duplicant has to learn to go after it. Water wears a Duplicant out: every cycle in it costs {{swimStaminaLoss}}% stamina. The Basic Swimming skill lets them swim at all, adds {{swimLungBonus}} to their breath so they stay under longer, and makes the cold or heat of the water and salt in the eyes easier to bear. Divemaster, the skill after it, gives the stamina back while they swim and adds {{divemasterAthletics}} Athletics in the water. Swimwear keeps a diver dry: it spares them Soggy Feet and the Sopping Wet that follow a swim.
 
 ## Where you meet it
 

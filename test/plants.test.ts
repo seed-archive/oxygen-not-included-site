@@ -96,6 +96,27 @@ describe("the plants table", () => {
     expect(wheezewort?.kgPerCycle).toEqual(600);
   });
 
+  // OxyfernConfig: a wild Oxyfern takes in 0.00015625 kg/s of Carbon Dioxide,
+  // a replanted one four times as much (Oxyfern.SetConsumptionRate), and gives
+  // off 50 times the mass in Oxygen (its converter's 0.03125 over 0.000625):
+  // 0.09375 kg into 4.6875 kg a cycle wild, 0.375 into 18.75 replanted.
+  it("gives the Oxyfern's gases a cycle, wild and replanted", () => {
+    const air = plant("Oxyfern").air;
+    expect(air?.wild).toEqual({ takes: 0.09375, gives: 4.6875 });
+    expect(air?.replanted).toEqual({ takes: 0.375, gives: 18.75 });
+  });
+
+  // FlytrapConsumptionMonitor: the Lura Plant catches what carries the Flyer
+  // tag (a Puft, a Shine Bug, a Gnit), not a walking critter (a Hatch).
+  it("lists what the Lura Plant catches", () => {
+    const prey = plant("Lura Plant").prey;
+    expect(prey).toContain("Puft");
+    expect(prey).toContain("Shine Bug");
+    expect(prey).toContain("Gnit");
+    expect(prey).not.toContain("Hatch");
+    expect(plant("Mealwood").prey).toEqual([]);
+  });
+
   it("gives Spaced Out!'s radiation and mutations", () => {
     // ExtendEntityToBasicPlant: max_radiation 2200 by default (the Oxyfern),
     // Mealwood's config 4600; a crop plant gets MutantPlant, the Oxyfern not.

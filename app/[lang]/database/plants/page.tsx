@@ -34,10 +34,12 @@ export default async function PlantsPage(
     intl.formatMessage({ id: `pages.database.plantTable.${id}` }, values);
   const n = (v: number) => intl.formatNumber(v, { maximumFractionDigits: 2 });
   const list = (items: string[]) => intl.formatList(items);
-  const needs = (p: Plant) =>
-    [...p.irrigation, ...p.fertilizer].map((a) =>
+  const needs = (p: Plant) => [
+    ...[...p.irrigation, ...p.fertilizer].map((a) =>
       t("needsItem", { item: a.item, kg: n(a.kg) }),
-    );
+    ),
+    ...(p.prey.length > 0 ? [t("prey", { prey: list(p.prey) })] : []),
+  ];
   const crop = (p: Plant) =>
     p.crop
       ? t("cropValue", {
@@ -66,6 +68,20 @@ export default async function PlantsPage(
     }
     if (coolsBy !== null && kgPerCycle !== null) {
       lines.push(t("cools", { kg: n(kgPerCycle), degrees: n(coolsBy) }));
+    }
+    const { wild, replanted } = p.air;
+    if (wild !== null) {
+      lines.push(
+        t("exchangeWild", { takes: n(wild.takes), gives: n(wild.gives) }),
+      );
+    }
+    if (replanted !== null) {
+      lines.push(
+        t("exchangeReplanted", {
+          takes: n(replanted.takes),
+          gives: n(replanted.gives),
+        }),
+      );
     }
     return lines;
   };
