@@ -69,7 +69,8 @@ game settings that differ from the default, and each asteroid by the game's name
   repeats every `worldUVScale` cells (`liquidUVScale` for the patterns); the gas picture's repeat is our own choice.
   The textured ground with its rounded edges draws over all of it.
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
-- A click on a cell: its element by the game's name (or Vacuum), its biome, and what is built there.
+- A click on the ground opens nothing, as on the Valheim map: the page passes the viewer no `describe`, so panning
+  and clicking never raise a card. The cursor's cell shows in the corner (`onCursor`, `pages.map.cursor`).
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
   rolled average, eruption and rest, and, for water, natural gas and hydrogen, what its average feeds (Electrolyzers,
   generators). Other places are named by react-intl messages (`pages.map.places.*`).

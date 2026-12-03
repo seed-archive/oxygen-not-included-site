@@ -20,7 +20,6 @@ import {
   withSwitches,
   withWorld,
 } from "@seed-archive/map/address";
-import type { Card } from "@seed-archive/map/card";
 import { MapClient, type World } from "@seed-archive/map/client";
 import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
@@ -30,22 +29,13 @@ import { SeedSettings } from "@/components/oni/SeedSettings";
 import {
   decodePlaces,
   DEVICES,
-  ELEMENT_NAMES,
   GEYSER_NAMES,
   type Geyser,
   moduleUrl,
   SEEDS,
   WORLD_NAMES,
 } from "@/lib/oni/generator";
-import {
-  BIOMES,
-  ELEMENTS,
-  mapPalette,
-  mapTextures,
-  SPACE,
-  STRUCTURES,
-  xrayPalette,
-} from "@/lib/oni/palette";
+import { mapPalette, mapTextures, SPACE, xrayPalette } from "@/lib/oni/palette";
 import {
   CYCLE_SECONDS,
   DUPLICANT_OXYGEN,
@@ -231,40 +221,6 @@ export function MapScreen() {
     [worlds, index],
   );
 
-  const describe = useCallback(
-    async (x: number, y: number): Promise<Card | null> => {
-      if (!client || !seed) {
-        return null;
-      }
-      const [element, biome, built] = await client.point(seed, index, x, y);
-      if (!biome) {
-        return null;
-      }
-      const lines = [
-        t("pages.map.inBiome", {
-          biome: t(`pages.map.biomes.${BIOMES[biome - 1]}`),
-        }),
-      ];
-      if (built) {
-        lines.push(
-          t("pages.map.built", {
-            name: t(
-              `pages.map.structures.${STRUCTURES[built - ELEMENTS.length - 1]}`,
-            ),
-          }),
-        );
-      }
-      return {
-        title: element
-          ? ELEMENT_NAMES[ELEMENTS[element - 1]]
-          : t("pages.map.vacuum"),
-        meta: `x ${Math.floor(x)}, y ${Math.floor(y)}`,
-        lines,
-      };
-    },
-    [client, seed, index, t],
-  );
-
   const go = (query: string) =>
     router.replace(`${pathname}?${query}`, { scroll: false });
 
@@ -299,7 +255,6 @@ export function MapScreen() {
           overlays={OVERLAYS}
           visible={xray ? XRAY_ON : XRAY_OFF}
           markers={markers}
-          describe={describe}
           ruler={false}
           focus={focus}
           pinsKey="oxygen-not-included-pins"
