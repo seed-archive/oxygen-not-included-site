@@ -65,7 +65,9 @@
       "count": "{count, plural, =0 {No recipe fits} one {# recipe} other {# recipes}}",
       "showMore": "Show {count} more",
       "showMade": "Show these recipes",
-      "showUsed": "Show recipes with it"
+      "showUsed": "Show recipes with it",
+      "result": "Result",
+      "ingredients": "Ingredients"
     }
   },
   "pages": {
