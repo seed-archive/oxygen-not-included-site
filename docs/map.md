@@ -97,7 +97,12 @@ game settings that differ from the default, and each asteroid by the game's name
   pixel), flattened by the page to six numbers a kind with six zeros for a kind with no picture. Each asteroid's
   pictures come from the generator's `sprites` call, four numbers each (kind, x, y, orientation), and go to the
   viewer as `places`. The viewer draws them where a cell is at least 4 screen pixels, over the liquids and
-  gases and under the textured ground, so rock hides what it buries.
+  gases and under the textured ground, so rock hides what it buries. Tiles, back walls, windows, doors and
+  ladders are pictures too (wires and pipes stay x-ray squares): a tile's or ladder's picture is the variant
+  for its neighbours of the same kind, which the generator picks, its boxes following the kinds' own
+  (`connected` in `sprites.json`). `layers` (`@seed-archive/map` 1.18.0, one a box) puts a back wall or window
+  behind the liquids and gases (0) and a tile over the textured ground (2), so a one-row floor shows; anything
+  else is a building (1).
 - X-ray: the generator's overlay layer 1. With the switch on, the veil (byte 1, `XRAY_VEIL`, passed as the
   overlay's `veil`) darkens only the textured ground along its rounded edges, the pictures draw over it, and the
   cells a wall, tile, door, ladder, wire or pipe covers are drawn light grey over everything. Liquids, gases and
