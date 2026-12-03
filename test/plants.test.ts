@@ -38,6 +38,12 @@ describe("the plants table", () => {
     expect(arbor[0].crop?.products[0].item).toEqual("Wood");
   });
 
+  it("finds a plant a world's features or points of interest place", () => {
+    // Rime's biomes hold no Waterweed; what its global features and its
+    // template rules place does.
+    expect(plant("Waterweed").worlds).toContain("Rime");
+  });
+
   it("names a plant's seed as the game does", () => {
     // BasicFabricMaterialPlantConfig registers its seed inside its own
     // prefab: "Thimble Reed Seed", never its id.
