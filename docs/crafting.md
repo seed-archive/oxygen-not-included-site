@@ -37,9 +37,16 @@ asteroid holds, what makes it, what it goes into, and the site's facts (an eleme
 holds it). The finder lists only the chosen fabricators' recipes; a card and its tree read the whole book. `?want=`
 and `?have=` start the finder.
 
+## Pictures
+
+Every slot (the finder, a card, a tree, a row of Buildings and Elements) shows the game's own picture of its item:
+three sheets, `public/crafting/{buildings,items,elements}.png`, and each id's sheet and tile in `lib/oni/icons.json`,
+all written by the Oxygen Not Included generator from the game's animations. `lib/crafting.ts` gives each item its
+`icon` and `SHEETS` the three sheets, so a page loads only the sheets its slots show. An item with no picture
+(a tag such as Compostable, a worn suit) keeps an empty slot.
+
 ## Limits
 
-- No pictures yet: a slot shows the item's name.
 - Raw is what the worldgen bands of a biome place or a geyser emits; what other sources bring is not counted.
 - A tree takes the first recipe that makes an item as its main product; the book lists the fabricators' recipes first.
 

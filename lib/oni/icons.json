@@ -1,0 +1,2597 @@
+{
+  "columns": 16,
+  "tiles": {
+    "AdvancedApothecary": {
+      "sheet": "buildings",
+      "tile": 0
+    },
+    "AdvancedCraftingTable": {
+      "sheet": "buildings",
+      "tile": 1
+    },
+    "AdvancedCure": {
+      "sheet": "items",
+      "tile": 0
+    },
+    "AdvancedDoctorStation": {
+      "sheet": "buildings",
+      "tile": 2
+    },
+    "AdvancedResearchCenter": {
+      "sheet": "buildings",
+      "tile": 3
+    },
+    "AirBorneCritterCondo": {
+      "sheet": "buildings",
+      "tile": 4
+    },
+    "AirConditioner": {
+      "sheet": "buildings",
+      "tile": 5
+    },
+    "AirFilter": {
+      "sheet": "buildings",
+      "tile": 6
+    },
+    "Algae": {
+      "sheet": "elements",
+      "tile": 0
+    },
+    "AlgaeDistillery": {
+      "sheet": "buildings",
+      "tile": 7
+    },
+    "AlgaeHabitat": {
+      "sheet": "buildings",
+      "tile": 8
+    },
+    "Aluminum": {
+      "sheet": "elements",
+      "tile": 1
+    },
+    "AluminumOre": {
+      "sheet": "elements",
+      "tile": 2
+    },
+    "Amber": {
+      "sheet": "elements",
+      "tile": 3
+    },
+    "Antihistamine": {
+      "sheet": "items",
+      "tile": 1
+    },
+    "Apothecary": {
+      "sheet": "buildings",
+      "tile": 9
+    },
+    "ArcadeMachine": {
+      "sheet": "buildings",
+      "tile": 10
+    },
+    "ArtifactAnalysisStation": {
+      "sheet": "buildings",
+      "tile": 11
+    },
+    "AstronautTrainingCenter": {
+      "sheet": "buildings",
+      "tile": 12
+    },
+    "Atmo_Suit": {
+      "sheet": "items",
+      "tile": 2
+    },
+    "AutoMiner": {
+      "sheet": "buildings",
+      "tile": 13
+    },
+    "Basalt": {
+      "sheet": "elements",
+      "tile": 4
+    },
+    "BasicBooster": {
+      "sheet": "items",
+      "tile": 3
+    },
+    "BasicCure": {
+      "sheet": "items",
+      "tile": 4
+    },
+    "BasicFabric": {
+      "sheet": "items",
+      "tile": 5
+    },
+    "BasicPlantBar": {
+      "sheet": "items",
+      "tile": 6
+    },
+    "BasicPlantFood": {
+      "sheet": "items",
+      "tile": 7
+    },
+    "BasicRadPill": {
+      "sheet": "items",
+      "tile": 8
+    },
+    "BasicSingleHarvestPlantSeed": {
+      "sheet": "items",
+      "tile": 9
+    },
+    "Battery": {
+      "sheet": "buildings",
+      "tile": 14
+    },
+    "BatteryMedium": {
+      "sheet": "buildings",
+      "tile": 15
+    },
+    "BatteryModule": {
+      "sheet": "buildings",
+      "tile": 16
+    },
+    "BatterySmart": {
+      "sheet": "buildings",
+      "tile": 17
+    },
+    "BeachChair": {
+      "sheet": "buildings",
+      "tile": 18
+    },
+    "BeanPlantSeed": {
+      "sheet": "items",
+      "tile": 10
+    },
+    "Bed": {
+      "sheet": "buildings",
+      "tile": 19
+    },
+    "BerryPie": {
+      "sheet": "items",
+      "tile": 11
+    },
+    "BiodieselEngine": {
+      "sheet": "buildings",
+      "tile": 20
+    },
+    "BleachStone": {
+      "sheet": "elements",
+      "tile": 5
+    },
+    "BottleEmptier": {
+      "sheet": "buildings",
+      "tile": 21
+    },
+    "BottleEmptierConduitGas": {
+      "sheet": "buildings",
+      "tile": 22
+    },
+    "BottleEmptierConduitLiquid": {
+      "sheet": "buildings",
+      "tile": 23
+    },
+    "BottleEmptierGas": {
+      "sheet": "buildings",
+      "tile": 24
+    },
+    "Brine": {
+      "sheet": "elements",
+      "tile": 6
+    },
+    "BrineIce": {
+      "sheet": "elements",
+      "tile": 7
+    },
+    "BunkerDoor": {
+      "sheet": "buildings",
+      "tile": 25
+    },
+    "BunkerTile": {
+      "sheet": "buildings",
+      "tile": 26
+    },
+    "Burger": {
+      "sheet": "items",
+      "tile": 12
+    },
+    "ButterflyFood": {
+      "sheet": "items",
+      "tile": 13
+    },
+    "ButterflyPlantSeed": {
+      "sheet": "items",
+      "tile": 14
+    },
+    "CO2Engine": {
+      "sheet": "buildings",
+      "tile": 27
+    },
+    "CO2Scrubber": {
+      "sheet": "buildings",
+      "tile": 28
+    },
+    "Campfire": {
+      "sheet": "buildings",
+      "tile": 29
+    },
+    "Canvas": {
+      "sheet": "buildings",
+      "tile": 30
+    },
+    "CanvasTall": {
+      "sheet": "buildings",
+      "tile": 31
+    },
+    "CanvasWide": {
+      "sheet": "buildings",
+      "tile": 32
+    },
+    "Carbon": {
+      "sheet": "elements",
+      "tile": 8
+    },
+    "CarbonDioxide": {
+      "sheet": "elements",
+      "tile": 9
+    },
+    "CargoBay": {
+      "sheet": "buildings",
+      "tile": 33
+    },
+    "CarpetTile": {
+      "sheet": "buildings",
+      "tile": 34
+    },
+    "Carrot": {
+      "sheet": "items",
+      "tile": 15
+    },
+    "CeilingFossilSculpture": {
+      "sheet": "buildings",
+      "tile": 35
+    },
+    "CeilingLight": {
+      "sheet": "buildings",
+      "tile": 36
+    },
+    "Ceramic": {
+      "sheet": "elements",
+      "tile": 10
+    },
+    "Checkpoint": {
+      "sheet": "buildings",
+      "tile": 37
+    },
+    "ChemicalRefinery": {
+      "sheet": "buildings",
+      "tile": 38
+    },
+    "Chlorinator": {
+      "sheet": "buildings",
+      "tile": 39
+    },
+    "ChlorineGas": {
+      "sheet": "elements",
+      "tile": 11
+    },
+    "Cinnabar": {
+      "sheet": "elements",
+      "tile": 12
+    },
+    "Clay": {
+      "sheet": "elements",
+      "tile": 13
+    },
+    "ClothingAlterationStation": {
+      "sheet": "buildings",
+      "tile": 40
+    },
+    "ClothingFabricator": {
+      "sheet": "buildings",
+      "tile": 41
+    },
+    "ClusterTelescope": {
+      "sheet": "buildings",
+      "tile": 42
+    },
+    "ClusterTelescopeEnclosed": {
+      "sheet": "buildings",
+      "tile": 43
+    },
+    "Cobalt": {
+      "sheet": "elements",
+      "tile": 14
+    },
+    "Cobaltite": {
+      "sheet": "elements",
+      "tile": 15
+    },
+    "ColdWheatBread": {
+      "sheet": "items",
+      "tile": 16
+    },
+    "ColdWheatSeed": {
+      "sheet": "items",
+      "tile": 17
+    },
+    "CometDetector": {
+      "sheet": "buildings",
+      "tile": 44
+    },
+    "CommandModule": {
+      "sheet": "buildings",
+      "tile": 45
+    },
+    "Compost": {
+      "sheet": "buildings",
+      "tile": 46
+    },
+    "ContactConductivePipeBridge": {
+      "sheet": "buildings",
+      "tile": 47
+    },
+    "ContaminatedOxygen": {
+      "sheet": "elements",
+      "tile": 16
+    },
+    "CookedEgg": {
+      "sheet": "items",
+      "tile": 18
+    },
+    "CookedFish": {
+      "sheet": "items",
+      "tile": 19
+    },
+    "CookedMeat": {
+      "sheet": "items",
+      "tile": 20
+    },
+    "CookedPikeapple": {
+      "sheet": "items",
+      "tile": 21
+    },
+    "CookingStation": {
+      "sheet": "buildings",
+      "tile": 48
+    },
+    "Copper": {
+      "sheet": "elements",
+      "tile": 17
+    },
+    "Coquina": {
+      "sheet": "elements",
+      "tile": 18
+    },
+    "Corallium": {
+      "sheet": "elements",
+      "tile": 19
+    },
+    "CornerMoulding": {
+      "sheet": "buildings",
+      "tile": 49
+    },
+    "CosmicResearchCenter": {
+      "sheet": "buildings",
+      "tile": 50
+    },
+    "CrabShell": {
+      "sheet": "items",
+      "tile": 22
+    },
+    "CrabWoodShell": {
+      "sheet": "items",
+      "tile": 23
+    },
+    "CraftingTable": {
+      "sheet": "buildings",
+      "tile": 51
+    },
+    "CreatureAirTrap": {
+      "sheet": "buildings",
+      "tile": 52
+    },
+    "CreatureFeeder": {
+      "sheet": "buildings",
+      "tile": 53
+    },
+    "CreatureGroundTrap": {
+      "sheet": "buildings",
+      "tile": 54
+    },
+    "CritterCondo": {
+      "sheet": "buildings",
+      "tile": 55
+    },
+    "CritterDropOff": {
+      "sheet": "buildings",
+      "tile": 56
+    },
+    "CritterPickUp": {
+      "sheet": "buildings",
+      "tile": 57
+    },
+    "CrownMoulding": {
+      "sheet": "buildings",
+      "tile": 58
+    },
+    "CrudeOil": {
+      "sheet": "elements",
+      "tile": 20
+    },
+    "Cuprite": {
+      "sheet": "elements",
+      "tile": 21
+    },
+    "Curry": {
+      "sheet": "items",
+      "tile": 24
+    },
+    "DLC1CosmicResearchCenter": {
+      "sheet": "buildings",
+      "tile": 59
+    },
+    "DataMiner": {
+      "sheet": "buildings",
+      "tile": 60
+    },
+    "DecontaminationShower": {
+      "sheet": "buildings",
+      "tile": 61
+    },
+    "DeepFriedFish": {
+      "sheet": "items",
+      "tile": 25
+    },
+    "DeepFriedNosh": {
+      "sheet": "items",
+      "tile": 26
+    },
+    "DeepFriedShellfish": {
+      "sheet": "items",
+      "tile": 27
+    },
+    "Deepfryer": {
+      "sheet": "buildings",
+      "tile": 62
+    },
+    "DehydratedBerryPie": {
+      "sheet": "items",
+      "tile": 28
+    },
+    "DehydratedCurry": {
+      "sheet": "items",
+      "tile": 29
+    },
+    "DehydratedFoodPackage": {
+      "sheet": "items",
+      "tile": 30
+    },
+    "DehydratedMushroomWrap": {
+      "sheet": "items",
+      "tile": 31
+    },
+    "DehydratedQuiche": {
+      "sheet": "items",
+      "tile": 32
+    },
+    "DehydratedSalsa": {
+      "sheet": "items",
+      "tile": 33
+    },
+    "DehydratedSpiceBread": {
+      "sheet": "items",
+      "tile": 34
+    },
+    "DehydratedSpicyTofu": {
+      "sheet": "items",
+      "tile": 35
+    },
+    "DehydratedSurfAndTurf": {
+      "sheet": "items",
+      "tile": 36
+    },
+    "DepletedUranium": {
+      "sheet": "elements",
+      "tile": 22
+    },
+    "Desalinator": {
+      "sheet": "buildings",
+      "tile": 63
+    },
+    "DevGenerator": {
+      "sheet": "buildings",
+      "tile": 64
+    },
+    "DevHEPSpawner": {
+      "sheet": "buildings",
+      "tile": 65
+    },
+    "DevHeater": {
+      "sheet": "buildings",
+      "tile": 66
+    },
+    "DevLifeSupport": {
+      "sheet": "buildings",
+      "tile": 67
+    },
+    "DevLightGenerator": {
+      "sheet": "buildings",
+      "tile": 68
+    },
+    "DevPumpGas": {
+      "sheet": "buildings",
+      "tile": 69
+    },
+    "DevPumpLiquid": {
+      "sheet": "buildings",
+      "tile": 70
+    },
+    "DevPumpSolid": {
+      "sheet": "buildings",
+      "tile": 71
+    },
+    "DevRadiationGenerator": {
+      "sheet": "buildings",
+      "tile": 72
+    },
+    "DewDrip": {
+      "sheet": "items",
+      "tile": 37
+    },
+    "Diamond": {
+      "sheet": "elements",
+      "tile": 23
+    },
+    "DiamondPress": {
+      "sheet": "buildings",
+      "tile": 73
+    },
+    "DiningTable": {
+      "sheet": "buildings",
+      "tile": 74
+    },
+    "DinosaurMeat": {
+      "sheet": "items",
+      "tile": 38
+    },
+    "Dirt": {
+      "sheet": "elements",
+      "tile": 24
+    },
+    "DirtyIce": {
+      "sheet": "elements",
+      "tile": 25
+    },
+    "DirtyWater": {
+      "sheet": "elements",
+      "tile": 26
+    },
+    "DisposableElectrobank_RawMetal": {
+      "sheet": "items",
+      "tile": 39
+    },
+    "DisposableElectrobank_UraniumOre": {
+      "sheet": "items",
+      "tile": 40
+    },
+    "DoctorStation": {
+      "sheet": "buildings",
+      "tile": 75
+    },
+    "Door": {
+      "sheet": "buildings",
+      "tile": 76
+    },
+    "DrySuit": {
+      "sheet": "items",
+      "tile": 41
+    },
+    "Edamame": {
+      "sheet": "items",
+      "tile": 42
+    },
+    "EggCracker": {
+      "sheet": "buildings",
+      "tile": 77
+    },
+    "EggIncubator": {
+      "sheet": "buildings",
+      "tile": 78
+    },
+    "EggShell": {
+      "sheet": "items",
+      "tile": 43
+    },
+    "ElectrobankCharger": {
+      "sheet": "buildings",
+      "tile": 79
+    },
+    "Electrolyzer": {
+      "sheet": "buildings",
+      "tile": 80
+    },
+    "Electrum": {
+      "sheet": "elements",
+      "tile": 27
+    },
+    "EmptyElectrobank": {
+      "sheet": "items",
+      "tile": 44
+    },
+    "EnrichedUranium": {
+      "sheet": "elements",
+      "tile": 28
+    },
+    "EspressoMachine": {
+      "sheet": "buildings",
+      "tile": 81
+    },
+    "Ethanol": {
+      "sheet": "elements",
+      "tile": 29
+    },
+    "EthanolDistillery": {
+      "sheet": "buildings",
+      "tile": 82
+    },
+    "ExobaseHeadquarters": {
+      "sheet": "buildings",
+      "tile": 83
+    },
+    "ExteriorWall": {
+      "sheet": "buildings",
+      "tile": 84
+    },
+    "FabricatedWood": {
+      "sheet": "elements",
+      "tile": 30
+    },
+    "FabricatedWoodMaker": {
+      "sheet": "buildings",
+      "tile": 85
+    },
+    "FarmStation": {
+      "sheet": "buildings",
+      "tile": 86
+    },
+    "FarmTile": {
+      "sheet": "buildings",
+      "tile": 87
+    },
+    "FeatherFabric": {
+      "sheet": "items",
+      "tile": 45
+    },
+    "FernFood": {
+      "sheet": "items",
+      "tile": 46
+    },
+    "Fertilizer": {
+      "sheet": "elements",
+      "tile": 31
+    },
+    "FertilizerMaker": {
+      "sheet": "buildings",
+      "tile": 88
+    },
+    "FirePole": {
+      "sheet": "buildings",
+      "tile": 89
+    },
+    "FishDeliveryPoint": {
+      "sheet": "buildings",
+      "tile": 90
+    },
+    "FishFeeder": {
+      "sheet": "buildings",
+      "tile": 91
+    },
+    "FishFood": {
+      "sheet": "items",
+      "tile": 47
+    },
+    "FishMeat": {
+      "sheet": "items",
+      "tile": 48
+    },
+    "FishMilk": {
+      "sheet": "elements",
+      "tile": 32
+    },
+    "FishMilkIce": {
+      "sheet": "elements",
+      "tile": 33
+    },
+    "FishPickUp": {
+      "sheet": "buildings",
+      "tile": 92
+    },
+    "FloorLamp": {
+      "sheet": "buildings",
+      "tile": 93
+    },
+    "FloorSwitch": {
+      "sheet": "buildings",
+      "tile": 94
+    },
+    "FlowerVase": {
+      "sheet": "buildings",
+      "tile": 95
+    },
+    "FlowerVaseHanging": {
+      "sheet": "buildings",
+      "tile": 96
+    },
+    "FlowerVaseHangingFancy": {
+      "sheet": "buildings",
+      "tile": 97
+    },
+    "FlowerVaseWall": {
+      "sheet": "buildings",
+      "tile": 98
+    },
+    "FlushToilet": {
+      "sheet": "buildings",
+      "tile": 99
+    },
+    "FoodDehydrator": {
+      "sheet": "buildings",
+      "tile": 100
+    },
+    "FoodRehydrator": {
+      "sheet": "buildings",
+      "tile": 101
+    },
+    "FoolsGold": {
+      "sheet": "elements",
+      "tile": 34
+    },
+    "ForgeTools": {
+      "sheet": "buildings",
+      "tile": 102
+    },
+    "Fossil": {
+      "sheet": "elements",
+      "tile": 35
+    },
+    "FossilDig": {
+      "sheet": "buildings",
+      "tile": 103
+    },
+    "FossilSculpture": {
+      "sheet": "buildings",
+      "tile": 104
+    },
+    "FriedMushBar": {
+      "sheet": "items",
+      "tile": 49
+    },
+    "FriedMushroom": {
+      "sheet": "items",
+      "tile": 50
+    },
+    "FriesCarrot": {
+      "sheet": "items",
+      "tile": 51
+    },
+    "FrozenInk": {
+      "sheet": "elements",
+      "tile": 36
+    },
+    "FruitCake": {
+      "sheet": "items",
+      "tile": 52
+    },
+    "Fullerene": {
+      "sheet": "elements",
+      "tile": 37
+    },
+    "Funky_Vest": {
+      "sheet": "items",
+      "tile": 53
+    },
+    "Galena": {
+      "sheet": "elements",
+      "tile": 38
+    },
+    "Gantry": {
+      "sheet": "buildings",
+      "tile": 105
+    },
+    "GarbageElectrobank": {
+      "sheet": "items",
+      "tile": 54
+    },
+    "GardenFoodPlantFood": {
+      "sheet": "items",
+      "tile": 55
+    },
+    "GasBottler": {
+      "sheet": "buildings",
+      "tile": 106
+    },
+    "GasCargoBay": {
+      "sheet": "buildings",
+      "tile": 107
+    },
+    "GasCargoBaySmall": {
+      "sheet": "buildings",
+      "tile": 108
+    },
+    "GasConduit": {
+      "sheet": "buildings",
+      "tile": 109
+    },
+    "GasConduitBridge": {
+      "sheet": "buildings",
+      "tile": 110
+    },
+    "GasConduitDiseaseSensor": {
+      "sheet": "buildings",
+      "tile": 111
+    },
+    "GasConduitElementSensor": {
+      "sheet": "buildings",
+      "tile": 112
+    },
+    "GasConduitRadiant": {
+      "sheet": "buildings",
+      "tile": 113
+    },
+    "GasConduitTemperatureSensor": {
+      "sheet": "buildings",
+      "tile": 114
+    },
+    "GasFilter": {
+      "sheet": "buildings",
+      "tile": 115
+    },
+    "GasLimitValve": {
+      "sheet": "buildings",
+      "tile": 116
+    },
+    "GasLogicValve": {
+      "sheet": "buildings",
+      "tile": 117
+    },
+    "GasMiniPump": {
+      "sheet": "buildings",
+      "tile": 118
+    },
+    "GasPermeableMembrane": {
+      "sheet": "buildings",
+      "tile": 119
+    },
+    "GasPump": {
+      "sheet": "buildings",
+      "tile": 120
+    },
+    "GasReservoir": {
+      "sheet": "buildings",
+      "tile": 121
+    },
+    "GasValve": {
+      "sheet": "buildings",
+      "tile": 122
+    },
+    "GasVent": {
+      "sheet": "buildings",
+      "tile": 123
+    },
+    "GasVentHighPressure": {
+      "sheet": "buildings",
+      "tile": 124
+    },
+    "Generator": {
+      "sheet": "buildings",
+      "tile": 125
+    },
+    "GeneticAnalysisStation": {
+      "sheet": "buildings",
+      "tile": 126
+    },
+    "GeoTuner": {
+      "sheet": "buildings",
+      "tile": 127
+    },
+    "GingerConfig": {
+      "sheet": "items",
+      "tile": 56
+    },
+    "Glass": {
+      "sheet": "elements",
+      "tile": 39
+    },
+    "GlassCeilingLight": {
+      "sheet": "buildings",
+      "tile": 128
+    },
+    "GlassExteriorWall": {
+      "sheet": "buildings",
+      "tile": 129
+    },
+    "GlassForge": {
+      "sheet": "buildings",
+      "tile": 130
+    },
+    "GlassTile": {
+      "sheet": "buildings",
+      "tile": 131
+    },
+    "Gold": {
+      "sheet": "elements",
+      "tile": 40
+    },
+    "GoldAmalgam": {
+      "sheet": "elements",
+      "tile": 41
+    },
+    "GoldBellyCrown": {
+      "sheet": "items",
+      "tile": 57
+    },
+    "GourmetCookingStation": {
+      "sheet": "buildings",
+      "tile": 132
+    },
+    "Granite": {
+      "sheet": "elements",
+      "tile": 42
+    },
+    "Graphite": {
+      "sheet": "elements",
+      "tile": 43
+    },
+    "Grave": {
+      "sheet": "buildings",
+      "tile": 133
+    },
+    "GrilledPrickleFruit": {
+      "sheet": "items",
+      "tile": 58
+    },
+    "GunkEmptier": {
+      "sheet": "buildings",
+      "tile": 134
+    },
+    "HEPBattery": {
+      "sheet": "buildings",
+      "tile": 135
+    },
+    "HEPBridgeTile": {
+      "sheet": "buildings",
+      "tile": 136
+    },
+    "HandSanitizer": {
+      "sheet": "buildings",
+      "tile": 137
+    },
+    "HardPolypropylene": {
+      "sheet": "elements",
+      "tile": 44
+    },
+    "HardSkinBerry": {
+      "sheet": "items",
+      "tile": 59
+    },
+    "HighEnergyParticleRedirector": {
+      "sheet": "buildings",
+      "tile": 138
+    },
+    "HighEnergyParticleSpawner": {
+      "sheet": "buildings",
+      "tile": 139
+    },
+    "HighWattageWire": {
+      "sheet": "buildings",
+      "tile": 140
+    },
+    "HotTub": {
+      "sheet": "buildings",
+      "tile": 141
+    },
+    "Hydrogen": {
+      "sheet": "elements",
+      "tile": 45
+    },
+    "HydrogenEngine": {
+      "sheet": "buildings",
+      "tile": 142
+    },
+    "HydrogenGenerator": {
+      "sheet": "buildings",
+      "tile": 143
+    },
+    "HydroponicFarm": {
+      "sheet": "buildings",
+      "tile": 144
+    },
+    "Ice": {
+      "sheet": "elements",
+      "tile": 46
+    },
+    "IceBellyPoop": {
+      "sheet": "items",
+      "tile": 60
+    },
+    "IceCooledFan": {
+      "sheet": "buildings",
+      "tile": 145
+    },
+    "IceKettle": {
+      "sheet": "buildings",
+      "tile": 146
+    },
+    "IceMachine": {
+      "sheet": "buildings",
+      "tile": 147
+    },
+    "IceSculpture": {
+      "sheet": "buildings",
+      "tile": 148
+    },
+    "IgneousRock": {
+      "sheet": "elements",
+      "tile": 47
+    },
+    "InsulatedDoor": {
+      "sheet": "buildings",
+      "tile": 149
+    },
+    "InsulatedGasConduit": {
+      "sheet": "buildings",
+      "tile": 150
+    },
+    "InsulatedLiquidConduit": {
+      "sheet": "buildings",
+      "tile": 151
+    },
+    "InsulationTile": {
+      "sheet": "buildings",
+      "tile": 152
+    },
+    "IntermediateBooster": {
+      "sheet": "items",
+      "tile": 61
+    },
+    "IntermediateCure": {
+      "sheet": "items",
+      "tile": 62
+    },
+    "IntermediateRadPill": {
+      "sheet": "items",
+      "tile": 63
+    },
+    "Iridium": {
+      "sheet": "elements",
+      "tile": 48
+    },
+    "Iron": {
+      "sheet": "elements",
+      "tile": 49
+    },
+    "IronOre": {
+      "sheet": "elements",
+      "tile": 50
+    },
+    "Isoresin": {
+      "sheet": "elements",
+      "tile": 51
+    },
+    "ItemPedestal": {
+      "sheet": "buildings",
+      "tile": 153
+    },
+    "JetSuitLocker": {
+      "sheet": "buildings",
+      "tile": 154
+    },
+    "JetSuitMarker": {
+      "sheet": "buildings",
+      "tile": 155
+    },
+    "Jet_Suit": {
+      "sheet": "items",
+      "tile": 64
+    },
+    "Juicer": {
+      "sheet": "buildings",
+      "tile": 156
+    },
+    "Katairite": {
+      "sheet": "elements",
+      "tile": 52
+    },
+    "Kelp": {
+      "sheet": "items",
+      "tile": 65
+    },
+    "KeroseneEngine": {
+      "sheet": "buildings",
+      "tile": 157
+    },
+    "Kiln": {
+      "sheet": "buildings",
+      "tile": 158
+    },
+    "KitchenTools": {
+      "sheet": "buildings",
+      "tile": 159
+    },
+    "Ladder": {
+      "sheet": "buildings",
+      "tile": 160
+    },
+    "LadderBed": {
+      "sheet": "buildings",
+      "tile": 161
+    },
+    "LadderFast": {
+      "sheet": "buildings",
+      "tile": 162
+    },
+    "LandingBeacon": {
+      "sheet": "buildings",
+      "tile": 163
+    },
+    "LargeBackwallFarm": {
+      "sheet": "buildings",
+      "tile": 164
+    },
+    "LargeElectrobankDischarger": {
+      "sheet": "buildings",
+      "tile": 165
+    },
+    "Latex": {
+      "sheet": "elements",
+      "tile": 53
+    },
+    "Lead": {
+      "sheet": "elements",
+      "tile": 54
+    },
+    "LeadSuitLocker": {
+      "sheet": "buildings",
+      "tile": 166
+    },
+    "LeadSuitMarker": {
+      "sheet": "buildings",
+      "tile": 167
+    },
+    "Lead_Suit": {
+      "sheet": "items",
+      "tile": 66
+    },
+    "Lettuce": {
+      "sheet": "items",
+      "tile": 67
+    },
+    "LightBugOrangeEgg": {
+      "sheet": "items",
+      "tile": 68
+    },
+    "Lime": {
+      "sheet": "elements",
+      "tile": 55
+    },
+    "LiquidBottler": {
+      "sheet": "buildings",
+      "tile": 168
+    },
+    "LiquidCargoBay": {
+      "sheet": "buildings",
+      "tile": 169
+    },
+    "LiquidCargoBaySmall": {
+      "sheet": "buildings",
+      "tile": 170
+    },
+    "LiquidConditioner": {
+      "sheet": "buildings",
+      "tile": 171
+    },
+    "LiquidConduit": {
+      "sheet": "buildings",
+      "tile": 172
+    },
+    "LiquidConduitBridge": {
+      "sheet": "buildings",
+      "tile": 173
+    },
+    "LiquidConduitDiseaseSensor": {
+      "sheet": "buildings",
+      "tile": 174
+    },
+    "LiquidConduitElementSensor": {
+      "sheet": "buildings",
+      "tile": 175
+    },
+    "LiquidConduitRadiant": {
+      "sheet": "buildings",
+      "tile": 176
+    },
+    "LiquidConduitTemperatureSensor": {
+      "sheet": "buildings",
+      "tile": 177
+    },
+    "LiquidFilter": {
+      "sheet": "buildings",
+      "tile": 178
+    },
+    "LiquidFuelTank": {
+      "sheet": "buildings",
+      "tile": 179
+    },
+    "LiquidGunk": {
+      "sheet": "elements",
+      "tile": 56
+    },
+    "LiquidHeater": {
+      "sheet": "buildings",
+      "tile": 180
+    },
+    "LiquidLimitValve": {
+      "sheet": "buildings",
+      "tile": 181
+    },
+    "LiquidLogicValve": {
+      "sheet": "buildings",
+      "tile": 182
+    },
+    "LiquidMiniPump": {
+      "sheet": "buildings",
+      "tile": 183
+    },
+    "LiquidPump": {
+      "sheet": "buildings",
+      "tile": 184
+    },
+    "LiquidPumpingStation": {
+      "sheet": "buildings",
+      "tile": 185
+    },
+    "LiquidReservoir": {
+      "sheet": "buildings",
+      "tile": 186
+    },
+    "LiquidValve": {
+      "sheet": "buildings",
+      "tile": 187
+    },
+    "LiquidVent": {
+      "sheet": "buildings",
+      "tile": 188
+    },
+    "LogicAlarm": {
+      "sheet": "buildings",
+      "tile": 189
+    },
+    "LogicClusterLocationSensor": {
+      "sheet": "buildings",
+      "tile": 190
+    },
+    "LogicCounter": {
+      "sheet": "buildings",
+      "tile": 191
+    },
+    "LogicCritterCountSensor": {
+      "sheet": "buildings",
+      "tile": 192
+    },
+    "LogicDiseaseSensor": {
+      "sheet": "buildings",
+      "tile": 193
+    },
+    "LogicDuplicantSensor": {
+      "sheet": "buildings",
+      "tile": 194
+    },
+    "LogicElementSensorGas": {
+      "sheet": "buildings",
+      "tile": 195
+    },
+    "LogicElementSensorLiquid": {
+      "sheet": "buildings",
+      "tile": 196
+    },
+    "LogicGateAND": {
+      "sheet": "buildings",
+      "tile": 197
+    },
+    "LogicGateBUFFER": {
+      "sheet": "buildings",
+      "tile": 198
+    },
+    "LogicGateDemultiplexer": {
+      "sheet": "buildings",
+      "tile": 199
+    },
+    "LogicGateFILTER": {
+      "sheet": "buildings",
+      "tile": 200
+    },
+    "LogicGateMultiplexer": {
+      "sheet": "buildings",
+      "tile": 201
+    },
+    "LogicGateNOT": {
+      "sheet": "buildings",
+      "tile": 202
+    },
+    "LogicGateOR": {
+      "sheet": "buildings",
+      "tile": 203
+    },
+    "LogicGateXOR": {
+      "sheet": "buildings",
+      "tile": 204
+    },
+    "LogicHEPSensor": {
+      "sheet": "buildings",
+      "tile": 205
+    },
+    "LogicHammer": {
+      "sheet": "buildings",
+      "tile": 206
+    },
+    "LogicInterasteroidReceiver": {
+      "sheet": "buildings",
+      "tile": 207
+    },
+    "LogicInterasteroidSender": {
+      "sheet": "buildings",
+      "tile": 208
+    },
+    "LogicLightSensor": {
+      "sheet": "buildings",
+      "tile": 209
+    },
+    "LogicMemory": {
+      "sheet": "buildings",
+      "tile": 210
+    },
+    "LogicPowerRelay": {
+      "sheet": "buildings",
+      "tile": 211
+    },
+    "LogicPressureSensorGas": {
+      "sheet": "buildings",
+      "tile": 212
+    },
+    "LogicPressureSensorLiquid": {
+      "sheet": "buildings",
+      "tile": 213
+    },
+    "LogicRadiationSensor": {
+      "sheet": "buildings",
+      "tile": 214
+    },
+    "LogicRibbon": {
+      "sheet": "buildings",
+      "tile": 215
+    },
+    "LogicRibbonBridge": {
+      "sheet": "buildings",
+      "tile": 216
+    },
+    "LogicRibbonReader": {
+      "sheet": "buildings",
+      "tile": 217
+    },
+    "LogicRibbonWriter": {
+      "sheet": "buildings",
+      "tile": 218
+    },
+    "LogicSwitch": {
+      "sheet": "buildings",
+      "tile": 219
+    },
+    "LogicTemperatureSensor": {
+      "sheet": "buildings",
+      "tile": 220
+    },
+    "LogicTimeOfDaySensor": {
+      "sheet": "buildings",
+      "tile": 221
+    },
+    "LogicTimerSensor": {
+      "sheet": "buildings",
+      "tile": 222
+    },
+    "LogicWattageSensor": {
+      "sheet": "buildings",
+      "tile": 223
+    },
+    "LogicWire": {
+      "sheet": "buildings",
+      "tile": 224
+    },
+    "LogicWireBridge": {
+      "sheet": "buildings",
+      "tile": 225
+    },
+    "LubricationStick": {
+      "sheet": "items",
+      "tile": 69
+    },
+    "LuxuryBed": {
+      "sheet": "buildings",
+      "tile": 226
+    },
+    "MaficRock": {
+      "sheet": "elements",
+      "tile": 57
+    },
+    "Maki": {
+      "sheet": "items",
+      "tile": 70
+    },
+    "ManualGenerator": {
+      "sheet": "buildings",
+      "tile": 227
+    },
+    "ManualHighEnergyParticleSpawner": {
+      "sheet": "buildings",
+      "tile": 228
+    },
+    "ManualPressureDoor": {
+      "sheet": "buildings",
+      "tile": 229
+    },
+    "MarbleSculpture": {
+      "sheet": "buildings",
+      "tile": 230
+    },
+    "MassageTable": {
+      "sheet": "buildings",
+      "tile": 231
+    },
+    "Meat": {
+      "sheet": "items",
+      "tile": 71
+    },
+    "MechanicalSurfboard": {
+      "sheet": "buildings",
+      "tile": 232
+    },
+    "MedicalCot": {
+      "sheet": "buildings",
+      "tile": 233
+    },
+    "Mercury": {
+      "sheet": "elements",
+      "tile": 58
+    },
+    "MercuryCeilingLight": {
+      "sheet": "buildings",
+      "tile": 234
+    },
+    "MeshTile": {
+      "sheet": "buildings",
+      "tile": 235
+    },
+    "MetalRefinery": {
+      "sheet": "buildings",
+      "tile": 236
+    },
+    "MetalSculpture": {
+      "sheet": "buildings",
+      "tile": 237
+    },
+    "MetalTile": {
+      "sheet": "buildings",
+      "tile": 238
+    },
+    "Methane": {
+      "sheet": "elements",
+      "tile": 59
+    },
+    "MethaneGenerator": {
+      "sheet": "buildings",
+      "tile": 239
+    },
+    "MicrobeMusher": {
+      "sheet": "buildings",
+      "tile": 240
+    },
+    "Milk": {
+      "sheet": "elements",
+      "tile": 60
+    },
+    "MilkFat": {
+      "sheet": "elements",
+      "tile": 61
+    },
+    "MilkFatSeparator": {
+      "sheet": "buildings",
+      "tile": 241
+    },
+    "MilkFeeder": {
+      "sheet": "buildings",
+      "tile": 242
+    },
+    "MilkIce": {
+      "sheet": "elements",
+      "tile": 62
+    },
+    "MilkPress": {
+      "sheet": "buildings",
+      "tile": 243
+    },
+    "MilkingStation": {
+      "sheet": "buildings",
+      "tile": 244
+    },
+    "MineralDeoxidizer": {
+      "sheet": "buildings",
+      "tile": 245
+    },
+    "MiniFridge": {
+      "sheet": "buildings",
+      "tile": 246
+    },
+    "MissileBasic": {
+      "sheet": "items",
+      "tile": 72
+    },
+    "MissileFabricator": {
+      "sheet": "buildings",
+      "tile": 247
+    },
+    "MissileLauncher": {
+      "sheet": "buildings",
+      "tile": 248
+    },
+    "MissileLongRange": {
+      "sheet": "items",
+      "tile": 73
+    },
+    "MissionControl": {
+      "sheet": "buildings",
+      "tile": 249
+    },
+    "MissionControlCluster": {
+      "sheet": "buildings",
+      "tile": 250
+    },
+    "ModularLaunchpadPortBridge": {
+      "sheet": "buildings",
+      "tile": 251
+    },
+    "ModularLaunchpadPortGas": {
+      "sheet": "buildings",
+      "tile": 252
+    },
+    "ModularLaunchpadPortGasUnloader": {
+      "sheet": "buildings",
+      "tile": 253
+    },
+    "ModularLaunchpadPortLiquid": {
+      "sheet": "buildings",
+      "tile": 254
+    },
+    "ModularLaunchpadPortLiquidUnloader": {
+      "sheet": "buildings",
+      "tile": 255
+    },
+    "ModularLaunchpadPortSolid": {
+      "sheet": "buildings",
+      "tile": 256
+    },
+    "ModularLaunchpadPortSolidUnloader": {
+      "sheet": "buildings",
+      "tile": 257
+    },
+    "MoltenGlass": {
+      "sheet": "elements",
+      "tile": 63
+    },
+    "MonumentBottom": {
+      "sheet": "buildings",
+      "tile": 258
+    },
+    "MonumentMiddle": {
+      "sheet": "buildings",
+      "tile": 259
+    },
+    "MonumentTop": {
+      "sheet": "buildings",
+      "tile": 260
+    },
+    "Mucus": {
+      "sheet": "elements",
+      "tile": 64
+    },
+    "Mud": {
+      "sheet": "elements",
+      "tile": 65
+    },
+    "MultiMinionDiningTable": {
+      "sheet": "buildings",
+      "tile": 261
+    },
+    "MurkyBrine": {
+      "sheet": "elements",
+      "tile": 66
+    },
+    "MurkyBrineIce": {
+      "sheet": "elements",
+      "tile": 67
+    },
+    "MushBar": {
+      "sheet": "items",
+      "tile": 74
+    },
+    "Mushroom": {
+      "sheet": "items",
+      "tile": 75
+    },
+    "MushroomSeed": {
+      "sheet": "items",
+      "tile": 76
+    },
+    "MushroomWrap": {
+      "sheet": "items",
+      "tile": 77
+    },
+    "NaturalResin": {
+      "sheet": "elements",
+      "tile": 68
+    },
+    "NaturalSolidResin": {
+      "sheet": "elements",
+      "tile": 69
+    },
+    "Nickel": {
+      "sheet": "elements",
+      "tile": 70
+    },
+    "NickelOre": {
+      "sheet": "elements",
+      "tile": 71
+    },
+    "Nigiri": {
+      "sheet": "items",
+      "tile": 78
+    },
+    "Niobium": {
+      "sheet": "elements",
+      "tile": 72
+    },
+    "Nori": {
+      "sheet": "items",
+      "tile": 79
+    },
+    "NuclearReactor": {
+      "sheet": "buildings",
+      "tile": 262
+    },
+    "NuclearResearchCenter": {
+      "sheet": "buildings",
+      "tile": 263
+    },
+    "ObjectDispenser": {
+      "sheet": "buildings",
+      "tile": 264
+    },
+    "Obsidian": {
+      "sheet": "elements",
+      "tile": 73
+    },
+    "OilChanger": {
+      "sheet": "buildings",
+      "tile": 265
+    },
+    "OilRefinery": {
+      "sheet": "buildings",
+      "tile": 266
+    },
+    "OilWellCap": {
+      "sheet": "buildings",
+      "tile": 267
+    },
+    "OrbitalCargoModule": {
+      "sheet": "buildings",
+      "tile": 268
+    },
+    "OrbitalResearchCenter": {
+      "sheet": "buildings",
+      "tile": 269
+    },
+    "OrbitalResearchDatabank": {
+      "sheet": "items",
+      "tile": 80
+    },
+    "OreScrubber": {
+      "sheet": "buildings",
+      "tile": 270
+    },
+    "Outhouse": {
+      "sheet": "buildings",
+      "tile": 271
+    },
+    "OxidizerTank": {
+      "sheet": "buildings",
+      "tile": 272
+    },
+    "OxidizerTankLiquid": {
+      "sheet": "buildings",
+      "tile": 273
+    },
+    "OxyRock": {
+      "sheet": "elements",
+      "tile": 74
+    },
+    "Oxygen": {
+      "sheet": "elements",
+      "tile": 75
+    },
+    "OxygenMaskLocker": {
+      "sheet": "buildings",
+      "tile": 274
+    },
+    "OxygenMaskMarker": {
+      "sheet": "buildings",
+      "tile": 275
+    },
+    "Oxygen_Mask": {
+      "sheet": "items",
+      "tile": 81
+    },
+    "OxyliteRefinery": {
+      "sheet": "buildings",
+      "tile": 276
+    },
+    "Oxysconce": {
+      "sheet": "buildings",
+      "tile": 277
+    },
+    "PalmWood": {
+      "sheet": "elements",
+      "tile": 76
+    },
+    "Pancakes": {
+      "sheet": "items",
+      "tile": 82
+    },
+    "ParkSign": {
+      "sheet": "buildings",
+      "tile": 278
+    },
+    "Pearl": {
+      "sheet": "elements",
+      "tile": 77
+    },
+    "Peat": {
+      "sheet": "elements",
+      "tile": 78
+    },
+    "PeatGenerator": {
+      "sheet": "buildings",
+      "tile": 279
+    },
+    "Pemmican": {
+      "sheet": "items",
+      "tile": 83
+    },
+    "Petroleum": {
+      "sheet": "elements",
+      "tile": 79
+    },
+    "PetroleumGenerator": {
+      "sheet": "buildings",
+      "tile": 280
+    },
+    "Phonobox": {
+      "sheet": "buildings",
+      "tile": 281
+    },
+    "Phosphorite": {
+      "sheet": "elements",
+      "tile": 80
+    },
+    "PhytoOil": {
+      "sheet": "elements",
+      "tile": 81
+    },
+    "PickledMeal": {
+      "sheet": "items",
+      "tile": 84
+    },
+    "PioneerModule": {
+      "sheet": "buildings",
+      "tile": 282
+    },
+    "PixelPack": {
+      "sheet": "buildings",
+      "tile": 283
+    },
+    "PlantFiber": {
+      "sheet": "items",
+      "tile": 85
+    },
+    "PlanterBox": {
+      "sheet": "buildings",
+      "tile": 284
+    },
+    "PlasticGasket": {
+      "sheet": "items",
+      "tile": 86
+    },
+    "PlasticTile": {
+      "sheet": "buildings",
+      "tile": 285
+    },
+    "Polymerizer": {
+      "sheet": "buildings",
+      "tile": 286
+    },
+    "Polypropylene": {
+      "sheet": "elements",
+      "tile": 82
+    },
+    "PowerControlStation": {
+      "sheet": "buildings",
+      "tile": 287
+    },
+    "PowerTransformer": {
+      "sheet": "buildings",
+      "tile": 288
+    },
+    "PowerTransformerSmall": {
+      "sheet": "buildings",
+      "tile": 289
+    },
+    "PrehistoricPacuFillet": {
+      "sheet": "items",
+      "tile": 87
+    },
+    "PressureDoor": {
+      "sheet": "buildings",
+      "tile": 290
+    },
+    "PrickleFlowerSeed": {
+      "sheet": "items",
+      "tile": 88
+    },
+    "PrickleFruit": {
+      "sheet": "items",
+      "tile": 89
+    },
+    "Quiche": {
+      "sheet": "items",
+      "tile": 90
+    },
+    "RadiationLight": {
+      "sheet": "buildings",
+      "tile": 291
+    },
+    "RailGun": {
+      "sheet": "buildings",
+      "tile": 292
+    },
+    "RailGunPayloadOpener": {
+      "sheet": "buildings",
+      "tile": 293
+    },
+    "RanchStation": {
+      "sheet": "buildings",
+      "tile": 294
+    },
+    "RationBox": {
+      "sheet": "buildings",
+      "tile": 295
+    },
+    "RawEgg": {
+      "sheet": "items",
+      "tile": 91
+    },
+    "ReefGenerator": {
+      "sheet": "buildings",
+      "tile": 296
+    },
+    "RefinedCarbon": {
+      "sheet": "elements",
+      "tile": 83
+    },
+    "RefinedLipid": {
+      "sheet": "elements",
+      "tile": 84
+    },
+    "Refrigerator": {
+      "sheet": "buildings",
+      "tile": 297
+    },
+    "RemoteWorkTerminal": {
+      "sheet": "buildings",
+      "tile": 298
+    },
+    "RemoteWorkerDock": {
+      "sheet": "buildings",
+      "tile": 299
+    },
+    "ResearchArchives": {
+      "sheet": "buildings",
+      "tile": 300
+    },
+    "ResearchCenter": {
+      "sheet": "buildings",
+      "tile": 301
+    },
+    "ResearchDatabank": {
+      "sheet": "items",
+      "tile": 92
+    },
+    "ResearchModule": {
+      "sheet": "buildings",
+      "tile": 302
+    },
+    "ResetSkillsStation": {
+      "sheet": "buildings",
+      "tile": 303
+    },
+    "RoboPilotCommandModule": {
+      "sheet": "buildings",
+      "tile": 304
+    },
+    "RoboPilotModule": {
+      "sheet": "buildings",
+      "tile": 305
+    },
+    "RockCrusher": {
+      "sheet": "buildings",
+      "tile": 306
+    },
+    "RocketControlStation": {
+      "sheet": "buildings",
+      "tile": 307
+    },
+    "RocketInteriorGasInput": {
+      "sheet": "buildings",
+      "tile": 308
+    },
+    "RocketInteriorGasOutput": {
+      "sheet": "buildings",
+      "tile": 309
+    },
+    "RocketInteriorLiquidInput": {
+      "sheet": "buildings",
+      "tile": 310
+    },
+    "RocketInteriorLiquidOutput": {
+      "sheet": "buildings",
+      "tile": 311
+    },
+    "RocketInteriorPowerPlug": {
+      "sheet": "buildings",
+      "tile": 312
+    },
+    "RocketInteriorSolidInput": {
+      "sheet": "buildings",
+      "tile": 313
+    },
+    "RocketInteriorSolidOutput": {
+      "sheet": "buildings",
+      "tile": 314
+    },
+    "Rubber": {
+      "sheet": "elements",
+      "tile": 85
+    },
+    "RubberBoots": {
+      "sheet": "items",
+      "tile": 93
+    },
+    "RubberGasket": {
+      "sheet": "items",
+      "tile": 94
+    },
+    "RubberMaker": {
+      "sheet": "buildings",
+      "tile": 315
+    },
+    "RubberTile": {
+      "sheet": "buildings",
+      "tile": 316
+    },
+    "Rust": {
+      "sheet": "elements",
+      "tile": 86
+    },
+    "RustDeoxidizer": {
+      "sheet": "buildings",
+      "tile": 317
+    },
+    "Salsa": {
+      "sheet": "items",
+      "tile": 95
+    },
+    "Salt": {
+      "sheet": "elements",
+      "tile": 87
+    },
+    "SaltWater": {
+      "sheet": "elements",
+      "tile": 88
+    },
+    "SaltySticksFood": {
+      "sheet": "items",
+      "tile": 96
+    },
+    "Sand": {
+      "sheet": "elements",
+      "tile": 89
+    },
+    "SandStone": {
+      "sheet": "elements",
+      "tile": 90
+    },
+    "SandboxBuilding": {
+      "sheet": "buildings",
+      "tile": 318
+    },
+    "Sauna": {
+      "sheet": "buildings",
+      "tile": 319
+    },
+    "ScannerModule": {
+      "sheet": "buildings",
+      "tile": 320
+    },
+    "ScoutModule": {
+      "sheet": "buildings",
+      "tile": 321
+    },
+    "Sculpture": {
+      "sheet": "buildings",
+      "tile": 322
+    },
+    "SeaLettuceSeed": {
+      "sheet": "items",
+      "tile": 97
+    },
+    "SedimentaryRock": {
+      "sheet": "elements",
+      "tile": 91
+    },
+    "SelfChargingElectrobank": {
+      "sheet": "items",
+      "tile": 98
+    },
+    "Shale": {
+      "sheet": "elements",
+      "tile": 92
+    },
+    "ShearingStation": {
+      "sheet": "buildings",
+      "tile": 323
+    },
+    "Shelf": {
+      "sheet": "buildings",
+      "tile": 324
+    },
+    "ShellfishMeat": {
+      "sheet": "items",
+      "tile": 99
+    },
+    "Shower": {
+      "sheet": "buildings",
+      "tile": 325
+    },
+    "SiltStone": {
+      "sheet": "elements",
+      "tile": 93
+    },
+    "SlimeMold": {
+      "sheet": "elements",
+      "tile": 94
+    },
+    "SludgePress": {
+      "sheet": "buildings",
+      "tile": 326
+    },
+    "SmallElectrobankDischarger": {
+      "sheet": "buildings",
+      "tile": 327
+    },
+    "SmallSculpture": {
+      "sheet": "buildings",
+      "tile": 328
+    },
+    "SmokedDinosaurMeat": {
+      "sheet": "items",
+      "tile": 100
+    },
+    "SmokedFish": {
+      "sheet": "items",
+      "tile": 101
+    },
+    "SmokedVegetables": {
+      "sheet": "items",
+      "tile": 102
+    },
+    "Smoker": {
+      "sheet": "buildings",
+      "tile": 329
+    },
+    "SnailIronShell": {
+      "sheet": "items",
+      "tile": 103
+    },
+    "SnailShell": {
+      "sheet": "items",
+      "tile": 104
+    },
+    "Snow": {
+      "sheet": "elements",
+      "tile": 95
+    },
+    "SnowTile": {
+      "sheet": "buildings",
+      "tile": 330
+    },
+    "SodaFountain": {
+      "sheet": "buildings",
+      "tile": 331
+    },
+    "SolarPanel": {
+      "sheet": "buildings",
+      "tile": 332
+    },
+    "SolarPanelModule": {
+      "sheet": "buildings",
+      "tile": 333
+    },
+    "SolidBooster": {
+      "sheet": "buildings",
+      "tile": 334
+    },
+    "SolidCargoBaySmall": {
+      "sheet": "buildings",
+      "tile": 335
+    },
+    "SolidConduit": {
+      "sheet": "buildings",
+      "tile": 336
+    },
+    "SolidConduitBridge": {
+      "sheet": "buildings",
+      "tile": 337
+    },
+    "SolidConduitDiseaseSensor": {
+      "sheet": "buildings",
+      "tile": 338
+    },
+    "SolidConduitElementSensor": {
+      "sheet": "buildings",
+      "tile": 339
+    },
+    "SolidConduitInbox": {
+      "sheet": "buildings",
+      "tile": 340
+    },
+    "SolidConduitOutbox": {
+      "sheet": "buildings",
+      "tile": 341
+    },
+    "SolidConduitTemperatureSensor": {
+      "sheet": "buildings",
+      "tile": 342
+    },
+    "SolidEthanol": {
+      "sheet": "elements",
+      "tile": 96
+    },
+    "SolidFilter": {
+      "sheet": "buildings",
+      "tile": 343
+    },
+    "SolidLimitValve": {
+      "sheet": "buildings",
+      "tile": 344
+    },
+    "SolidLogicValve": {
+      "sheet": "buildings",
+      "tile": 345
+    },
+    "SolidMercury": {
+      "sheet": "elements",
+      "tile": 97
+    },
+    "SolidMucus": {
+      "sheet": "elements",
+      "tile": 98
+    },
+    "SolidPropane": {
+      "sheet": "elements",
+      "tile": 99
+    },
+    "SolidResin": {
+      "sheet": "elements",
+      "tile": 100
+    },
+    "SolidTransferArm": {
+      "sheet": "buildings",
+      "tile": 346
+    },
+    "SolidVent": {
+      "sheet": "buildings",
+      "tile": 347
+    },
+    "SolidViscoGel": {
+      "sheet": "elements",
+      "tile": 101
+    },
+    "SpaceHeater": {
+      "sheet": "buildings",
+      "tile": 348
+    },
+    "SpecialCargoBay": {
+      "sheet": "buildings",
+      "tile": 349
+    },
+    "SpiceBread": {
+      "sheet": "items",
+      "tile": 105
+    },
+    "SpiceGrinder": {
+      "sheet": "buildings",
+      "tile": 350
+    },
+    "SpiceNut": {
+      "sheet": "items",
+      "tile": 106
+    },
+    "SpicyTofu": {
+      "sheet": "items",
+      "tile": 107
+    },
+    "SquidMeat": {
+      "sheet": "items",
+      "tile": 108
+    },
+    "Steam": {
+      "sheet": "elements",
+      "tile": 102
+    },
+    "SteamEngine": {
+      "sheet": "buildings",
+      "tile": 351
+    },
+    "SteamTurbine2": {
+      "sheet": "buildings",
+      "tile": 352
+    },
+    "Steel": {
+      "sheet": "elements",
+      "tile": 103
+    },
+    "StorageLocker": {
+      "sheet": "buildings",
+      "tile": 353
+    },
+    "StorageLockerSmart": {
+      "sheet": "buildings",
+      "tile": 354
+    },
+    "StorageTile": {
+      "sheet": "buildings",
+      "tile": 355
+    },
+    "SublimationStation": {
+      "sheet": "buildings",
+      "tile": 356
+    },
+    "Sucrose": {
+      "sheet": "elements",
+      "tile": 104
+    },
+    "SugarEngine": {
+      "sheet": "buildings",
+      "tile": 357
+    },
+    "SuitFabricator": {
+      "sheet": "buildings",
+      "tile": 358
+    },
+    "SuitLocker": {
+      "sheet": "buildings",
+      "tile": 359
+    },
+    "SuitMarker": {
+      "sheet": "buildings",
+      "tile": 360
+    },
+    "Sulfur": {
+      "sheet": "elements",
+      "tile": 105
+    },
+    "SunLamp": {
+      "sheet": "buildings",
+      "tile": 361
+    },
+    "SuperCoolant": {
+      "sheet": "elements",
+      "tile": 106
+    },
+    "SuperInsulator": {
+      "sheet": "elements",
+      "tile": 107
+    },
+    "SupermaterialRefinery": {
+      "sheet": "buildings",
+      "tile": 362
+    },
+    "SurfAndTurf": {
+      "sheet": "items",
+      "tile": 109
+    },
+    "SushiBar": {
+      "sheet": "buildings",
+      "tile": 363
+    },
+    "SwampDelights": {
+      "sheet": "items",
+      "tile": 110
+    },
+    "SwampFruit": {
+      "sheet": "items",
+      "tile": 111
+    },
+    "SwampLilyFlower": {
+      "sheet": "items",
+      "tile": 112
+    },
+    "SweepBotStation": {
+      "sheet": "buildings",
+      "tile": 364
+    },
+    "Switch": {
+      "sheet": "buildings",
+      "tile": 365
+    },
+    "TableSalt": {
+      "sheet": "items",
+      "tile": 113
+    },
+    "Tallow": {
+      "sheet": "elements",
+      "tile": 108
+    },
+    "TallowLubricationStick": {
+      "sheet": "items",
+      "tile": 114
+    },
+    "Telephone": {
+      "sheet": "buildings",
+      "tile": 366
+    },
+    "Telescope": {
+      "sheet": "buildings",
+      "tile": 367
+    },
+    "TempConductorSolid": {
+      "sheet": "elements",
+      "tile": 109
+    },
+    "ThermalBlock": {
+      "sheet": "buildings",
+      "tile": 368
+    },
+    "Tile": {
+      "sheet": "buildings",
+      "tile": 369
+    },
+    "Tofu": {
+      "sheet": "items",
+      "tile": 115
+    },
+    "TouristModule": {
+      "sheet": "buildings",
+      "tile": 370
+    },
+    "ToxicMud": {
+      "sheet": "elements",
+      "tile": 110
+    },
+    "ToxicSand": {
+      "sheet": "elements",
+      "tile": 111
+    },
+    "Trampoline": {
+      "sheet": "buildings",
+      "tile": 371
+    },
+    "TravelTube": {
+      "sheet": "buildings",
+      "tile": 372
+    },
+    "TravelTubeEntrance": {
+      "sheet": "buildings",
+      "tile": 373
+    },
+    "TravelTubeWallBridge": {
+      "sheet": "buildings",
+      "tile": 374
+    },
+    "Tungsten": {
+      "sheet": "elements",
+      "tile": 112
+    },
+    "UnderwaterBreathingStation": {
+      "sheet": "buildings",
+      "tile": 375
+    },
+    "UnderwaterCritterCondo": {
+      "sheet": "buildings",
+      "tile": 376
+    },
+    "UnderwaterMilkFeeder": {
+      "sheet": "buildings",
+      "tile": 377
+    },
+    "UnderwaterMilkingStation": {
+      "sheet": "buildings",
+      "tile": 378
+    },
+    "UnderwaterRanchStation": {
+      "sheet": "buildings",
+      "tile": 379
+    },
+    "UnderwaterShearingStation": {
+      "sheet": "buildings",
+      "tile": 380
+    },
+    "UnderwaterVentDrill": {
+      "sheet": "buildings",
+      "tile": 381
+    },
+    "UraniumCentrifuge": {
+      "sheet": "buildings",
+      "tile": 382
+    },
+    "Urchin": {
+      "sheet": "items",
+      "tile": 116
+    },
+    "UrchinMeat": {
+      "sheet": "items",
+      "tile": 117
+    },
+    "VerticalWindTunnel": {
+      "sheet": "buildings",
+      "tile": 383
+    },
+    "VineFruit": {
+      "sheet": "items",
+      "tile": 118
+    },
+    "ViscoGel": {
+      "sheet": "elements",
+      "tile": 113
+    },
+    "WallToilet": {
+      "sheet": "buildings",
+      "tile": 384
+    },
+    "Warm_Vest": {
+      "sheet": "items",
+      "tile": 119
+    },
+    "WashBasin": {
+      "sheet": "buildings",
+      "tile": 385
+    },
+    "WashSink": {
+      "sheet": "buildings",
+      "tile": 386
+    },
+    "Water": {
+      "sheet": "elements",
+      "tile": 114
+    },
+    "WaterCooler": {
+      "sheet": "buildings",
+      "tile": 387
+    },
+    "WaterPurifier": {
+      "sheet": "buildings",
+      "tile": 388
+    },
+    "WaterTrap": {
+      "sheet": "buildings",
+      "tile": 389
+    },
+    "WideFarmTile": {
+      "sheet": "buildings",
+      "tile": 390
+    },
+    "Wire": {
+      "sheet": "buildings",
+      "tile": 391
+    },
+    "WireBridge": {
+      "sheet": "buildings",
+      "tile": 392
+    },
+    "WireBridgeHighWattage": {
+      "sheet": "buildings",
+      "tile": 393
+    },
+    "WireRefined": {
+      "sheet": "buildings",
+      "tile": 394
+    },
+    "WireRefinedBridge": {
+      "sheet": "buildings",
+      "tile": 395
+    },
+    "WireRefinedBridgeHighWattage": {
+      "sheet": "buildings",
+      "tile": 396
+    },
+    "WireRefinedHighWattage": {
+      "sheet": "buildings",
+      "tile": 397
+    },
+    "WireRubber": {
+      "sheet": "buildings",
+      "tile": 398
+    },
+    "WireRubberBridge": {
+      "sheet": "buildings",
+      "tile": 399
+    },
+    "Wolframite": {
+      "sheet": "elements",
+      "tile": 115
+    },
+    "WoodGasGenerator": {
+      "sheet": "buildings",
+      "tile": 400
+    },
+    "WoodLog": {
+      "sheet": "elements",
+      "tile": 116
+    },
+    "WoodSculpture": {
+      "sheet": "buildings",
+      "tile": 401
+    },
+    "WoodTile": {
+      "sheet": "buildings",
+      "tile": 402
+    },
+    "WoodenDoor": {
+      "sheet": "buildings",
+      "tile": 403
+    },
+    "WorkshopTools": {
+      "sheet": "buildings",
+      "tile": 404
+    },
+    "WormBasicFood": {
+      "sheet": "items",
+      "tile": 120
+    },
+    "WormBasicFruit": {
+      "sheet": "items",
+      "tile": 121
+    },
+    "WormSuperFood": {
+      "sheet": "items",
+      "tile": 122
+    },
+    "WormSuperFruit": {
+      "sheet": "items",
+      "tile": 123
+    },
+    "Zinc": {
+      "sheet": "elements",
+      "tile": 117
+    },
+    "ZincOre": {
+      "sheet": "elements",
+      "tile": 118
+    }
+  }
+}

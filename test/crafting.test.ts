@@ -1,10 +1,12 @@
+import { existsSync } from "node:fs";
+
 import { describe, expect, it } from "vitest";
 import { madeBy, rawTotal, tree } from "@seed-archive/ui/crafting";
 import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 
 import type { TreeNode } from "@seed-archive/ui/crafting";
 
-import { bookOf, CONSTRUCTION, Game, nameOf } from "@/lib/crafting";
+import { bookOf, CONSTRUCTION, Game, nameOf, SHEETS } from "@/lib/crafting";
 import { serverIntl } from "@/lib/i18n/server";
 
 // The recipe components' own words (their column heads, buttons, units) come
@@ -27,6 +29,21 @@ const nodes = (node: TreeNode): TreeNode[] => [
 // Database's pages read. The numbers are the game's (its docs/crafting.md).
 const book = bookOf(Game.BASE, (path) => path, {
   [CONSTRUCTION]: "Construction",
+});
+
+describe("the game's pictures", () => {
+  // A building, an item and an element, each with the game's own picture on
+  // its kind's sheet, which the site serves.
+  it.each([
+    ["Electrolyzer", "buildings"],
+    ["MushBar", "items"],
+    ["Copper", "elements"],
+  ])("gives %s a tile of the %s sheet", (id, sheet) => {
+    const icon = book.items[id].icon;
+    expect(icon?.sheet).toEqual(sheet);
+    expect(SHEETS[sheet].src).toEqual(`/crafting/${sheet}.png`);
+    expect(existsSync(`public/crafting/${sheet}.png`)).toEqual(true);
+  });
 });
 
 describe("the crafting book", () => {
