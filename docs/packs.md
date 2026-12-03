@@ -15,8 +15,8 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
 - The lists include the elements a pack's biomes bring (`elements`, `pages.packs.elements`).
 - Spaced Out!'s page opens `PackContents` with its rocket engines (`pages.packs.engines`, one row an engine,
   `pages.packs.engine.*`): fuel (with an oxidizer where it needs one), power and burden, the tallest rocket in cells
-  and most modules, the fuel a hex (kg, or radbolts for the Radbolt Engine), and the engine's own tank with the hexes
-  it carries alone. The guide's Rockets section points to it and types no number.
+  and most modules, the fuel a hex (kg, or radbolts for the Radbolt Engine), the kg of each oxidizer a hex for an
+  engine that needs one (`oxidizerValue`), and the engine's own tank with the hexes it carries alone. The guide's Rockets section points to it and types no number.
 - Below it `markdownPage`'s `after` renders `PackContents` (`components/oni/PackContents`) for the pack's content id
   (`EXPANSION1_ID`, `DLC2_ID`…`DLC5_ID`): lists from the game's data, each under a heading of `pages.packs.*`, a list
   with nothing in it left out.

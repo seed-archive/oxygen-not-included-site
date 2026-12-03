@@ -22,7 +22,8 @@ export type Pack = {
 
 // A rocket engine: its fuel (radbolts counted in particles, everything else in
 // kg), whether it needs an oxidizer, its power and burden, the tallest rocket
-// (cells) and most modules it lifts, the fuel it burns a hex, and the tank built
+// (cells) and most modules it lifts, the fuel it burns a hex and, for an engine
+// that needs an oxidizer, the kg of each oxidizer a hex, and the tank built
 // into it with the hexes that tank alone carries it.
 export type Engine = {
   name: string;
@@ -34,6 +35,7 @@ export type Engine = {
   maxHeight: number;
   maxModules: number;
   fuelPerHex: number;
+  oxidizerPerHex: { oxidizer: string; kg: number }[];
   tank: number | null;
   tankHexes: number | null;
 };

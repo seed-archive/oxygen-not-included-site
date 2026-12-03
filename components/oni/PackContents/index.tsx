@@ -64,11 +64,17 @@ export const PackContents: FC<IPackContentsProps> = ({ lang, pack }) => {
           <table>
             <thead>
               <tr>
-                {["name", "fuel", "power", "height", "perHex", "tank"].map(
-                  (h) => (
-                    <th key={h}>{e(h)}</th>
-                  ),
-                )}
+                {[
+                  "name",
+                  "fuel",
+                  "power",
+                  "height",
+                  "perHex",
+                  "oxidizerPerHex",
+                  "tank",
+                ].map((h) => (
+                  <th key={h}>{e(h)}</th>
+                ))}
               </tr>
             </thead>
             <tbody>
@@ -96,6 +102,13 @@ export const PackContents: FC<IPackContentsProps> = ({ lang, pack }) => {
                     {e(engine.radbolts ? "perHexRadbolts" : "perHexKg", {
                       amount: n(engine.fuelPerHex),
                     })}
+                  </td>
+                  <td>
+                    {engine.oxidizerPerHex.map(({ oxidizer, kg }) => (
+                      <div key={oxidizer}>
+                        {e("oxidizerValue", { oxidizer, kg: n(kg) })}
+                      </div>
+                    ))}
                   </td>
                   <td>
                     {engine.tank !== null && engine.tankHexes !== null

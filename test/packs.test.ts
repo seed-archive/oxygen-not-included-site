@@ -132,6 +132,21 @@ describe("the packs' guides", () => {
     }
   });
 
+  // Clustercraft.dlc1OxidizerEfficiencies: a kg of Oxylite burns 2 kg of fuel,
+  // of Liquid Oxygen 4, of Fertilizer 1; the Petroleum Engine's 90 kg a hex
+  // needs 45, 22.5 or 90 kg. The Steam Engine needs none.
+  it("gives an engine's oxidizer a hex", () => {
+    const engines = packById(SPACED_OUT).engines;
+    const petroleum = engines.find((e) => e.name === "Petroleum Engine");
+    const steam = engines.find((e) => e.name === "Steam Engine");
+    expect(petroleum?.oxidizerPerHex).toEqual([
+      { oxidizer: "Oxylite", kg: 45 },
+      { oxidizer: "Liquid Oxygen", kg: 22.5 },
+      { oxidizer: "Fertilizer", kg: 90 },
+    ]);
+    expect(steam?.oxidizerPerHex).toEqual([]);
+  });
+
   it("lists engines for Spaced Out! alone", () => {
     expect(packById(SPACED_OUT).engines).toHaveLength(8);
     expect(packById(AQUATIC).engines).toEqual([]);
