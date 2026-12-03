@@ -20,6 +20,20 @@ describe("the critters table", () => {
     expect(critter("Smooth Hatch").worlds).toEqual([]);
   });
 
+  it("gives the Pacu its seed diet, every seed by the game's name", () => {
+    // BasePacuConfig.SeedDiet: every plantable seed, into Polluted Dirt; the
+    // Thimble Reed's seed among them.
+    const eats = critter("Pacu").diet.flatMap((d) => d.eats);
+    expect(eats).toContain("Thimble Reed Seed");
+    expect(eats.filter((e) => e.endsWith("PlantSeed"))).toEqual([]);
+  });
+
+  it("lists a species once, not its young", () => {
+    // HatchBaby (a Hatchling) grows into a Hatch: no row of its own.
+    expect(CRITTERS.some((c) => c.id === "HatchBaby")).toEqual(false);
+    expect(CRITTERS.filter((c) => c.name === "Hatch")).toHaveLength(1);
+  });
+
   it("finds a critter whose world files spell its id in another case", () => {
     // mobs.yaml OilFloater, the prefab Oilfloater.
     expect(critter("Slickster").biomes).toContain("Oily Biome");

@@ -1307,6 +1307,203 @@
       "worlds": []
     },
     {
+      "biomes": [
+        "Marsh Biome",
+        "Ocean Biome",
+        "Swampy Biome",
+        "Wetlands Biome"
+      ],
+      "content": "Base game",
+      "description": "Pacus are aquatic creatures that can live in any liquid, such as Water or Polluted Water.\n\nEvery organism in the known universe finds the Pacu extremely delicious.",
+      "diet": [
+        {
+          "eats": [
+            "Algae",
+            "Alveo Vera Seed",
+            "Clampum Seed",
+            "Dew Seed",
+            "Fungal Spore",
+            "Gum Palm Seed",
+            "Lura Seed",
+            "Mealwood Seed",
+            "Mimillet",
+            "Nosh Bean",
+            "Pacu Treat",
+            "Pikeapple Bush Seed",
+            "Plume Squash Seed",
+            "Seakomb",
+            "Seakomb Leaf",
+            "Sleet Wheat Grain",
+            "Sweatcorn Seed",
+            "Thimble Reed Seed"
+          ],
+          "makes": "Polluted Dirt"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Pacu",
+          "weight": 0.98
+        },
+        {
+          "critter": "Tropical Pacu",
+          "weight": 0.02
+        },
+        {
+          "critter": "Gulp Fish",
+          "weight": 0.02
+        }
+      ],
+      "family": "Pacu",
+      "favoured": [],
+      "id": "Pacu",
+      "name": "Pacu",
+      "worlds": [
+        "Arboria",
+        "Arboria Asteroid",
+        "Aridio",
+        "Aridio Asteroid",
+        "Ceres",
+        "Ceres Asteroid",
+        "Irradiated Forest Asteroid",
+        "Irradiated Swampy Asteroid",
+        "Marinea",
+        "Marinea Asteroid",
+        "Marinea Minor",
+        "Marshy Asteroid",
+        "Metallic Swampy Asteroid",
+        "Oasisse",
+        "Oasisse Asteroid",
+        "Oceania",
+        "Oceania Asteroid",
+        "Oily Sandy Swamp Asteroid",
+        "Oily Swamp Asteroid",
+        "Quagmiris Asteroid",
+        "Radioactive Forest Asteroid",
+        "Radioactive Ocean Asteroid",
+        "Radioactive Swamp Asteroid",
+        "Radioactive Terrabog Asteroid",
+        "RelicAAAAAAAGHH",
+        "Relica",
+        "Relica Asteroid",
+        "Relica Minor",
+        "Rime",
+        "Rime Asteroid",
+        "Rusty Oil Asteroid",
+        "Skewed Asteroid",
+        "Squelchy Asteroid",
+        "Stinko Swamp Asteroid",
+        "Terra",
+        "Terra Asteroid",
+        "Terrania Asteroid",
+        "Verdante",
+        "Verdante Asteroid",
+        "Volcanea",
+        "Volcanea Asteroid"
+      ]
+    },
+    {
+      "biomes": [],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Algae",
+            "Alveo Vera Seed",
+            "Clampum Seed",
+            "Dew Seed",
+            "Fungal Spore",
+            "Gum Palm Seed",
+            "Lura Seed",
+            "Mealwood Seed",
+            "Mimillet",
+            "Nosh Bean",
+            "Pacu Treat",
+            "Pikeapple Bush Seed",
+            "Plume Squash Seed",
+            "Seakomb",
+            "Seakomb Leaf",
+            "Sleet Wheat Grain",
+            "Sweatcorn Seed",
+            "Thimble Reed Seed"
+          ],
+          "makes": "Polluted Dirt"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Pacu",
+          "weight": 0.32
+        },
+        {
+          "critter": "Gulp Fish",
+          "weight": 0.65
+        },
+        {
+          "critter": "Tropical Pacu",
+          "weight": 0.02
+        }
+      ],
+      "family": "Pacu",
+      "favoured": ["Body temperature: Between -30 ºC and 5 ºC"],
+      "id": "PacuCleaner",
+      "name": "Gulp Fish",
+      "worlds": []
+    },
+    {
+      "biomes": ["Reef Biome"],
+      "content": "Base game",
+      "description": null,
+      "diet": [
+        {
+          "eats": [
+            "Algae",
+            "Alveo Vera Seed",
+            "Clampum Seed",
+            "Dew Seed",
+            "Fungal Spore",
+            "Gum Palm Seed",
+            "Lura Seed",
+            "Mealwood Seed",
+            "Mimillet",
+            "Nosh Bean",
+            "Pacu Treat",
+            "Pikeapple Bush Seed",
+            "Plume Squash Seed",
+            "Seakomb",
+            "Seakomb Leaf",
+            "Sleet Wheat Grain",
+            "Sweatcorn Seed",
+            "Thimble Reed Seed"
+          ],
+          "makes": "Polluted Dirt"
+        }
+      ],
+      "eggCycles": 15.000001,
+      "eggs": [
+        {
+          "critter": "Pacu",
+          "weight": 0.32
+        },
+        {
+          "critter": "Tropical Pacu",
+          "weight": 0.65
+        },
+        {
+          "critter": "Gulp Fish",
+          "weight": 0.02
+        }
+      ],
+      "family": "Pacu",
+      "favoured": ["Body temperature: Between 35 ºC and 80 ºC"],
+      "id": "PacuTropical",
+      "name": "Tropical Pacu",
+      "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
+    },
+    {
       "biomes": ["Reef Biome"],
       "content": "The Aquatic Planet Pack",
       "description": "Beakons are aquatic critters who feast on Phosphorite and Starnacle, and excrete Lime.\n\nThey produce Light when Happy, and enjoy consuming Oxygen.",
@@ -1340,10 +1537,10 @@
             "Blowter",
             "Cooked Seafood",
             "Fish Fillet",
+            "Gulp Fish",
             "Merpip",
             "Pacu",
-            "PacuCleaner",
-            "PacuTropical"
+            "Tropical Pacu"
           ],
           "makes": "Rust"
         }
@@ -1571,48 +1768,48 @@
       "diet": [
         {
           "eats": [
-            "AlgaeStegoBaby",
-            "ChameleonBaby",
+            "Bammini",
+            "Blumblet",
             "Cuddle Pip",
+            "Cuddle Pipsqueak",
             "Dartle",
+            "Dartlet",
             "Delecta Vole",
+            "Delecta Vole Pup",
+            "Drecklet",
             "Drecko",
-            "DreckoBaby",
-            "DreckoPlasticBaby",
             "Flox",
+            "Flox Fawn",
             "Gildgo",
-            "GlassDeerBaby",
+            "Gildgo Baby",
+            "Glossy Drecklet",
             "Glossy Drecko",
-            "GoldBellyBaby",
             "Hatch",
-            "HatchBaby",
-            "HatchHardBaby",
-            "HatchMetalBaby",
-            "HatchVeggieBaby",
-            "IceBellyBaby",
+            "Hatchling",
+            "Longhair Larva",
             "Longhair Slickster",
+            "Lumblet",
             "Meat",
-            "MoleBaby",
-            "MoleDelicacyBaby",
+            "Molten Larva",
             "Molten Slickster",
-            "OilfloaterBaby",
-            "OilfloaterDecorBaby",
-            "OilfloaterHighTempBaby",
             "Pip",
+            "Pipsqueak",
+            "Regal Bammini",
             "Sage Hatch",
+            "Sage Hatchling",
             "Shatter Flox",
+            "Shatter Flox Fawn",
             "Shove Vole",
             "Slickster",
+            "Slickster Larva",
             "Slogo",
+            "Slogo Baby",
             "Smooth Hatch",
-            "SnailBaby",
-            "SnailIronBaby",
-            "SquirrelBaby",
-            "SquirrelHugBaby",
-            "StegoBaby",
+            "Smooth Hatchling",
             "Stone Hatch",
+            "Stone Hatchling",
             "Tough Meat",
-            "WoodDeerBaby"
+            "Vole Pup"
           ],
           "makes": "Brine Ice"
         }
