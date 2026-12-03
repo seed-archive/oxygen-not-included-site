@@ -1,5 +1,6 @@
 import { BASE_PATH } from "@/lib/site";
 
+import fluids from "./fluids.json";
 import generator from "./generator.json";
 import masks from "./masks.json";
 import textures from "./textures.json";
@@ -84,6 +85,51 @@ function edgeMasks() {
   };
 }
 
+// The game's look of what is not solid, all written by the Oxygen Not
+// Included generator from the game's own materials: each biome's background
+// picture behind every cell (`fluids.background`, a picture layer per map
+// biome, null for space), each liquid's colour times its moving pattern and
+// each gas's colour times the one gas picture, laid over at the game's
+// opacities. Every picture repeats every `worldUVScale` (`liquidUVScale` for
+// the liquid patterns) cells, as the game's materials do; the gas picture's
+// repeat is our own choice, the same as the background's.
+function fluidTextures() {
+  const colours = {
+    liquid: Array(256 * 4).fill(0),
+    gas: Array(256 * 4).fill(0),
+  };
+  const patterns: (string | null)[] = Array(256).fill(null);
+  fluids.elements.forEach((e, i) => {
+    if (e !== null) {
+      colours[e.liquid ? "liquid" : "gas"].splice((i + 1) * 4, 4, ...e.colour);
+      if (e.pattern !== null) {
+        patterns[i + 1] = `${BASE_PATH}/textures/liquid/${e.pattern}.png`;
+      }
+    }
+  });
+  return {
+    background: {
+      urls: fluids.background.map((l) =>
+        l === null ? null : `${BASE_PATH}/textures/background/${l}.png`,
+      ),
+      cells: fluids.worldUVScale,
+      biomeLayer: BIOME_LAYER,
+    },
+    liquid: {
+      colours: colours.liquid,
+      patterns,
+      cells: fluids.liquidUVScale,
+      opacity: fluids.liquidOpacity,
+    },
+    gas: {
+      colours: colours.gas,
+      detail: `${BASE_PATH}/textures/gas.png`,
+      cells: fluids.worldUVScale,
+      opacity: fluids.gasAlpha,
+    },
+  };
+}
+
 export function mapTextures() {
   const urls: (string | null)[] = Array(256).fill(null);
   const cells: number[] = Array(256).fill(0);
@@ -93,7 +139,7 @@ export function mapTextures() {
       cells[i + 1] = c;
     }
   });
-  return { urls, cells, masks: edgeMasks() };
+  return { urls, cells, masks: edgeMasks(), fluids: fluidTextures() };
 }
 
 // 256 RGBA entries for the tile's bytes: 0 is vacuum or space (transparent, so
