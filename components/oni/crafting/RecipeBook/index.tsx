@@ -2,6 +2,7 @@
 
 import type { FC } from "react";
 import Stack from "@mui/material/Stack";
+import { useSearchParams } from "next/navigation";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { useIntl } from "react-intl";
 
@@ -26,13 +27,19 @@ interface IRecipeFilter {
 }
 
 // Every fabricator's recipes, chosen by the game's build menu and then by the
-// fabricator, and found by what you have and what you want (`?want=`,
-// `?have=` start the search); a click on an item opens its card and its whole
-// tree, in whole crafts, across every fabricator.
+// fabricator (`?station=` picks one, with its menu), and found by what you have
+// and what you want (`?want=`, `?have=` start the search); a click on an item
+// opens its card and its whole tree, in whole crafts, across every fabricator.
 export const RecipeBook: FC = () => {
   const intl = useIntl();
+  const asked = useSearchParams().get("station");
+  const start = asked && FABRICATORS.includes(asked) ? asked : "";
   const methods = useForm<IRecipeFilter>({
-    defaultValues: { game: Game.BASE, menu: "", station: "" },
+    defaultValues: {
+      game: Game.BASE,
+      menu: start ? fabricatorMenu(start) : "",
+      station: start,
+    },
   });
   const [game, menu, picked] = useWatch({
     control: methods.control,

@@ -4,13 +4,14 @@ import type { Metadata } from "next";
 import { LeadPage } from "@/components/archive/LeadPage";
 import { RecipeBook } from "@/components/oni/crafting/RecipeBook";
 import { alternates } from "@/lib/alternates";
+import { RECIPES_PATH } from "@/lib/crafting";
 import { MENU } from "@/lib/menu";
 
-const DATABASE = MENU[0];
-const PAGE = DATABASE.pages.find((p) => p.href === "/database/recipes")!;
+const TOOLS = MENU.find((item) => item.href === "/tools")!;
+const PAGE = TOOLS.pages.find((p) => p.href === RECIPES_PATH)!;
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/database/recipes">,
+  props: PageProps<"/[lang]/tools/recipes">,
 ): Promise<Metadata> {
   const { lang } = await props.params;
   return {
@@ -22,18 +23,18 @@ export async function generateMetadata(
 }
 
 export default async function RecipesPage(
-  props: PageProps<"/[lang]/database/recipes">,
+  props: PageProps<"/[lang]/tools/recipes">,
 ) {
   const { lang } = await props.params;
   return (
     <LeadPage
       lang={lang}
-      section={DATABASE}
+      section={TOOLS}
       page={PAGE}
-      lead="pages.database.crafting.recipesLead"
+      lead="pages.tools.recipesLead"
     >
-      {/* The search starts from the address's `?result=`, known only in the
-          browser. */}
+      {/* The search starts from the address's `?station=`, `?want=` and
+          `?have=`, known only in the browser. */}
       <Suspense>
         <RecipeBook />
       </Suspense>

@@ -6,7 +6,17 @@ import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 
 import type { TreeNode } from "@seed-archive/ui/crafting";
 
-import { bookOf, CONSTRUCTION, Game, nameOf, SHEETS } from "@/lib/crafting";
+import {
+  bookOf,
+  CONSTRUCTION,
+  FABRICATORS,
+  Game,
+  nameOf,
+  RECIPES_PATH,
+  recipesPath,
+  SHEETS,
+} from "@/lib/crafting";
+import { MENU } from "@/lib/menu";
 import crafting from "@/lib/oni/crafting.json";
 import { serverIntl } from "@/lib/i18n/server";
 
@@ -30,6 +40,34 @@ const nodes = (node: TreeNode): TreeNode[] => [
 // Database's pages read. The numbers are the game's (its docs/crafting.md).
 const book = bookOf(Game.BASE, (path) => path, {
   [CONSTRUCTION]: "Construction",
+});
+
+// The recipes tool (oxygen-not-included-site#84): the Database links to it by
+// a fabricator (`?station=`) or by what is wanted (`?want=`), and the Tools
+// menu holds it.
+describe("the recipes tool", () => {
+  it("opens a fabricator's recipes and an item's", () => {
+    const station = recipesPath({ station: "Kiln" });
+    const want = recipesPath({ want: "RefinedCarbon" });
+    expect(station).toEqual("/tools/recipes?station=Kiln");
+    expect(want).toEqual("/tools/recipes?want=RefinedCarbon");
+  });
+
+  it("stands under Tools, not under the Database", () => {
+    const hrefs = (id: string) =>
+      MENU.find((item) => item.id === id)!.pages.map((p) => p.href);
+    expect(hrefs("archive.tools")).toContain(RECIPES_PATH);
+    expect(hrefs("archive.database")).not.toContain("/database/recipes");
+  });
+
+  it("links an element made by a fabricator to the recipes that make it", () => {
+    // Refined Carbon comes out of the Kiln, a fabricator.
+    const makers = madeBy(book, "RefinedCarbon");
+    expect(
+      makers.some((r) => r.at.some((s) => FABRICATORS.includes(s))),
+    ).toEqual(true);
+    expect(FABRICATORS).toContain("Kiln");
+  });
 });
 
 describe("the game's pictures", () => {

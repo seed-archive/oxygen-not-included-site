@@ -179,6 +179,20 @@ function converterOf(row: ConverterRow): Recipe {
 export const fabricatorRecipes = (game: Game): Recipe[] =>
   RECIPES.filter((r) => inGame(game, r[5])).map(recipeOf);
 
+// The recipes tool, and its address for a fabricator's recipes
+// (`?station=`) or for the recipes that make an item (`?want=`).
+export const RECIPES_PATH = "/tools/recipes";
+
+export function recipesPath(search: {
+  station?: string;
+  want?: string;
+}): string {
+  const params = new URLSearchParams(
+    Object.entries(search).filter((e): e is [string, string] => Boolean(e[1])),
+  );
+  return `${RECIPES_PATH}?${params}`;
+}
+
 // Where an item's row is on the site: an element's on the elements page, a
 // building's on the buildings page; anything else has its card only.
 export function homeOf(id: string): string | undefined {

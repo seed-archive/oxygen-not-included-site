@@ -20,8 +20,8 @@ interface IElementFilter {
 }
 
 // Every element the book names, with its state, whether an asteroid holds it,
-// and the recipes and converters that make it; a click on any item opens its
-// card.
+// a link to the recipes that make it and the buildings that convert something
+// into it; a click on any item opens its card.
 export const ElementTable: FC = () => {
   const methods = useForm<IElementFilter>({
     defaultValues: { game: Game.BASE },
@@ -45,7 +45,7 @@ export const ElementTable: FC = () => {
                   <FormattedMessage id="pages.database.crafting.raw" />
                 </TableCell>
                 <TableCell>
-                  <FormattedMessage id="pages.database.crafting.recipe" />
+                  <FormattedMessage id="pages.database.crafting.madeBy" />
                 </TableCell>
               </TableRow>
             </TableHead>

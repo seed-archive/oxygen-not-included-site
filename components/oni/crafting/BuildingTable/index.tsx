@@ -1,12 +1,14 @@
 "use client";
 
 import { type FC, useMemo } from "react";
+import Link from "@mui/material/Link";
 import Stack from "@mui/material/Stack";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
+import { useParams } from "next/navigation";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage } from "react-intl";
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
@@ -16,14 +18,17 @@ import {
   IngredientPart,
   RecipeRows,
 } from "@/components/oni/crafting/RecipeRows";
+import { sitePath } from "@/components/oni/crafting/useBook";
 import {
   BUILDINGS,
   buildingRecipe,
   convertersOf,
+  FABRICATORS,
   Game,
   inGameRow,
   MENUS_IN_ORDER,
   nameOf,
+  recipesPath,
 } from "@/lib/crafting";
 
 interface IBuildingFilter {
@@ -31,13 +36,15 @@ interface IBuildingFilter {
 }
 
 // Every building of the build menu, by its menu: what it is made of (its
-// recipe at "Construction"), what it converts every second, and its power; a
-// click on any item opens its card.
+// materials at "Construction"), what it converts every second, and its power;
+// a fabricator links to its recipes on the recipes tool; a click on any item
+// opens its card.
 export const BuildingTable: FC = () => {
   const methods = useForm<IBuildingFilter>({
     defaultValues: { game: Game.BASE },
   });
   const game = useWatch({ control: methods.control, name: "game" });
+  const { lang } = useParams<{ lang: string }>();
   const rows = useMemo(
     () =>
       BUILDINGS.filter((row) => inGameRow(game, row)).sort(
@@ -63,7 +70,7 @@ export const BuildingTable: FC = () => {
                   <FormattedMessage id="pages.database.crafting.menu" />
                 </TableCell>
                 <TableCell>
-                  <FormattedMessage id="pages.database.crafting.recipe" />
+                  <FormattedMessage id="pages.database.crafting.materials" />
                 </TableCell>
                 <TableCell>
                   <FormattedMessage id="pages.database.crafting.converter" />
@@ -80,7 +87,16 @@ export const BuildingTable: FC = () => {
                 return (
                   <TableRow key={id} id={id}>
                     <TableCell>
-                      <ItemPart item={id} />
+                      <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
+                        <ItemPart item={id} />
+                        {FABRICATORS.includes(id) ? (
+                          <Link
+                            href={sitePath(lang, recipesPath({ station: id }))}
+                          >
+                            <FormattedMessage id="pages.database.crafting.recipesLink" />
+                          </Link>
+                        ) : null}
+                      </Stack>
                     </TableCell>
                     <TableCell>
                       {menu ? nameOf(`menu:${menu}`) : null}
