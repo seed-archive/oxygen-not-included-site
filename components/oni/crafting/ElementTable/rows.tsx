@@ -2,30 +2,27 @@
 
 import type { FC } from "react";
 import { Check } from "@mui/icons-material";
-import Stack from "@mui/material/Stack";
 import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableRow from "@mui/material/TableRow";
 import { FormattedMessage } from "react-intl";
-import {
-  ItemSlot,
-  madeBy,
-  RecipeLine,
-  useCrafting,
-} from "@seed-archive/ui/crafting";
+import { madeBy } from "@seed-archive/ui/crafting";
 
+import { useOniCrafting } from "@/components/oni/crafting/context";
+import { ItemPart } from "@/components/oni/crafting/ItemPart";
+import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
 import { ELEMENTS } from "@/lib/crafting";
 
 // A row an element: its name (a click opens its card), its state, whether an
 // asteroid holds it, and what makes it in the page's book.
 export const ElementRows: FC = () => {
-  const { book } = useCrafting();
+  const { book } = useOniCrafting();
   return (
     <TableBody>
       {ELEMENTS.map(({ id, state, raw }) => (
-        <TableRow key={id} id={id}>
+        <TableRow key={id} id={id} sx={{ verticalAlign: "top" }}>
           <TableCell>
-            <ItemSlot item={id} />
+            <ItemPart item={id} />
           </TableCell>
           <TableCell>
             <FormattedMessage id={`pages.database.crafting.${state}`} />
@@ -34,11 +31,9 @@ export const ElementRows: FC = () => {
             {raw ? <Check fontSize="small" color="success" /> : null}
           </TableCell>
           <TableCell>
-            <Stack spacing={1}>
-              {madeBy(book, id).map((recipe, at) => (
-                <RecipeLine key={at} recipe={recipe} />
-              ))}
-            </Stack>
+            {madeBy(book, id).length ? (
+              <RecipeRows recipes={madeBy(book, id)} />
+            ) : null}
           </TableCell>
         </TableRow>
       ))}
