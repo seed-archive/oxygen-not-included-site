@@ -93,4 +93,25 @@ describe("the packs' guides", () => {
     const hits = DEMOLIOR_HEALTH / BLASTSHOT_DAMAGE;
     expect(page.html).toContain(`${hits} hits`);
   });
+
+  // The engines' configs (DoPostConfigureComplete and
+  // ExtendBuildingToRocketModuleCluster): the Petroleum Engine burns
+  // FUEL_COST_PER_DISTANCE.VERY_HIGH (0.15 kg) a distance unit, 90 kg a hex of
+  // 600 units; the Carbon Dioxide Engine GAS_LOW (1/36), its own 100 kg tank
+  // six hexes; the Radbolt Engine PARTICLES (1/3), 200 radbolts a hex.
+  it.each([
+    ["Petroleum Engine", 90, false, null],
+    ["Carbon Dioxide Engine", 16.6667, false, 6],
+    ["Radbolt Engine", 200, true, null],
+  ])("gives the %s's fuel a hex", (name, perHex, radbolts, tankHexes) => {
+    const engine = packById(SPACED_OUT).engines.find((e) => e.name === name);
+    expect(engine?.fuelPerHex).toEqual(perHex);
+    expect(engine?.radbolts).toEqual(radbolts);
+    expect(engine?.tankHexes).toEqual(tankHexes);
+  });
+
+  it("lists engines for Spaced Out! alone", () => {
+    expect(packById(SPACED_OUT).engines).toHaveLength(8);
+    expect(packById(AQUATIC).engines).toEqual([]);
+  });
 });

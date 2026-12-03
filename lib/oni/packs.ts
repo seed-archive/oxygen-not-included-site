@@ -16,6 +16,26 @@ export type Pack = {
   materials: string[];
   mixingWorlds: string[];
   mixingBiomes: string[];
+  // Spaced Out!'s rocket engines; empty for the other packs.
+  engines: Engine[];
+};
+
+// A rocket engine: its fuel (radbolts counted in particles, everything else in
+// kg), whether it needs an oxidizer, its power and burden, the tallest rocket
+// (cells) and most modules it lifts, the fuel it burns a hex, and the tank built
+// into it with the hexes that tank alone carries it.
+export type Engine = {
+  name: string;
+  fuel: string;
+  radbolts: boolean;
+  oxidizer: boolean;
+  power: number;
+  burden: number;
+  maxHeight: number;
+  maxModules: number;
+  fuelPerHex: number;
+  tank: number | null;
+  tankHexes: number | null;
 };
 
 export const PACKS: Pack[] = data.packs;

@@ -11,6 +11,10 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
   `TEXT_VALUES` (Demolior's cycles by difficulty, its health, a Blastshot's damage; a bionic Duplicant's watts by
   difficulty, its power banks, a bank's joules, its oil and oxygen cycles), never typed.
 - The lists include the elements a pack's biomes bring (`elements`, `pages.packs.elements`).
+- Spaced Out!'s page opens `PackContents` with its rocket engines (`pages.packs.engines`, one row an engine,
+  `pages.packs.engine.*`): fuel (with an oxidizer where it needs one), power and burden, the tallest rocket in cells
+  and most modules, the fuel a hex (kg, or radbolts for the Radbolt Engine), and the engine's own tank with the hexes
+  it carries alone. The guide's Rockets section points to it and types no number.
 - Below it `markdownPage`'s `after` renders `PackContents` (`components/oni/PackContents`) for the pack's content id
   (`EXPANSION1_ID`, `DLC2_ID`…`DLC5_ID`): lists from the game's data, each under a heading of `pages.packs.*`, a list
   with nothing in it left out.
@@ -21,8 +25,9 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
 
 - `lib/oni/packs.json`, written by the Oxygen Not Included generator (`lib/oni/packs.ts` → `PACKS`, `packById`): per
   pack its name, the game's one-line description, its clusters (prefix and name), the asteroid and biomes it lets a
-  player mix into another cluster, and the critters, plants and materials it adds to the game's encyclopedia, all in
-  the game's English. The critters and plants are the encyclopedia's entries that need the pack, less any whose title
+  player mix into another cluster, the critters, plants and materials it adds to the game's encyclopedia, and, for
+  Spaced Out! alone, its rocket engines (`engines`, type `Engine`: `fuelPerHex` is fuel a starmap hex, `tankHexes`
+  the hexes its own tank carries, null without one), all in the game's English. The critters and plants are the encyclopedia's entries that need the pack, less any whose title
   is a base-game species (one whose game config needs no content): an entry can describe a base-game critter.
 - `lib/oni/crafting.json` through `lib/crafting.ts`: `buildingsOfPack`, `recipesOfPack` (a recipe as its first
   product and where it is made, `pages.packs.recipe`) and `buildingsWithoutSpacedOut` (the base game's buildings that

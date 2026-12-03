@@ -278,6 +278,21 @@
       }
     },
     "packs": {
+      "engines": "Rocket engines",
+      "engine": {
+        "name": "Engine",
+        "fuel": "Burns",
+        "fuelOxidizer": "{fuel} with an oxidizer",
+        "power": "Power",
+        "powerValue": "{power}, burden {burden}",
+        "height": "Lifts",
+        "heightValue": "{cells} cells, {modules} modules",
+        "perHex": "A hex costs",
+        "perHexKg": "{amount} kg",
+        "perHexRadbolts": "{amount} radbolts",
+        "tank": "Its own tank",
+        "tankValue": "{kg} kg, {hexes} hexes"
+      },
       "clusters": "Clusters it adds",
       "elements": "Elements its biomes bring",
       "mixingWorlds": "Asteroids it lets you mix into another cluster",
