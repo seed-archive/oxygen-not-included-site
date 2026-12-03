@@ -157,7 +157,7 @@
     null,
     null,
     {
-      "colour": [255, 255, 255, 87],
+      "colour": [255, 255, 255, 255],
       "liquid": true,
       "pattern": 6
     },
@@ -192,17 +192,17 @@
       "pattern": 2
     },
     {
-      "colour": [216, 48, 48, 0],
+      "colour": [216, 48, 48, 255],
       "liquid": true,
       "pattern": null
     },
     {
-      "colour": [216, 84, 141, 0],
+      "colour": [216, 84, 141, 255],
       "liquid": true,
       "pattern": null
     },
     {
-      "colour": [255, 110, 15, 0],
+      "colour": [255, 110, 15, 255],
       "liquid": true,
       "pattern": null
     },
@@ -262,7 +262,7 @@
       "pattern": 1
     },
     {
-      "colour": [182, 255, 250, 0],
+      "colour": [182, 255, 250, 255],
       "liquid": true,
       "pattern": 4
     },
@@ -308,7 +308,7 @@
     },
     null,
     {
-      "colour": [0, 0, 0, 0],
+      "colour": [0, 0, 0, 255],
       "liquid": true,
       "pattern": 2
     },
@@ -334,7 +334,7 @@
       "pattern": 6
     },
     {
-      "colour": [229, 226, 179, 0],
+      "colour": [229, 226, 179, 255],
       "liquid": true,
       "pattern": 4
     },
@@ -379,7 +379,7 @@
       "pattern": 3
     },
     {
-      "colour": [135, 104, 36, 0],
+      "colour": [135, 104, 36, 255],
       "liquid": true,
       "pattern": 4
     },
@@ -389,7 +389,7 @@
       "pattern": 1
     },
     {
-      "colour": [204, 120, 142, 0],
+      "colour": [204, 120, 142, 255],
       "liquid": true,
       "pattern": 1
     },
@@ -399,12 +399,12 @@
       "pattern": null
     },
     {
-      "colour": [170, 205, 170, 0],
+      "colour": [170, 205, 170, 255],
       "liquid": true,
       "pattern": 8
     },
     {
-      "colour": [30, 170, 170, 0],
+      "colour": [30, 170, 170, 255],
       "liquid": true,
       "pattern": 1
     },
@@ -429,7 +429,7 @@
       "pattern": null
     },
     {
-      "colour": [116, 113, 43, 192],
+      "colour": [116, 113, 43, 255],
       "liquid": false,
       "pattern": null
     },
@@ -444,12 +444,12 @@
       "pattern": null
     },
     {
-      "colour": [206, 44, 44, 0],
+      "colour": [206, 44, 44, 255],
       "liquid": false,
       "pattern": null
     },
     {
-      "colour": [233, 99, 141, 0],
+      "colour": [233, 99, 141, 255],
       "liquid": false,
       "pattern": null
     },
@@ -485,12 +485,12 @@
     },
     null,
     {
-      "colour": [46, 192, 231, 133],
+      "colour": [46, 192, 231, 255],
       "liquid": false,
       "pattern": null
     },
     {
-      "colour": [200, 61, 128, 115],
+      "colour": [200, 61, 128, 255],
       "liquid": false,
       "pattern": null
     },
@@ -555,12 +555,12 @@
       "pattern": null
     },
     {
-      "colour": [176, 160, 186, 0],
+      "colour": [176, 160, 186, 255],
       "liquid": false,
       "pattern": null
     },
     {
-      "colour": [30, 170, 170, 0],
+      "colour": [30, 170, 170, 255],
       "liquid": false,
       "pattern": null
     },
@@ -571,7 +571,7 @@
       "pattern": null
     },
     {
-      "colour": [0, 0, 0, 0],
+      "colour": [0, 0, 0, 255],
       "liquid": false,
       "pattern": null
     }

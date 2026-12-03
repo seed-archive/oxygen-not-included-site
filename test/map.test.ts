@@ -84,10 +84,14 @@ describe("the map of any seed", () => {
     const { fluids } = mapTextures();
     const alpha = (colours: number[], id: string) =>
       colours[(ELEMENTS.indexOf(id) + 1) * 4 + 3];
-    // Water is a liquid, Oxygen a gas, Granite a solid (alpha 0: not this fluid).
+    // Water is a liquid, Oxygen a gas, Granite a solid (alpha 0: not this
+    // fluid). Hydrogen and Naphtha carry alpha 0 in the game's substance
+    // table, which the game never draws: they are tinted like any other.
     const cases: [string, boolean, boolean][] = [
       ["Water", true, false],
+      ["Naphtha", true, false],
       ["Oxygen", false, true],
+      ["Hydrogen", false, true],
       ["Granite", false, false],
     ];
     for (const [id, liquid, gas] of cases) {
