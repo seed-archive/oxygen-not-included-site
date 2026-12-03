@@ -60,12 +60,15 @@ game settings that differ from the default, and each asteroid by the game's name
   overlay layers 2 (each cell's biome) and 3 (each corner's variation slot), and each palette index's stacking order
   (`-1` for flat indices). The viewer (`@seed-archive/map` 1.11.0) draws each solid on the grid of cell corners
   through those shapes, a higher order over a lower.
-- Liquids, gases and backgrounds (`mapTextures().fluids`, `@seed-archive/map` 1.12.0, from `lib/oni/fluids.json`
+- Liquids, gases and backgrounds (`mapTextures().fluids`, `@seed-archive/map` 1.14.0, from `lib/oni/fluids.json`
   and `public/textures/{background,liquid}/<layer>.png`, `gas.png`, written by the generator from the game's
   materials): behind every flat cell, its biome's background picture (`background.urls`, one a map biome, read
   through overlay layer 2; none for space); over it, a liquid's colour times its pattern (`liquid.patterns`, one a
-  palette index, null for a plain colour) at the game's liquid opacity, or a gas's colour times the one gas picture
-  at the game's gas alpha. Colours are four numbers a palette index; alpha 0 means not that fluid. Each picture
+  palette index, null for a plain colour) at the game's liquid opacity, or a gas in its own colour, thicker and
+  thinner as the one gas picture's clouds go, at `GAS_HAZE` of the game's gas alpha (our own choice: at the full
+  alpha Oxygen's blue cannot be told from Water's). A pattern's clear parts are white, so they leave the liquid's
+  colour as it is. Colours are four numbers a palette index,
+  every liquid and gas at alpha 255 as the game draws them; alpha 0 means not that fluid. Each picture
   repeats every `worldUVScale` cells (`liquidUVScale` for the patterns); the gas picture's repeat is our own choice.
   Every liquid, water included, shines along the ripples of the game's liquid normal map
   (`public/textures/liquid-shine.png`, `liquid.shine`, `@seed-archive/map` 1.13.0), repeating every `liquidUVScale`
