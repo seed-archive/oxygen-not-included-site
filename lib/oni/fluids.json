@@ -306,13 +306,21 @@
       "liquid": true,
       "pattern": 1
     },
-    null,
+    {
+      "colour": [204, 233, 71, 255],
+      "liquid": true,
+      "pattern": 1
+    },
     {
       "colour": [0, 0, 0, 255],
       "liquid": true,
       "pattern": 2
     },
-    null,
+    {
+      "colour": [145, 221, 91, 255],
+      "liquid": true,
+      "pattern": 4
+    },
     {
       "colour": [255, 195, 37, 255],
       "liquid": true,
@@ -483,7 +491,11 @@
       "liquid": false,
       "pattern": null
     },
-    null,
+    {
+      "colour": [0, 255, 44, 255],
+      "liquid": false,
+      "pattern": null
+    },
     {
       "colour": [46, 192, 231, 255],
       "liquid": false,
