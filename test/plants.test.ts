@@ -66,4 +66,42 @@ describe("the plants table", () => {
   it("lists where a plant grows wild", () => {
     expect(plant("Mealwood").biomes).toContain("Sandstone Biome");
   });
+
+  // Growing: GROWTH_RATE 1/600 a second tended, WILD_GROWTH_RATE a quarter of
+  // it wild, so a wild crop takes four times as long: Mealwood 3 → 12 cycles,
+  // Bristle Blossom 6 → 24.
+  it.each([
+    ["Mealwood", 3, 12],
+    ["Bristle Blossom", 6, 24],
+  ])("gives %s's crop tended and wild", (name, tended, wild) => {
+    const crop = plant(name).crop;
+    expect(crop?.cycles).toEqual(tended);
+    expect(crop?.wildCycles).toEqual(wild);
+  });
+
+  it("gives the lux a plant needs", () => {
+    // PrickleFlowerConfig: MinLightLux 200; Mealwood needs no light.
+    expect(plant("Bristle Blossom").lux).toEqual(200);
+    expect(plant("Mealwood").lux).toEqual(null);
+  });
+
+  it("gives what a plant does to the air", () => {
+    // OxyfernConfig: Carbon Dioxide in, Oxygen out. ColdBreatherConfig: any
+    // gas, 1 kg a second, emitted 5 °C colder.
+    expect(plant("Oxyfern").air?.takes).toEqual("Carbon Dioxide");
+    expect(plant("Oxyfern").air?.gives).toEqual(["Oxygen"]);
+    const wheezewort = plant("Wheezewort").air;
+    expect(wheezewort?.takes).toEqual(null);
+    expect(wheezewort?.coolsBy).toEqual(5);
+    expect(wheezewort?.kgPerCycle).toEqual(600);
+  });
+
+  it("gives Spaced Out!'s radiation and mutations", () => {
+    // ExtendEntityToBasicPlant: max_radiation 2200 by default (the Oxyfern),
+    // Mealwood's config 4600; a crop plant gets MutantPlant, the Oxyfern not.
+    expect(plant("Oxyfern").maxRadiation).toEqual(2200);
+    expect(plant("Mealwood").maxRadiation).toEqual(4600);
+    expect(plant("Mealwood").mutable).toEqual(true);
+    expect(plant("Oxyfern").mutable).toEqual(false);
+  });
 });

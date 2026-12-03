@@ -1,6 +1,7 @@
 {
   "plants": [
     {
+      "air": null,
       "atmospheres": [
         "Carbon Dioxide",
         "Polluted Oxygen",
@@ -23,7 +24,8 @@
             "count": 1,
             "item": "Reed Fiber"
           }
-        ]
+        ],
+        "wildCycles": 8.0
       },
       "description": null,
       "fertilizer": [],
@@ -35,6 +37,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Thimble Reed",
       "pressure": -3.4028235e38,
       "seed": "Thimble Reed Seed",
@@ -68,6 +74,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Barren Biome", "Forest Biome", "Sandstone Biome"],
       "celsius": {
@@ -84,7 +91,8 @@
             "count": 1,
             "item": "Meal Lice"
           }
-        ]
+        ],
+        "wildCycles": 12.0
       },
       "description": "Mealwoods produce Meal Lice, an oddly wriggly grain that can be harvested for Food.",
       "fertilizer": [
@@ -96,6 +104,10 @@
       "id": "BasicSingleHarvestPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Mealwood",
       "pressure": 0.15,
       "seed": "Mealwood Seed",
@@ -145,6 +157,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Rust Biome"],
       "celsius": {
@@ -161,7 +174,8 @@
             "count": 12,
             "item": "Nosh Bean"
           }
-        ]
+        ],
+        "wildCycles": 84.0
       },
       "description": null,
       "fertilizer": [
@@ -178,6 +192,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 9800.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Nosh Sprout",
       "pressure": 0.025,
       "seed": "Nosh Bean",
@@ -202,6 +220,12 @@
       ]
     },
     {
+      "air": {
+        "coolsBy": null,
+        "gives": [],
+        "kgPerCycle": null,
+        "takes": "Carbon Dioxide"
+      },
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Ice Cave Biome"],
       "celsius": {
@@ -218,7 +242,8 @@
             "count": 36,
             "item": "Oxylite"
           }
-        ]
+        ],
+        "wildCycles": 8.0
       },
       "description": null,
       "fertilizer": [
@@ -230,6 +255,10 @@
       "id": "BlueGrass",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Alveo Vera",
       "pressure": 0,
       "seed": "Alveo Vera Seed",
@@ -242,6 +271,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Carbon Dioxide",
         "Polluted Oxygen",
@@ -264,6 +294,10 @@
       "id": "BulbPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Buddy Bud",
       "pressure": 0.15,
       "seed": "Buddy Bud Seed",
@@ -295,6 +329,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -317,12 +352,17 @@
       "id": "Bulbloom",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Bulbloom",
       "pressure": -3.4028235e38,
       "seed": "Bulbloom Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": [
         "Carbon Dioxide",
         "Chlorine Gas",
@@ -344,7 +384,8 @@
             "count": 1,
             "item": "Mimika"
           }
-        ]
+        ],
+        "wildCycles": 20.0
       },
       "description": "Mimika Buds are self-harvesting plants that produce airborne Mimikas.\n\nMimikas boost growth for nearby Plants before hardening into Mimillet.",
       "fertilizer": [
@@ -356,12 +397,17 @@
       "id": "ButterflyPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 7400.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Mimika Bud",
       "pressure": 0.15,
       "seed": "Mimillet",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Oily Biome"],
       "celsius": {
@@ -377,6 +423,10 @@
       "id": "CactusPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Jumping Joya",
       "pressure": -3.4028235e38,
       "seed": "Joya Seed",
@@ -414,6 +464,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Cool Pool Biome"],
       "celsius": {
@@ -430,7 +481,8 @@
             "count": 1,
             "item": "Plume Squash"
           }
-        ]
+        ],
+        "wildCycles": 36.0
       },
       "description": "Plume Squashes are sweet, nutrient-rich tubers that can be harvested for Food.",
       "fertilizer": [],
@@ -442,6 +494,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Plume Squash Plant",
       "pressure": 0.15,
       "seed": "Plume Squash Seed",
@@ -454,6 +510,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -476,7 +533,8 @@
             "count": 50,
             "item": "Pearl"
           }
-        ]
+        ],
+        "wildCycles": 32.0
       },
       "description": "Clampums are aquatic bivalves that transform Sand into Pearl.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
       "fertilizer": [
@@ -488,12 +546,22 @@
       "id": "Clam",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Clampum",
       "pressure": -3.4028235e38,
       "seed": "Clampum Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": {
+        "coolsBy": 5.0,
+        "gives": [],
+        "kgPerCycle": 600.0,
+        "takes": null
+      },
       "atmospheres": [],
       "biomes": [
         "Feather Biome",
@@ -520,6 +588,10 @@
       "id": "ColdBreather",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": null,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Wheezewort",
       "pressure": null,
       "seed": "Wort Seed",
@@ -566,6 +638,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Tundra Biome"],
       "celsius": {
@@ -582,7 +655,8 @@
             "count": 18,
             "item": "Sleet Wheat Grain"
           }
-        ]
+        ],
+        "wildCycles": 72.0
       },
       "description": "Sleet Wheat produces Sleet Wheat Grain, a chilly grain that can be processed into Food.",
       "fertilizer": [
@@ -599,6 +673,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 12200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Sleet Wheat",
       "pressure": 0.15,
       "seed": "Sleet Wheat Grain",
@@ -633,6 +711,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Radioactive Biome"],
       "celsius": {
@@ -649,7 +728,8 @@
             "count": 10,
             "item": "Plant Meat"
           }
-        ]
+        ],
+        "wildCycles": 120.0
       },
       "description": "Critter Traps are carnivorous plants that consume small-to-medium-sized critters and release Hydrogen Gas as waste.",
       "fertilizer": [],
@@ -661,6 +741,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Saturn Critter Trap",
       "pressure": -3.4028235e38,
       "seed": "Saturn Critter Trap Seed",
@@ -685,6 +769,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Wasteland Biome"],
       "celsius": {
@@ -700,6 +785,10 @@
       "id": "Cylindrica",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Bliss Burst",
       "pressure": 0.15,
       "seed": "Bliss Burst Seed",
@@ -722,6 +811,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Feather Biome"],
       "celsius": {
@@ -738,7 +828,8 @@
             "count": 1,
             "item": "Dewdrip"
           }
-        ]
+        ],
+        "wildCycles": 8.0
       },
       "description": "Dew Drippers produce Dewdrips that can be crushed into Brackene.",
       "fertilizer": [
@@ -750,12 +841,17 @@
       "id": "DewDripperPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Dew Dripper",
       "pressure": 0.25,
       "seed": "Dew Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Beach Biome"],
       "celsius": {
@@ -772,7 +868,8 @@
             "count": 700,
             "item": "Gum Wood"
           }
-        ]
+        ],
+        "wildCycles": 40.0
       },
       "description": "Gum Palms can be harvested for Gum Wood, which can be processed into Latex at the Plant Pulverizer.\n\nDue to their size, they can only be planted in a Wide Hydroponic Farm.",
       "fertilizer": [
@@ -784,12 +881,22 @@
       "id": "DewPalm",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Gum Palm",
       "pressure": 0.15,
       "seed": "Gum Palm Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": {
+        "coolsBy": null,
+        "gives": [],
+        "kgPerCycle": null,
+        "takes": "Chlorine Gas"
+      },
       "atmospheres": ["Chlorine Gas"],
       "biomes": ["Feather Biome"],
       "celsius": {
@@ -806,19 +913,25 @@
             "count": 36,
             "item": "Megafrond Grain"
           }
-        ]
+        ],
+        "wildCycles": 36.0
       },
       "description": "Megafronds produce Megafrond Grain, an ancient grain that can be processed into Food.",
       "fertilizer": [],
       "id": "Dinofern",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Megafrond",
       "pressure": 0.5,
       "seed": "Megafrond Spore",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Oily Biome"],
       "celsius": {
@@ -834,6 +947,10 @@
       "id": "EvilFlower",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 12200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Sporechid",
       "pressure": 0.15,
       "seed": "Sporechid Seed",
@@ -871,6 +988,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -892,12 +1010,22 @@
       "id": "FilamentPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Petta Pouf",
       "pressure": -3.4028235e38,
       "seed": "Petta Pouf Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": {
+        "coolsBy": null,
+        "gives": [],
+        "kgPerCycle": null,
+        "takes": "Oxygen"
+      },
       "atmospheres": ["Oxygen"],
       "biomes": [],
       "celsius": {
@@ -914,7 +1042,8 @@
             "count": 350,
             "item": "Water"
           }
-        ]
+        ],
+        "wildCycles": 40.0
       },
       "description": "Hydrocacti act as natural Water filters when given access to Sand.",
       "fertilizer": [
@@ -931,12 +1060,17 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Hydrocactus",
       "pressure": 0.025,
       "seed": "Hydrocactus Seed",
       "worlds": []
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Wetlands Biome"],
       "celsius": {
@@ -953,19 +1087,25 @@
             "count": 264,
             "item": "Amber"
           }
-        ]
+        ],
+        "wildCycles": 48.0
       },
       "description": "Lura plants are carnivorous plants that trap flying critters, such as Gnits.\n\nTheir digestive processes produce harvestable Amber.",
       "fertilizer": [],
       "id": "FlyTrapPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 7400.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Lura Plant",
       "pressure": 0.15,
       "seed": "Lura Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Barren Biome", "Forest Biome"],
       "celsius": {
@@ -982,7 +1122,8 @@
             "count": 300,
             "item": "Wood"
           }
-        ]
+        ],
+        "wildCycles": 18.0
       },
       "description": null,
       "fertilizer": [
@@ -999,6 +1140,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 9800.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Arbor Tree",
       "pressure": 0.15,
       "seed": "Arbor Acorn",
@@ -1033,6 +1178,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Garden Biome"],
       "celsius": {
@@ -1048,12 +1194,17 @@
       "id": "GardenDecorPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Ring Rosebush",
       "pressure": -3.4028235e38,
       "seed": "Rosebush Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Garden Biome"],
       "celsius": {
@@ -1070,7 +1221,8 @@
             "count": 1,
             "item": "Sweatcorn"
           }
-        ]
+        ],
+        "wildCycles": 12.0
       },
       "description": "Sweatcorn Stalks produce Sweatcorn, a crisp vegetable that can be harvested for Food.",
       "fertilizer": [
@@ -1082,12 +1234,17 @@
       "id": "GardenFoodPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Sweatcorn Stalk",
       "pressure": 0.15,
       "seed": "Sweatcorn Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Moo Biome"],
       "celsius": {
@@ -1104,7 +1261,8 @@
             "count": 400,
             "item": "Plant Husk"
           }
-        ]
+        ],
+        "wildCycles": 16.0
       },
       "description": "Gas Grass is an alien lifeform tentatively categorized as a \"plant.\"\n\nIt can be harvested for Plant Husk or eaten as-is by Moos.",
       "fertilizer": [
@@ -1121,12 +1279,17 @@
         }
       ],
       "light": "light",
+      "lux": 10000.0,
+      "maxRadiation": 12200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Gas Grass",
       "pressure": -3.4028235e38,
       "seed": "Gas Grass Seed",
       "worlds": ["Moo Asteroid"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Ice Cave Biome"],
       "celsius": {
@@ -1143,7 +1306,8 @@
             "count": 1,
             "item": "Pikeapple"
           }
-        ]
+        ],
+        "wildCycles": 12.0
       },
       "description": "Pikeapple bushes produce Pikeapple, a useful yet almost unbearably fragrant Food.",
       "fertilizer": [
@@ -1155,6 +1319,10 @@
       "id": "HardSkinBerryPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Pikeapple Bush",
       "pressure": 0.15,
       "seed": "Pikeapple Bush Seed",
@@ -1167,6 +1335,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Carbon Dioxide",
         "Chlorine Gas",
@@ -1188,6 +1357,10 @@
       "id": "IceFlower",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Idylla Flower",
       "pressure": 0.15,
       "seed": "Idylla Seed",
@@ -1201,6 +1374,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -1225,7 +1399,8 @@
             "count": 50,
             "item": "Seakomb Leaf"
           }
-        ]
+        ],
+        "wildCycles": 20.0
       },
       "description": "Seakombs consume Polluted Dirt.\n\nTheir leaves can be processed to extract Phyto Oil.",
       "fertilizer": [
@@ -1237,12 +1412,17 @@
       "id": "KelpPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 7400.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Seakomb",
       "pressure": -3.4028235e38,
       "seed": "Seakomb Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": [
         "Carbon Dioxide",
         "Chlorine Gas",
@@ -1264,6 +1444,10 @@
       "id": "LeafyPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Mirth Leaf",
       "pressure": 0.15,
       "seed": "Mirth Leaf Seed",
@@ -1311,6 +1495,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Marsh Biome"],
       "celsius": {
@@ -1327,7 +1512,8 @@
             "count": 1,
             "item": "Mushroom"
           }
-        ]
+        ],
+        "wildCycles": 30.0
       },
       "description": "Dusk Caps produce Mushrooms, fungal growths that can be harvested for Food.",
       "fertilizer": [
@@ -1339,6 +1525,10 @@
       "id": "MushroomPlant",
       "irrigation": [],
       "light": "dark",
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Dusk Cap",
       "pressure": 0.15,
       "seed": "Fungal Spore",
@@ -1369,6 +1559,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -1400,12 +1591,22 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Flue Coral",
       "pressure": -3.4028235e38,
       "seed": "Flue Coral Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": {
+        "coolsBy": null,
+        "gives": ["Oxygen"],
+        "kgPerCycle": null,
+        "takes": "Carbon Dioxide"
+      },
       "atmospheres": ["Carbon Dioxide"],
       "biomes": ["Barren Biome", "Forest Biome"],
       "celsius": {
@@ -1431,6 +1632,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Oxyfern",
       "pressure": 0.025,
       "seed": "Oxyfern Seed",
@@ -1462,6 +1667,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -1484,7 +1690,8 @@
             "count": 80,
             "item": "Phosphorite"
           }
-        ]
+        ],
+        "wildCycles": 16.0
       },
       "description": "Starnacles are aquatic organisms that consume Coquina.\n\n Its Phosphorite build-up can be consumed by Beakons or harvested by Duplicants.",
       "fertilizer": [
@@ -1496,12 +1703,17 @@
       "id": "PlanktonCoral",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Starnacle",
       "pressure": -3.4028235e38,
       "seed": "Starnacle Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Sandstone Biome"],
       "celsius": {
@@ -1518,7 +1730,8 @@
             "count": 1,
             "item": "Bristle Berry"
           }
-        ]
+        ],
+        "wildCycles": 24.0
       },
       "description": "Bristle Blossoms produce Bristle Berry, a prickly edible bud.",
       "fertilizer": [],
@@ -1530,6 +1743,10 @@
         }
       ],
       "light": "light",
+      "lux": 200.0,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Bristle Blossom",
       "pressure": 0.15,
       "seed": "Blossom Seed",
@@ -1557,6 +1774,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Sandstone Biome"],
       "celsius": {
@@ -1572,6 +1790,10 @@
       "id": "PrickleGrass",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 900.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Bluff Briar",
       "pressure": 0.15,
       "seed": "Briar Seed",
@@ -1599,6 +1821,12 @@
       ]
     },
     {
+      "air": {
+        "coolsBy": null,
+        "gives": [],
+        "kgPerCycle": null,
+        "takes": "Chlorine Gas"
+      },
       "atmospheres": ["Chlorine Gas"],
       "biomes": ["Rust Biome"],
       "celsius": {
@@ -1615,7 +1843,8 @@
             "count": 65,
             "item": "Salt"
           }
-        ]
+        ],
+        "wildCycles": 24.0
       },
       "description": "Dasha Saltvines consume small amounts of Chlorine Gas and form sodium deposits as they grow, producing harvestable Salt.",
       "fertilizer": [
@@ -1627,6 +1856,10 @@
       "id": "SaltPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 7400.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Dasha Saltvine",
       "pressure": 0.025,
       "seed": "Dasha Saltvine Seed",
@@ -1657,6 +1890,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Beach Biome"],
       "celsius": {
@@ -1673,7 +1907,8 @@
             "count": 1,
             "item": "Salty Sticks"
           }
-        ]
+        ],
+        "wildCycles": 16.0
       },
       "description": "Sodicane produces Salty Sticks, a sodium-rich Food that leaves Duplicants feeling quite parched.",
       "fertilizer": [
@@ -1685,12 +1920,17 @@
       "id": "SaltySticksPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 9800.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Sodicane",
       "pressure": 0.15,
       "seed": "Sodicane Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Brine", "Salt Water", "Water"],
       "biomes": ["Ocean Biome", "Reef Biome"],
       "celsius": {
@@ -1707,7 +1947,8 @@
             "count": 12,
             "item": "Lettuce"
           }
-        ]
+        ],
+        "wildCycles": 48.0
       },
       "description": "Waterweeds thrive in liquid environments and can be harvested for fresh, edible Lettuce.",
       "fertilizer": [],
@@ -1719,6 +1960,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 7400.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Waterweed",
       "pressure": -3.4028235e38,
       "seed": "Waterweed Seed",
@@ -1760,6 +2005,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -1782,7 +2028,8 @@
             "count": 1,
             "item": "Kelpole"
           }
-        ]
+        ],
+        "wildCycles": null
       },
       "description": "Tower Kelp is an aquatic plant that grows in temperate pools.\n\nIt can be harvested for Nori.",
       "fertilizer": [
@@ -1799,12 +2046,17 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Tower Kelp",
       "pressure": -3.4028235e38,
       "seed": "Tower Kelp Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": [
         "Carbon Dioxide",
         "Polluted Oxygen",
@@ -1827,7 +2079,8 @@
             "count": 20,
             "item": "Nectar"
           }
-        ]
+        ],
+        "wildCycles": 1.0
       },
       "description": "Bonbon Tree branches synthesize Light to produce Nectar.\n\nBranches can be harvested for Wood.\n\nBonbon Trees can shed most environmental debris, and rarely become entombed.",
       "fertilizer": [
@@ -1839,6 +2092,10 @@
       "id": "SpaceTree",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 12200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Bonbon Tree",
       "pressure": -3.4028235e38,
       "seed": "Bonbon Tree Seed",
@@ -1851,6 +2108,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [],
       "biomes": ["Jungle Biome", "Ocean Biome"],
       "celsius": {
@@ -1867,7 +2125,8 @@
             "count": 4,
             "item": "Pincha Peppernut"
           }
-        ]
+        ],
+        "wildCycles": 32.0
       },
       "description": null,
       "fertilizer": [
@@ -1884,6 +2143,10 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 9800.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Pincha Pepperplant",
       "pressure": 0.15,
       "seed": "Pincha Pepper Seed",
@@ -1929,6 +2192,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": [],
       "celsius": {
@@ -1945,7 +2209,8 @@
             "count": 8,
             "item": "Grubfruit"
           }
-        ]
+        ],
+        "wildCycles": 32.0
       },
       "description": "A Grubfruit Plant that has flourished after being tended by a Divergent critter.\n\nIt will produce high quality Grubfruits.",
       "fertilizer": [
@@ -1957,12 +2222,17 @@
       "id": "SuperWormPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 9800.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Grubfruit Plant",
       "pressure": 0.15,
       "seed": "Grubfruit Seed",
       "worlds": []
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Swampy Biome"],
       "celsius": {
@@ -1979,7 +2249,8 @@
             "count": 1,
             "item": "Bog Jelly"
           }
-        ]
+        ],
+        "wildCycles": 26.4
       },
       "description": "Bog Buckets produce juicy, sweet Bog Jellies for Food.",
       "fertilizer": [],
@@ -1991,6 +2262,10 @@
         }
       ],
       "light": "dark",
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Bog Bucket",
       "pressure": 0.15,
       "seed": "Bog Bucket Seed",
@@ -2010,6 +2285,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Chlorine Gas"],
       "biomes": ["Jungle Biome"],
       "celsius": {
@@ -2026,13 +2302,18 @@
             "count": 2,
             "item": "Balm Lily Flower"
           }
-        ]
+        ],
+        "wildCycles": 48.0
       },
       "description": "Balm Lilies produce Balm Lily Flower, a lovely bloom with medicinal properties.",
       "fertilizer": [],
       "id": "SwampLily",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 4600.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Balm Lily",
       "pressure": 0.15,
       "seed": "Balm Lily Seed",
@@ -2066,6 +2347,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Radioactive Biome"],
       "celsius": {
@@ -2081,6 +2363,10 @@
       "id": "ToePlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Tranquil Toes",
       "pressure": 0.15,
       "seed": "Tranquil Toe Seed",
@@ -2105,6 +2391,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -2128,7 +2415,8 @@
             "count": 200,
             "item": "Plastic"
           }
-        ]
+        ],
+        "wildCycles": 32.0
       },
       "description": "Tublias are aquatic organisms that sprout in Hot liquid environments.\n\nThey can be harvested for Plastic.",
       "fertilizer": [
@@ -2149,12 +2437,17 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Tublia",
       "pressure": -3.4028235e38,
       "seed": "Tublia Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": [
         "Brine",
         "Polluted Water",
@@ -2177,7 +2470,8 @@
             "count": 1,
             "item": "Pinpoki"
           }
-        ]
+        ],
+        "wildCycles": 64.0
       },
       "description": "Pinpokets produce Pinpoki, which can be processed into Uni or Diamond.",
       "fertilizer": [
@@ -2189,12 +2483,17 @@
       "id": "UrchinPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Pinpoket",
       "pressure": -3.4028235e38,
       "seed": "Pinpoket Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Garden Biome"],
       "celsius": {
@@ -2211,7 +2510,8 @@
             "count": 1,
             "item": "Ovagro Fig"
           }
-        ]
+        ],
+        "wildCycles": null
       },
       "description": "Ovagro Nodes are trellis plants that spread onto nearby available surfaces.\n\nA single Ovagro Node can support several Ovagro Vines without any increase in its Water requirements.",
       "fertilizer": [],
@@ -2223,12 +2523,17 @@
         }
       ],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Ovagro Node",
       "pressure": -3.4028235e38,
       "seed": "Ovagro Node Seed",
       "worlds": ["RelicAAAAAAAGHH", "Relica", "Relica Asteroid", "Relica Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Beach Biome"],
       "celsius": {
@@ -2244,12 +2549,17 @@
       "id": "WaterCups",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 2200.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Husha Cups",
       "pressure": 0.15,
       "seed": "Husha Cups Seed",
       "worlds": ["Marinea", "Marinea Asteroid", "Marinea Minor"]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Swampy Biome"],
       "celsius": {
@@ -2265,6 +2575,10 @@
       "id": "WineCups",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 900.0,
+      "minRadiation": null,
+      "mutable": false,
       "name": "Mellow Mallow",
       "pressure": 0.15,
       "seed": "Mallow Seed",
@@ -2284,6 +2598,7 @@
       ]
     },
     {
+      "air": null,
       "atmospheres": ["Carbon Dioxide", "Polluted Oxygen", "Oxygen"],
       "biomes": ["Wasteland Biome"],
       "celsius": {
@@ -2300,7 +2615,8 @@
             "count": 1,
             "item": "Spindly Grubfruit"
           }
-        ]
+        ],
+        "wildCycles": 16.0
       },
       "description": "Spindly Grubfruit Plants produce Spindly Grubfruit for Food.\n\nIf it is tended by a Divergent critter, it will produce high quality fruits instead.",
       "fertilizer": [
@@ -2312,6 +2628,10 @@
       "id": "WormPlant",
       "irrigation": [],
       "light": null,
+      "lux": null,
+      "maxRadiation": 9800.0,
+      "minRadiation": null,
+      "mutable": true,
       "name": "Spindly Grubfruit Plant",
       "pressure": 0.15,
       "seed": "Grubfruit Seed",
