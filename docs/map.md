@@ -88,8 +88,13 @@ game settings that differ from the default, and each asteroid by the game's name
 - A click on the ground opens nothing, as on the Valheim map: the page passes the viewer no `describe`, so panning
   and clicking never raise a card. The cursor's cell shows in the corner (`onCursor`, `pages.map.cursor`).
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
-  rolled average, eruption and rest, and, for water, natural gas and hydrogen, what its average feeds (Electrolyzers,
-  generators). Other places are named by react-intl messages (`pages.map.places.*`).
+  rolled average, eruption and rest, and what its average feeds (`lib/oni/feeds.ts`, from the game's buildings in
+  `lib/oni/constants.ts`): hot water the electrolyzers and the duplicants their oxygen keeps; polluted water the water
+  sieves, then the same; salt water and brine the desalinators, with the water and salt they give; steam the steam
+  turbines and their watts, in proportion to its temperature, or a note that it is too cool when it comes out below
+  the turbine's lowest; natural gas and hydrogen their generators. Each line is a message (`pages.map.geyser.*`);
+  its numbers keep the digits `FEED_DIGITS` names. Other places are named by react-intl messages
+  (`pages.map.places.*`).
 - Pictures: everything a world starts with (the ruins' buildings and furniture, the printing pod's
   surroundings, critters, plants, every geyser as its type) stands in its game picture (`mapSprites()`,
   `@seed-archive/map` 1.16.0 `textures.sprites`). The generator writes the sheet `public/textures/sprites.png`
