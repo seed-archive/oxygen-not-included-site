@@ -5,7 +5,6 @@ import { madeBy } from "@seed-archive/ui/crafting";
 import { flattenMessages } from "@seed-archive/ui/localization";
 
 import { OniCraftingContext } from "@/components/oni/crafting/context";
-import { matches } from "@/components/oni/crafting/RecipeBook/finder";
 import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
 import { bookOf, CONSTRUCTION, Game } from "@/lib/crafting";
 import { MESSAGES } from "@/lib/i18n";
@@ -19,9 +18,7 @@ const book = bookOf(Game.BASE, (path) => path, {
 const draw = (item: string) =>
   renderToStaticMarkup(
     <IntlProvider locale="en" messages={flattenMessages(MESSAGES.en)}>
-      <OniCraftingContext.Provider
-        value={{ book, open: () => {}, search: null, show: () => {} }}
-      >
+      <OniCraftingContext.Provider value={{ book, open: () => {} }}>
         <RecipeRows recipes={madeBy(book, item)} />
       </OniCraftingContext.Provider>
     </IntlProvider>,
@@ -39,12 +36,37 @@ const cells = (html: string, tag: "th" | "td") =>
 describe("the site's recipe table", () => {
   // The Electrolyzer is built at "Construction"; the table names no station
   // before its result and draws no arrow.
-  it("draws Result and Ingredients as two columns, no station, no arrow", () => {
+  // The standard's table: "Item | Ingredients", no arrow, the station only as
+  // a note under the item.
+  it("draws Item and Ingredients as two columns, no arrow", () => {
     const html = draw("Electrolyzer");
     const heads = cells(html, "th");
-    expect(heads).toEqual(["Result", "Ingredients"]);
-    expect(html.includes("Construction")).toEqual(false);
+    expect(heads).toEqual(["Item", "Ingredients"]);
     expect(html.includes("→")).toEqual(false);
+  });
+
+  // The Metal Refinery turns Galena into Lead and Sulfur: Lead is the item,
+  // Sulfur its by-product on a second line after a "+", and the notes give
+  // the station, the time and its power.
+  it("puts a by-product under its item after a +, the notes under both", () => {
+    const [item] = cells(draw("Lead").replace(/\n/g, ""), "td");
+    const text = item.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
+    const lead = text.indexOf("Lead");
+    const plus = text.indexOf("+");
+    const sulfur = text.indexOf("Sulfur");
+    expect(lead >= 0 && lead < plus && plus < sulfur).toEqual(true);
+    expect(text.includes("Metal Refinery · 40 s · 1200 W")).toEqual(true);
+  });
+
+  // A piece counts "× n" only above one: the Dehydrator packs six Dehydrated
+  // Salsas, the Electrolyzer is one building.
+  it.each([
+    ["DehydratedSalsa", "× 6"],
+    ["Electrolyzer", null],
+  ])("writes %s's count as %s", (item, written) => {
+    const [cell] = cells(draw(item), "td");
+    const counts = cell.match(/× \d+/g);
+    expect(counts?.[0] ?? null).toEqual(written);
   });
 
   // The Microbe Musher makes a Mush Bar of Dirt and of Water or Mucin: each
@@ -59,18 +81,5 @@ describe("the site's recipe table", () => {
     expect(result.includes("Mush Bar")).toEqual(true);
     expect(lines).toEqual([" Dirt 75 kg ", " Water 75 kg ", " Mucin 75 kg "]);
     expect(oneOf).toHaveLength(1);
-  });
-});
-
-describe("the recipe search", () => {
-  // The Electrolyzer takes any Metal Ore: Copper Ore at hand fills that slot,
-  // Granite does not.
-  it.each([
-    ["Cuprite", true],
-    ["Granite", false],
-  ])("with %s at hand finds the Electrolyzer: %s", (item, found) => {
-    const [electrolyzer] = madeBy(book, "Electrolyzer");
-    const matched = matches(book, electrolyzer, { have: [item], want: null });
-    expect(matched).toEqual(found);
   });
 });

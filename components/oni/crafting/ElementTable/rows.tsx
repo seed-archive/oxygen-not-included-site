@@ -14,7 +14,7 @@ import { madeBy } from "@seed-archive/ui/crafting";
 import { useOniCrafting } from "@/components/oni/crafting/context";
 import { ItemPart } from "@/components/oni/crafting/ItemPart";
 import { sitePath } from "@/components/oni/crafting/useBook";
-import { ELEMENTS, FABRICATORS, recipesPath } from "@/lib/crafting";
+import { ELEMENTS, FABRICATORS, makerOf, recipesPath } from "@/lib/crafting";
 
 // A row an element: its name (a click opens its card), its state, whether an
 // asteroid holds it, and what makes it in the page's book: a link to the
@@ -27,9 +27,7 @@ export const ElementRows: FC = () => {
     <TableBody>
       {ELEMENTS.map(({ id, state, raw }) => {
         const makers = madeBy(book, id);
-        const crafted = makers.some((r) =>
-          r.at.some((s) => FABRICATORS.includes(s)),
-        );
+        const maker = makerOf(id);
         const converters = [
           ...new Set(
             makers.flatMap((r) => r.at.filter((s) => !FABRICATORS.includes(s))),
@@ -48,8 +46,8 @@ export const ElementRows: FC = () => {
             </TableCell>
             <TableCell>
               <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
-                {crafted ? (
-                  <Link href={sitePath(lang, recipesPath({ want: id }))}>
+                {maker ? (
+                  <Link href={sitePath(lang, recipesPath(maker, id))}>
                     <FormattedMessage id="pages.database.crafting.recipesLink" />
                   </Link>
                 ) : null}

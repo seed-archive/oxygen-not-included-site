@@ -10,6 +10,9 @@ header, the four index pages, the trails of the pages under them, and the sitema
   the index. The description stands alone under the page's name (the portal's `docs/seo.md` → An index line): it
   starts with a capital, holds no `<link>` or `<b>` mark, no question and no colon, is at most `LINE_MAX` characters,
   and does not repeat the page's name.
+- A page may group pages of its own (`pages`): Recipes groups the crafting and the cooking recipes. The header and
+  the index list the group; its own page links them, their trails read Home › item › group › page (`PageFrame`'s
+  `group`), and the sitemap lists every page.
 - Paths are without the language (`/tools/map`). Links add it (D20).
 - `siteMenu(intl, lang)` turns `MENU` into the shared package's `MenuItem` shape (`@seed-archive/ui/menu`):
   - each label is formatted in the page's language;

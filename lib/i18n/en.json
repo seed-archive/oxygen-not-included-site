@@ -37,10 +37,12 @@
     "aquaticPlanetPack": "The Aquatic Planet Pack",
     "storyTraits": "Story traits",
     "recipes": "Recipes",
+    "craftingRecipes": "Crafting recipes",
+    "cookingRecipes": "Cooking recipes",
     "buildings": "Buildings",
     "elements": "Elements",
     "crafting": {
-      "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {×{n}}}",
+      "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {× {n}}}",
       "oneOf": "one of",
       "kept": "kept",
       "short": "Short",
@@ -70,6 +72,9 @@
       "showMade": "Show these recipes",
       "showUsed": "Show recipes with it",
       "result": "Result",
+      "item": "Item",
+      "wantMake": "What you want to make",
+      "notes": "{station}{seconds, select, none {} other { · {seconds} s}}{watts, select, none {} other { · {watts} W}}",
       "ingredients": "Ingredients"
     }
   },
@@ -160,10 +165,6 @@
         "base": "Base game",
         "spacedOut": "Spaced Out!",
         "menu": "Build menu",
-        "allMenus": "Every menu",
-        "other": "Other",
-        "fabricator": "Fabricator",
-        "allFabricators": "Every fabricator",
         "facts": "{state, select, solid {Solid} liquid {Liquid} gas {Gas} other {}}{raw, select, yes { · on the asteroid} other {}}",
         "buildingsLead": "<b>What is a building made of?</b> Its materials, the research that opens it, and for a converter what it turns into what every second; a click on any material opens its card.",
         "elementsLead": "<b>Where does an element come from?</b> Each one with a link to the recipes that make it and the buildings that convert something into it; an element your asteroid holds is marked raw.",
@@ -315,8 +316,12 @@
     },
     "tools": {
       "map": "Type a seed to see every asteroid of its cluster, with its biomes, geysers and buildings, cell by cell.",
-      "recipes": "What every fabricator makes, from what, and what it takes from your asteroid down to the raw ore.",
-      "recipesLead": "<b>What does a fabricator make, and from what?</b> Pick its build menu, then type what you have or what you want; a click on any item opens its tree down to what your asteroid holds, rounded to whole batches."
+      "recipes": "What every fabricator and every kitchen makes, from what, and what it takes from your asteroid down to the raw ore.",
+      "recipesLead": "<b>Where is a recipe?</b> The <crafting>crafting recipes</crafting> hold every fabricator, from the Kiln to the Molecular Forge; the <cooking>cooking recipes</cooking> hold every station of the Food menu.",
+      "craftingRecipes": "What every fabricator makes, from what, how long it takes and what else comes out.",
+      "craftingRecipesLead": "<b>What does a fabricator make, and from what?</b> Pick the station, then what you want to make; whatever else a recipe gives stands under its item after a +, and a click on any item opens its tree down to what your asteroid holds.",
+      "cookingRecipes": "What every kitchen station cooks, from what, and how long it takes.",
+      "cookingRecipesLead": "<b>What can you cook, and from what?</b> Pick the station, then the dish; a click on any item opens its tree down to what your asteroid grows."
     },
     "map": {
       "title": "Oxygen Not Included seed map",

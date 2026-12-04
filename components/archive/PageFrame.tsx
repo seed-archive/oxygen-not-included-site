@@ -15,6 +15,8 @@ import { serverFormat } from "@/lib/i18n/server";
 export function PageFrame(props: {
   lang: string;
   section: { id: string; href: string };
+  // The page that groups this one, a level between the section and the page.
+  group?: { id: string; href: string };
   crumb?: string;
   title: string;
   children: ReactNode;
@@ -28,6 +30,9 @@ export function PageFrame(props: {
           href: props.section.href,
         }
       : { name: serverFormat(lang, props.section.id) },
+    ...(props.group
+      ? [{ name: serverFormat(lang, props.group.id), href: props.group.href }]
+      : []),
     ...(props.crumb ? [{ name: serverFormat(lang, props.crumb) }] : []),
   ];
   return (
