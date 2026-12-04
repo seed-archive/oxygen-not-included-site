@@ -24,6 +24,7 @@ import { MapClient, type World } from "@seed-archive/map/client";
 import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
+import { AsteroidSummary } from "@/components/oni/AsteroidSummary";
 import { SeedField } from "@/components/oni/SeedField";
 import { SeedSettings } from "@/components/oni/SeedSettings";
 import {
@@ -32,6 +33,7 @@ import {
   GEYSER_NAMES,
   type Geyser,
   moduleUrl,
+  type Place,
   SEEDS,
   WORLD_NAMES,
 } from "@/lib/oni/generator";
@@ -44,6 +46,7 @@ import {
 } from "@/lib/oni/palette";
 import { CYCLE_SECONDS } from "@/lib/oni/constants";
 import { feeds } from "@/lib/oni/feeds";
+import { asteroidSummary } from "@/lib/oni/summary";
 
 // Kinds that are placed devices rather than geysers.
 const DEVICE = new Set(DEVICES);
@@ -162,7 +165,7 @@ export function MapScreen() {
 
   const [client, setClient] = useState<MapClient | null>(null);
   const [worlds, setWorlds] = useState<World[]>([]);
-  const [markers, setMarkers] = useState<Marker[]>([]);
+  const [places, setPlaces] = useState<Place[]>([]);
   const [sprites, setSprites] = useState<Float32Array | null>(null);
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
   const palette = useMemo(() => mapPalette(), []);
@@ -187,29 +190,31 @@ export function MapScreen() {
     client
       .call<Float32Array>(SPRITES_CALL, [seed, index])
       .then((raw) => live && setSprites(raw));
-    client.places(seed, index).then((raw) => {
-      if (!live) {
-        return;
-      }
-      setMarkers(
-        decodePlaces(raw).map((p) => ({
-          layer: "places",
-          x: p.x,
-          y: p.y,
-          card: {
-            title: GEYSER_NAMES[p.kind] ?? t(`pages.map.places.${p.kind}`),
-            meta: `x ${Math.round(p.x)}, y ${Math.round(p.y)}`,
-            lines: p.geyser ? geyserLines(p.kind, p.geyser, t) : [],
-          },
-          // Geysers white, the placed devices gold (our own choice).
-          dot: { radius: 5, fill: DEVICE.has(p.kind) ? "#ffc107" : "#ffffff" },
-        })),
-      );
-    });
+    client
+      .places(seed, index)
+      .then((raw) => live && setPlaces(decodePlaces(raw)));
     return () => {
       live = false;
     };
-  }, [client, seed, index, t]);
+  }, [client, seed, index]);
+
+  const markers: Marker[] = useMemo(
+    () =>
+      places.map((p) => ({
+        layer: "places",
+        x: p.x,
+        y: p.y,
+        card: {
+          title: GEYSER_NAMES[p.kind] ?? t(`pages.map.places.${p.kind}`),
+          meta: `x ${Math.round(p.x)}, y ${Math.round(p.y)}`,
+          lines: p.geyser ? geyserLines(p.kind, p.geyser, t) : [],
+        },
+        // Geysers white, the placed devices gold (our own choice).
+        dot: { radius: 5, fill: DEVICE.has(p.kind) ? "#ffc107" : "#ffffff" },
+      })),
+    [places, t],
+  );
+  const summary = useMemo(() => asteroidSummary(places), [places]);
 
   const world = useMemo(
     () => (worlds[index] ? { index, bounds: worlds[index] } : null),
@@ -310,6 +315,9 @@ export function MapScreen() {
             ) : null}
             {seed && worlds.length > 0 ? (
               <SeedSettings client={client} seed={seed} worlds={worlds} />
+            ) : null}
+            {seed && worlds.length > 0 ? (
+              <AsteroidSummary summary={summary} />
             ) : null}
           </Stack>
         </Paper>

@@ -87,6 +87,10 @@ game settings that differ from the default, and each asteroid by the game's name
   Zoom runs from `MIN_ZOOM` to `MAX_ZOOM`; a linked cell opens at `FOCUS_ZOOM`.
 - A click on the ground opens nothing, as on the Valheim map: the page passes the viewer no `describe`, so panning
   and clicking never raise a card. The cursor's cell shows in the corner (`onCursor`, `pages.map.cursor`).
+- The asteroid's summary (`AsteroidSummary`, under the seed's settings in the panel): its geysers by average output,
+  each by its game name, then the sum of their averages by the element they emit, largest first
+  (`asteroidSummary` in `lib/oni/summary.ts`, the element of each type from `GEYSER_ELEMENTS`); a device that is not
+  a geyser does not count; an asteroid without geysers says so.
 - Places: a marker each, white for geysers, gold for the placed devices. A geyser's card has its game name, its
   rolled average, eruption and rest, and what its average feeds (`lib/oni/feeds.ts`, from the game's buildings in
   `lib/oni/constants.ts`): hot water the electrolyzers and the duplicants their oxygen keeps; polluted water the water

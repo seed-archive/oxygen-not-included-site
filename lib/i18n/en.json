@@ -331,6 +331,13 @@
       "seedInvalid": "That is not a seed: it reads like SNDST-A-1234-0-0-0.",
       "unknownSeed": "This seed names no cluster the map knows, or guarantees a mix the cluster has no room for, so the game would not make it either.",
       "cursor": "x {x}, y {y}",
+      "summary": {
+        "title": "This asteroid's geysers",
+        "geysers": "By average output",
+        "elements": "In all, by element",
+        "kgs": "{kgs} kg/s",
+        "none": "No geyser on this asteroid."
+      },
       "settings": {
         "title": "This seed's settings",
         "cluster": "Cluster",
