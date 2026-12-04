@@ -1,85 +1,140 @@
 "use client";
 
-import type { FC } from "react";
+import { type FC, useEffect, useMemo } from "react";
+import Button from "@mui/material/Button";
+import MenuItem from "@mui/material/MenuItem";
 import Stack from "@mui/material/Stack";
-import { useSearchParams } from "next/navigation";
-import { FormProvider, useForm, useWatch } from "react-hook-form";
-import { useIntl } from "react-intl";
+import TextField from "@mui/material/TextField";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import {
+  Controller,
+  FormProvider,
+  useForm,
+  useFormContext,
+  useWatch,
+} from "react-hook-form";
+import { FormattedMessage, useIntl } from "react-intl";
 
-import { ChipField } from "@/components/oni/crafting/ChipField";
+import { useOniCrafting } from "@/components/oni/crafting/context";
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
+import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
 import {
-  FABRICATORS,
-  fabricatorMenu,
   Game,
-  MENUS,
   nameOf,
-  OTHER_MENU,
+  RecipePage,
+  stationSlug,
+  stationsOf,
 } from "@/lib/crafting";
 
-import { Finder } from "./finder";
+import { WantField } from "./want";
 
-interface IRecipeFilter {
+export interface IRecipeValues {
   game: Game;
-  menu: string;
   station: string;
+  want: string | null;
 }
 
-// Every fabricator's recipes, chosen by the game's build menu and then by the
-// fabricator (`?station=` picks one, with its menu), and found by what you have
-// and what you want (`?want=`, `?have=` start the search); a click on an item
-// opens its card and its whole tree, in whole crafts, across every fabricator.
-export const RecipeBook: FC = () => {
+export interface IRecipeBookProps {
+  page: RecipePage;
+}
+
+// The station's recipes, those that make the wanted item when one is picked,
+// and the address kept in step with the form: `?station=<slug>&want=<id>`.
+const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
   const intl = useIntl();
-  const asked = useSearchParams().get("station");
-  const start = asked && FABRICATORS.includes(asked) ? asked : "";
-  const methods = useForm<IRecipeFilter>({
-    defaultValues: {
-      game: Game.BASE,
-      menu: start ? fabricatorMenu(start) : "",
-      station: start,
-    },
+  const router = useRouter();
+  const pathname = usePathname();
+  const { book } = useOniCrafting();
+  const { control, setValue } = useFormContext<IRecipeValues>();
+  const [game, station, want] = useWatch({
+    control,
+    name: ["game", "station", "want"],
   });
-  const [game, menu, picked] = useWatch({
-    control: methods.control,
-    name: ["game", "menu", "station"],
-  });
-  const stations = FABRICATORS.filter(
-    (f) => !menu || fabricatorMenu(f) === menu,
+  const stations = useMemo(() => stationsOf(page, game), [page, game]);
+  const recipes = useMemo(
+    () => book.recipes.filter((r) => r.at.includes(station)),
+    [book, station],
   );
-  // A fabricator of another menu than the one now chosen counts as none.
-  const station = stations.includes(picked) ? picked : "";
-  const label = (id: string) => intl.formatMessage({ id });
+  const items = useMemo(
+    () => [...new Set(recipes.flatMap((r) => r.out.map((o) => o.item)))],
+    [recipes],
+  );
+  // A station the game lacks opens the first; an item the station does not
+  // make is cleared.
+  useEffect(() => {
+    if (!stations.includes(station)) {
+      setValue("station", stations[0]);
+    } else if (want && !items.includes(want)) {
+      setValue("want", null);
+    }
+  }, [stations, station, items, want, setValue]);
+  useEffect(() => {
+    const params = new URLSearchParams({ station: stationSlug(station) });
+    if (want) {
+      params.set("want", want);
+    }
+    router.replace(`${pathname}?${params}`, { scroll: false });
+  }, [station, want, router, pathname]);
+  const shown = want
+    ? recipes.filter((r) => r.out.some((o) => o.item === want))
+    : recipes;
+  return (
+    <Stack spacing={2}>
+      <Stack
+        direction="row"
+        useFlexGap
+        sx={{ flexWrap: "wrap", gap: 1, alignItems: "center" }}
+      >
+        <Controller
+          name="station"
+          control={control}
+          render={({ field }) => (
+            <TextField
+              select
+              size="small"
+              label={intl.formatMessage({ id: "archive.crafting.station" })}
+              value={stations.includes(field.value) ? field.value : ""}
+              onChange={field.onChange}
+              sx={{ minWidth: 220 }}
+            >
+              {stations.map((s) => (
+                <MenuItem key={s} value={s}>
+                  {nameOf(s)}
+                </MenuItem>
+              ))}
+            </TextField>
+          )}
+        />
+        <WantField options={items} />
+        <Button disabled={!want} onClick={() => setValue("want", null)}>
+          <FormattedMessage id="archive.crafting.clear" />
+        </Button>
+      </Stack>
+      <RecipeRows recipes={shown} />
+    </Stack>
+  );
+};
+
+// One page of the recipe tool (the portal's docs/crafting.md → The recipe
+// tool): the game, then "Station" (the first by default), "What you want to
+// make" and Clear, then the recipes as the site's table. The address starts
+// it; an unknown station opens the first, an unknown item is ignored.
+export const RecipeBook: FC<IRecipeBookProps> = ({ page }) => {
+  const params = useSearchParams();
+  const stations = stationsOf(page, Game.BASE);
+  const slug = params.get("station");
+  const station = stations.find((s) => stationSlug(s) === slug) ?? stations[0];
+  const methods = useForm<IRecipeValues>({
+    defaultValues: { game: Game.BASE, station, want: params.get("want") },
+  });
+  const game = useWatch({ control: methods.control, name: "game" });
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <ChipField
-          name="menu"
-          options={[
-            { value: "", label: label("pages.database.crafting.allMenus") },
-            ...MENUS.map((m) => ({
-              value: m,
-              label:
-                m === OTHER_MENU
-                  ? label("pages.database.crafting.other")
-                  : nameOf(`menu:${m}`),
-            })),
-          ]}
-        />
-        <ChipField
-          name="station"
-          options={[
-            {
-              value: "",
-              label: label("pages.database.crafting.allFabricators"),
-            },
-            ...stations.map((s) => ({ value: s, label: nameOf(s) })),
-          ]}
-        />
         <CraftingSection game={game}>
-          <Finder stations={station ? [station] : stations} />
+          <Recipes page={page} />
         </CraftingSection>
       </Stack>
     </FormProvider>

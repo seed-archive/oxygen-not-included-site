@@ -179,19 +179,58 @@ function converterOf(row: ConverterRow): Recipe {
 export const fabricatorRecipes = (game: Game): Recipe[] =>
   RECIPES.filter((r) => inGame(game, r[5])).map(recipeOf);
 
-// The recipes tool, and its address for a fabricator's recipes
-// (`?station=`) or for the recipes that make an item (`?want=`).
+// The recipes tool (the portal's docs/crafting.md → The recipe tool): a group
+// page over two, crafting and cooking.
 export const RECIPES_PATH = "/tools/recipes";
 
-export function recipesPath(search: {
-  station?: string;
-  want?: string;
-}): string {
-  const params = new URLSearchParams(
-    Object.entries(search).filter((e): e is [string, string] => Boolean(e[1])),
-  );
-  return `${RECIPES_PATH}?${params}`;
+export enum RecipePage {
+  CRAFTING = "crafting",
+  COOKING = "cooking",
 }
+
+// The cooking page holds the stations of the game's Food build menu; every
+// other fabricator is crafting.
+const COOKING_MENU = "Food";
+
+export const pageOf = (station: string): RecipePage =>
+  menuOf(station) === COOKING_MENU ? RecipePage.COOKING : RecipePage.CRAFTING;
+
+// A station in the address: its English name in lower case with dashes.
+export const stationSlug = (station: string): string =>
+  nameOf(station)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+// A page's stations in the build menu's order (its categories in the game's
+// order, then by name), the ones outside it last, each with a recipe in the
+// game.
+export function stationsOf(page: RecipePage, game: Game): string[] {
+  const rank = (s: string) => {
+    const at = MENUS_IN_ORDER.indexOf(menuOf(s) ?? "");
+    return at < 0 ? MENUS_IN_ORDER.length : at;
+  };
+  return FABRICATORS.filter(
+    (s) =>
+      pageOf(s) === page &&
+      RECIPES.some((r) => r[0].includes(s) && inGame(game, r[5])),
+  ).sort((a, b) => rank(a) - rank(b) || nameOf(a).localeCompare(nameOf(b)));
+}
+
+// The address of a station's recipes, or of the recipes there that make an
+// item: `?station=<slug>&want=<item id>` on the station's page.
+export function recipesPath(station: string, want?: string): string {
+  const params = new URLSearchParams({ station: stationSlug(station) });
+  if (want) {
+    params.set("want", want);
+  }
+  return `${RECIPES_PATH}/${pageOf(station)}?${params}`;
+}
+
+// The first fabricator whose recipe makes an item, if any: where the
+// Database and an item's card send a reader for its recipes.
+export const makerOf = (item: string): string | undefined =>
+  RECIPES.find((r) => r[3].some(([out]) => out === item))?.[0][0];
 
 // Where an item's row is on the site: an element's on the elements page, a
 // building's on the buildings page; anything else has its card only.
@@ -244,10 +283,6 @@ export function bookOf(
   };
 }
 
-// A fabricator takes up to this many ingredients in one recipe (the game's
-// longest; our own reading of the book).
-export const SLOTS = Math.max(...RECIPES.map((r) => r[2].length));
-
 // The game's own pictures, a sheet a kind (`public/crafting/<sheet>.png`,
 // written by the Oxygen Not Included generator from each item's animation),
 // and each item's sheet and tile; an item with none keeps an empty slot.
@@ -282,21 +317,12 @@ export const MENUS_IN_ORDER = [
 export const menuOf = (building: string) =>
   BUILDINGS.find((b) => b[0] === building)?.[3] ?? null;
 
+// The power a building draws, in watts; 0 for one that needs none.
+export const wattsOf = (building: string) =>
+  BUILDINGS.find((b) => b[0] === building)?.[5] ?? 0;
+
 // The fabricators: every station a recipe names.
 export const FABRICATORS: string[] = [...new Set(RECIPES.flatMap((r) => r[0]))];
-
-// The menu of a fabricator the build menu does not list (our own name).
-export const OTHER_MENU = "Other";
-
-export const fabricatorMenu = (fabricator: string) =>
-  menuOf(fabricator) ?? OTHER_MENU;
-
-// The build menu's categories that hold a fabricator, in the game's order,
-// then the fabricators outside the build menu.
-export const MENUS: string[] = [
-  ...MENUS_IN_ORDER.filter((m) => FABRICATORS.some((f) => menuOf(f) === m)),
-  ...(FABRICATORS.some((f) => !menuOf(f)) ? [OTHER_MENU] : []),
-];
 
 export const kindOf = kindOfRow;
 

@@ -7,7 +7,14 @@ import { localePath } from "@/lib/i18n/locales";
 // same in every game): each item its index page and the pages under it, with
 // the sentence its index gives each page. The sitemap, the trails and the
 // index pages read it too. Paths are without the language; links add it (D20).
-export type MenuPage = { href: string; id: string; line: string };
+// A page may group pages of its own (the recipe tool's crafting and cooking);
+// the header lists the group, the sitemap every page.
+export type MenuPage = {
+  href: string;
+  id: string;
+  line: string;
+  pages?: MenuPage[];
+};
 export type MenuItem = {
   id: string;
   href: string;
@@ -134,6 +141,18 @@ export const MENU: MenuItem[] = [
         href: "/tools/recipes",
         id: "archive.recipes",
         line: "pages.tools.recipes",
+        pages: [
+          {
+            href: "/tools/recipes/crafting",
+            id: "archive.craftingRecipes",
+            line: "pages.tools.craftingRecipes",
+          },
+          {
+            href: "/tools/recipes/cooking",
+            id: "archive.cookingRecipes",
+            line: "pages.tools.cookingRecipes",
+          },
+        ],
       },
     ],
   },

@@ -1,7 +1,7 @@
 # Crafting: the Database's recipes, buildings and elements
 
-Three pages of the Database show how Oxygen Not Included makes things. The site draws its own items, recipe tables,
-finder and item card (`components/oni/crafting`); of the archive's shared crafting components
+The recipe tool and two pages of the Database show how Oxygen Not Included makes things. The site draws its own
+items, recipe tables, pickers and item card (`components/oni/crafting`); of the archive's shared crafting components
 (`@seed-archive/ui/crafting`) it uses only the `Book` shape, `madeBy`, `CraftingProvider` (which gives the shared
 `RecipeTree` the book, the sheets and the site's `onOpen`) and `RecipeTree` inside the card.
 
@@ -28,32 +28,46 @@ finder and item card (`components/oni/crafting`); of the archive's shared crafti
 
 | Page | What it shows |
 |---|---|
-| `/tools/recipes` | the recipes tool: the game switch, the build menu's categories (the game's menu order), the fabricators of the chosen one, and the finder over their recipes. `?station=<fabricator>` picks a fabricator and its menu; `?want=` and `?have=` start the search (`recipesPath`). The old `/database/recipes` answers a permanent redirect there, its search kept (`next.config.ts`) |
+| `/tools/recipes` | the recipe tool's group page: its lead links the two pages below. The old `/database/recipes` answers a permanent redirect here (`next.config.ts`) |
+| `/tools/recipes/crafting`, `/tools/recipes/cooking` | the recipe tool, the archive's standard (the portal's docs/crafting.md → The recipe tool): the game switch, "Station", "What you want to make", Clear, and the station's recipes as the site's table (`RecipeBook`, one route `[kind]` for both) |
 | `/database/buildings` | every building of the build menu, by menu: its materials at Construction, its converters, its power; a fabricator links to its recipes on the tool |
-| `/database/elements` | every element the book names: its state, whether an asteroid holds it, a link to the fabricators' recipes that make it on the tool, and each building that converts something into it |
+| `/database/elements` | every element the book names: its state, whether an asteroid holds it, a link to the recipes of the first fabricator that makes it on the tool, and each building that converts something into it |
 
-Each page's form (React Hook Form) holds the game, and on the recipes page the menu and the fabricator. Under it
+Each page's form (React Hook Form) holds the game, and on the recipe tool the station and the wanted item. Under it
 `CraftingSection` holds the book of the chosen game in the site's own context (`components/oni/crafting/context.ts`,
-`useOniCrafting`: the book, the opened item, the finder's search) and inside the shared `CraftingProvider` for the tree.
+`useOniCrafting`: the book and the opened item) and inside the shared `CraftingProvider` for the tree.
+
+## The recipe tool
+
+- **Crafting and cooking.** A fabricator of the game's Food build menu is a cooking station, every other one a
+  crafting station (`pageOf`). Converters (kg/s, no orders) are not stations; they stay on the buildings page. There
+  is no "By hand": every recipe needs a building.
+- **Station** lists the page's stations with a recipe in the chosen game (`stationsOf`): the build menu's categories
+  in the game's order (`MENUS_IN_ORDER`), by name within one, any outside the menu last. The first is chosen by
+  default; a game switch to a game without the chosen station picks the first again.
+- **What you want to make** lists every item the station's recipes give, by-products included, each with its
+  picture (`RecipeBook/want.tsx`); a pick filters the table to the recipes that give it. A station that does not
+  make the picked item clears it. **Clear** empties it and keeps the station; it is disabled while nothing is picked.
+- **The address** is `?station=<slug>&want=<item id>` (`recipesPath`, `stationSlug`: the English name in lower case
+  with dashes) and is rewritten on every change; an unknown station opens the first, an unknown item is ignored.
+  The Database and the card link to `recipesPath(station, item)` of the first fabricator that makes it (`makerOf`).
 
 - **An item** (`ItemPart`) is its picture, its name and, when it is not one piece, its amount (kg, kg/s, nutrition or
   pieces); a click opens its card.
-- **A recipe table** (`RecipeRows`) has two columns, Result and Ingredients, as No Man's Sky's first recipe table did:
-  the results stacked in the first, each ingredient on a line of its own in the second. An ingredient any of several
-  items may fill lists them under "one of"; one the craft does not use up says so. No station is named and no arrow
-  drawn. Every list of recipes on the site draws it: the finder, the card, a building's converters, an element's
-  makers. A building's own materials on the buildings page are its ingredients alone (`IngredientPart`).
+- **A recipe table** (`RecipeRows`) has two columns, Item and Ingredients, every cell aligned to the top: the item
+  first, each by-product on a line of its own under it after a "+" (the item's line keeps the "+"'s place empty, so
+  every picture of the cell stands in one column), then small notes: the station, the recipe's seconds and the
+  station's power (`wattsOf`, left out at 0 W, `archive.crafting.notes`), and the research that opens it. Each
+  ingredient stands on a line of its own; an ingredient any of several items may fill lists them under "one of"; one
+  the craft does not use up says so. No arrow is drawn. Every list of recipes on the site draws it: the tool, the
+  card, a building's converters, an element's makers. A building's own materials on the buildings page are its
+  ingredients alone (`IngredientPart`).
 - **The card** (`ItemCard`, a dialog) shows the item, the site's facts (an element's state and whether an asteroid
   holds it), a group's members, the shared `RecipeTree` in whole crafts down to what an asteroid holds (its own
 Short / Full button, named for what a click does: the last step alone, or down to what you gather; it opens Full,
 and stays disabled when the full tree is no longer than its last step), then "Made by"
-  and "Goes into" as recipe tables of at most `CARD_ROWS` rows each, with buttons that hand the item to the finder
-  (as wanted, or at hand), and a link to the item's row when it has one.
-- **The finder** (`RecipeBook/finder.tsx`) holds `SLOTS` items at hand and one wanted item in React Hook Form and
-  lists the chosen fabricators' recipes that give the wanted item and take every item at hand, each in a slot of its
-  own; an item fills a slot of its own id or of a group it belongs to (`matches`). It shows `PAGE_ROWS` recipes and a
-  button for more. A card's buttons fill it; before any, `?want=` and `?have=` (repeated) in the address do. The
-  finder lists only the chosen fabricators' recipes; a card and its tree read the whole book.
+  and "Goes into" as recipe tables of at most `CARD_ROWS` rows each, a link to the item's recipes on the tool when a
+  fabricator makes it, and a link to the item's row when it has one.
 
 ## Pictures
 
@@ -72,6 +86,8 @@ all written by the Oxygen Not Included generator from the game's animations. `li
 
 `test/crafting.test.ts` checks the adapter on the real book: names, units, the Kiln's ceramic and its fuels, a
 building at Construction, a converter's rates, steel's tree in one whole craft down to raw, and that a tree takes no
-rate. `test/recipe-rows.test.tsx` draws the recipe table on the server: its two column heads, no station and no
-arrow, the Mush Bar's ingredients one a line with Water and Mucin under one "one of", and the finder's slot filled by
-a group member (Copper Ore for the Electrolyzer's metal ore) but not by an item outside the group.
+rate; and the recipe tool: each station's address on its page, crafting and cooking split by the Food menu, the build
+menu's order, a Spaced Out! station only in Spaced Out!, the pages under Tools, and an element sent to the
+fabricator that makes it. `test/recipe-rows.test.tsx` draws the recipe table on the server: its two column heads and
+no arrow, the Metal Refinery's Sulfur under Lead after a "+" with its notes, a count only above one, and the Mush
+Bar's ingredients one a line with Water and Mucin under one "one of".

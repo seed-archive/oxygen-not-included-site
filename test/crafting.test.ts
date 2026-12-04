@@ -11,10 +11,13 @@ import {
   CONSTRUCTION,
   FABRICATORS,
   Game,
+  makerOf,
   nameOf,
   RECIPES_PATH,
+  RecipePage,
   recipesPath,
   SHEETS,
+  stationsOf,
 } from "@/lib/crafting";
 import { MENU } from "@/lib/menu";
 import crafting from "@/lib/oni/crafting.json";
@@ -42,30 +45,82 @@ const book = bookOf(Game.BASE, (path) => path, {
   [CONSTRUCTION]: "Construction",
 });
 
-// The recipes tool (oxygen-not-included-site#84): the Database links to it by
-// a fabricator (`?station=`) or by what is wanted (`?want=`), and the Tools
-// menu holds it.
-describe("the recipes tool", () => {
-  it("opens a fabricator's recipes and an item's", () => {
-    const station = recipesPath({ station: "Kiln" });
-    const want = recipesPath({ want: "RefinedCarbon" });
-    expect(station).toEqual("/tools/recipes?station=Kiln");
-    expect(want).toEqual("/tools/recipes?want=RefinedCarbon");
+// The recipe tool (the portal's docs/crafting.md → The recipe tool;
+// oxygen-not-included-site#94): a group page over crafting and cooking, a
+// station by its English name in the address, the Database linking to it.
+describe("the recipe tool", () => {
+  // The Metal Refinery is a fabricator of the Refining menu, the Electric
+  // Grill one of the Food menu: each opens on its own page by its name.
+  it.each([
+    [
+      "MetalRefinery",
+      undefined,
+      "/tools/recipes/crafting?station=metal-refinery",
+    ],
+    [
+      "CookingStation",
+      undefined,
+      "/tools/recipes/cooking?station=electric-grill",
+    ],
+    [
+      "Kiln",
+      "RefinedCarbon",
+      "/tools/recipes/crafting?station=kiln&want=RefinedCarbon",
+    ],
+  ])("addresses %s's recipes", (station, want, path) => {
+    const address = recipesPath(station, want);
+    expect(address).toEqual(path);
   });
 
-  it("stands under Tools, not under the Database", () => {
-    const hrefs = (id: string) =>
-      MENU.find((item) => item.id === id)!.pages.map((p) => p.href);
-    expect(hrefs("archive.tools")).toContain(RECIPES_PATH);
-    expect(hrefs("archive.database")).not.toContain("/database/recipes");
+  // The cooking page holds the Food menu's stations and nothing else; the
+  // crafting page every other fabricator.
+  it("splits the stations into crafting and cooking", () => {
+    const cooking = stationsOf(RecipePage.COOKING, Game.BASE);
+    const crafting = stationsOf(RecipePage.CRAFTING, Game.BASE);
+    expect(cooking).toContain("CookingStation");
+    expect(cooking).toContain("MicrobeMusher");
+    expect(cooking).not.toContain("Kiln");
+    expect(crafting).toContain("Kiln");
+    expect(crafting).not.toContain("CookingStation");
+    expect(cooking.filter((s) => crafting.includes(s))).toEqual([]);
   });
 
-  it("links an element made by a fabricator to the recipes that make it", () => {
-    // Refined Carbon comes out of the Kiln, a fabricator.
-    const makers = madeBy(book, "RefinedCarbon");
-    expect(
-      makers.some((r) => r.at.some((s) => FABRICATORS.includes(s))),
-    ).toEqual(true);
+  // The build menu's order: the Food menu comes before Refining, Refining
+  // before Equipment; no station is offered twice.
+  it("lists the stations in the build menu's order", () => {
+    const crafting = stationsOf(RecipePage.CRAFTING, Game.BASE);
+    expect(crafting.indexOf("Kiln")).toBeLessThan(
+      crafting.indexOf("CraftingTable"),
+    );
+    expect(new Set(crafting).size).toEqual(crafting.length);
+  });
+
+  // A Spaced Out! station (the Uranium Centrifuge) is offered only there.
+  it("offers a station only in the game that has its recipes", () => {
+    const base = stationsOf(RecipePage.CRAFTING, Game.BASE);
+    const spacedOut = stationsOf(RecipePage.CRAFTING, Game.SPACED_OUT);
+    expect(base).not.toContain("UraniumCentrifuge");
+    expect(spacedOut).toContain("UraniumCentrifuge");
+  });
+
+  it("stands under Tools, the two pages under its group", () => {
+    const tools = MENU.find((item) => item.id === "archive.tools")!;
+    const group = tools.pages.find((p) => p.href === RECIPES_PATH)!;
+    const pages = group.pages!.map((p) => p.href);
+    expect(pages).toEqual([
+      "/tools/recipes/crafting",
+      "/tools/recipes/cooking",
+    ]);
+    const database = MENU.find((item) => item.id === "archive.database")!;
+    expect(database.pages.map((p) => p.href)).not.toContain(
+      "/database/recipes",
+    );
+  });
+
+  it("sends an element made by a fabricator to the station that makes it", () => {
+    // Refined Carbon comes out of the Kiln; Oxygen only out of converters.
+    expect(makerOf("RefinedCarbon")).toEqual("Kiln");
+    expect(makerOf("Oxygen")).toEqual(undefined);
     expect(FABRICATORS).toContain("Kiln");
   });
 });

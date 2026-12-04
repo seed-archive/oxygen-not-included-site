@@ -5,10 +5,7 @@ import Typography from "@mui/material/Typography";
 import { FormattedMessage } from "react-intl";
 import { CraftingProvider } from "@seed-archive/ui/crafting";
 
-import {
-  type ISearch,
-  OniCraftingContext,
-} from "@/components/oni/crafting/context";
+import { OniCraftingContext } from "@/components/oni/crafting/context";
 import { ItemCard } from "@/components/oni/crafting/ItemCard";
 import { useBook } from "@/components/oni/crafting/useBook";
 import {
@@ -52,19 +49,7 @@ export const CraftingSection: FC<ICraftingSectionProps> = ({
 }) => {
   const book = useBook(game);
   const [opened, setOpened] = useState<string | null>(null);
-  const [search, setSearch] = useState<ISearch | null>(null);
-  const value = useMemo(
-    () => ({
-      book,
-      open: setOpened,
-      search,
-      show: (next: ISearch) => {
-        setSearch(next);
-        setOpened(null);
-      },
-    }),
-    [book, search],
-  );
+  const value = useMemo(() => ({ book, open: setOpened }), [book]);
   return (
     <OniCraftingContext.Provider value={value}>
       <CraftingProvider

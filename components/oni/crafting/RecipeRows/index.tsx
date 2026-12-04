@@ -14,7 +14,11 @@ import Typography from "@mui/material/Typography";
 import { FormattedMessage } from "react-intl";
 import type { Ingredient, Recipe } from "@seed-archive/ui/crafting";
 
+import { useOniCrafting } from "@/components/oni/crafting/context";
 import { ItemPart } from "@/components/oni/crafting/ItemPart";
+import { nameOf, wattsOf } from "@/lib/crafting";
+
+import { StyledPlus } from "./styled";
 
 export interface IRecipeRowsProps {
   recipes: Recipe[];
@@ -54,16 +58,45 @@ export const IngredientPart: FC<{ ingredient: Ingredient }> = ({
   );
 };
 
-// Recipes as a table: the result first, its ingredients under one another in
-// a column of their own. Every list of recipes on the site draws it, so their
-// columns line up the same way.
+// What stands under a recipe's item in small print: its station, its time and
+// the station's power, then the research that opens it.
+const RecipeNotes: FC<{ recipe: Recipe }> = ({ recipe }) => {
+  const { book } = useOniCrafting();
+  const [station] = recipe.at;
+  const watts = wattsOf(station);
+  return (
+    <Typography variant="caption" color="text.secondary" component="div">
+      <FormattedMessage
+        id="archive.crafting.notes"
+        values={{
+          station: book.items[station]?.name ?? station,
+          seconds: recipe.seconds ?? "none",
+          watts: watts || "none",
+        }}
+      />
+      {recipe.unlock?.map((needs) => (
+        <div key={needs}>
+          <FormattedMessage
+            id="archive.crafting.needs"
+            values={{ needs: book.items[needs]?.name ?? nameOf(needs) }}
+          />
+        </div>
+      ))}
+    </Typography>
+  );
+};
+
+// Recipes as a table: the item first, its by-products under it after a "+",
+// small notes under them, and its ingredients under one another in a column of
+// their own; every cell aligned to the top. Every list of recipes on the site
+// draws it, so their columns line up the same way.
 export const RecipeRows: FC<IRecipeRowsProps> = ({ recipes }) => (
   <TableContainer component={Card} variant="outlined">
     <Table size="small" sx={{ tableLayout: "fixed" }}>
       <TableHead>
         <TableRow>
           <TableCell>
-            <FormattedMessage id="archive.crafting.result" />
+            <FormattedMessage id="archive.crafting.item" />
           </TableCell>
           <TableCell>
             <FormattedMessage id="archive.crafting.ingredients" />
@@ -75,9 +108,17 @@ export const RecipeRows: FC<IRecipeRowsProps> = ({ recipes }) => (
           <TableRow key={index} sx={{ verticalAlign: "top" }}>
             <TableCell>
               <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
-                {recipe.out.map((one) => (
-                  <ItemPart key={one.item} item={one.item} amount={one} />
+                {recipe.out.map((one, at) => (
+                  <Stack
+                    key={one.item}
+                    direction="row"
+                    sx={{ alignItems: "center" }}
+                  >
+                    <StyledPlus>{at > 0 ? "+" : null}</StyledPlus>
+                    <ItemPart item={one.item} amount={one} />
+                  </Stack>
                 ))}
+                <RecipeNotes recipe={recipe} />
               </Stack>
             </TableCell>
             <TableCell>

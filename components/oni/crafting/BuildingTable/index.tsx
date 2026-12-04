@@ -90,9 +90,7 @@ export const BuildingTable: FC = () => {
                       <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
                         <ItemPart item={id} />
                         {FABRICATORS.includes(id) ? (
-                          <Link
-                            href={sitePath(lang, recipesPath({ station: id }))}
-                          >
+                          <Link href={sitePath(lang, recipesPath(id))}>
                             <FormattedMessage id="pages.database.crafting.recipesLink" />
                           </Link>
                         ) : null}

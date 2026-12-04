@@ -9,13 +9,15 @@ import DialogContent from "@mui/material/DialogContent";
 import DialogTitle from "@mui/material/DialogTitle";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
+import { useParams } from "next/navigation";
 import { FormattedMessage } from "react-intl";
 import { madeBy, type Recipe, RecipeTree } from "@seed-archive/ui/crafting";
 import { SlotTile } from "@seed-archive/ui/slot-tile";
 
 import { useOniCrafting } from "@/components/oni/crafting/context";
 import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
-import { SHEETS } from "@/lib/crafting";
+import { sitePath } from "@/components/oni/crafting/useBook";
+import { makerOf, recipesPath, SHEETS } from "@/lib/crafting";
 import { BASE_PATH } from "@/lib/site";
 
 // How many recipes a card lists under each head before it says how many more
@@ -30,9 +32,11 @@ export interface IItemCardProps {
 
 // An item's card over the page: its picture and name, what the game says of
 // it, its whole tree (the shared drawing), what makes it and what it goes
-// into, and the buttons that hand it to the page's finder.
+// into, and a link to its recipes on the recipe tool.
 export const ItemCard: FC<IItemCardProps> = ({ item, facts, onClose }) => {
-  const { book, show } = useOniCrafting();
+  const { book } = useOniCrafting();
+  const { lang } = useParams<{ lang: string }>();
+  const maker = makerOf(item);
   const entry = book.items[item];
   const sheet = entry?.icon ? SHEETS[entry.icon.sheet] : undefined;
   const made = madeBy(book, item);
@@ -96,11 +100,16 @@ export const ItemCard: FC<IItemCardProps> = ({ item, facts, onClose }) => {
                 <FormattedMessage id="archive.crafting.madeBy" />
               </Typography>
               {list(made)}
-              <Stack direction="row" sx={{ justifyContent: "flex-end" }}>
-                <Button size="small" onClick={() => show({ want: item })}>
-                  <FormattedMessage id="archive.crafting.showMade" />
-                </Button>
-              </Stack>
+              {maker ? (
+                <Stack direction="row" sx={{ justifyContent: "flex-end" }}>
+                  <Button
+                    size="small"
+                    href={sitePath(lang, recipesPath(maker, item))}
+                  >
+                    <FormattedMessage id="archive.crafting.showMade" />
+                  </Button>
+                </Stack>
+              ) : null}
             </Box>
           ) : null}
           {used.length ? (
@@ -109,11 +118,6 @@ export const ItemCard: FC<IItemCardProps> = ({ item, facts, onClose }) => {
                 <FormattedMessage id="archive.crafting.usedIn" />
               </Typography>
               {list(used)}
-              <Stack direction="row" sx={{ justifyContent: "flex-end" }}>
-                <Button size="small" onClick={() => show({ have: [item] })}>
-                  <FormattedMessage id="archive.crafting.showUsed" />
-                </Button>
-              </Stack>
             </Box>
           ) : null}
         </Stack>
