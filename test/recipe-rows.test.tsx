@@ -71,15 +71,16 @@ describe("the site's recipe table", () => {
 
   // The Microbe Musher makes a Mush Bar of Dirt and of Water or Mucin: each
   // item a line (a button) of its own in the second column, the two that may
-  // stand for each other under one "one of".
-  it("puts each ingredient on a line of its own", () => {
+  // stand for each other under one "one of". The mass stands on the tile's
+  // badge, before the name, never after it (the owner, 2026-12-04).
+  it("puts each ingredient on a line of its own, its mass on the badge", () => {
     const [result, ingredients] = cells(draw("MushBar"), "td");
     const lines = [
       ...ingredients.matchAll(/<button[^>]*>(.*?)<\/button>/g),
     ].map((m) => m[1].replace(/<[^>]*>/g, " ").replace(/\s+/g, " "));
     const oneOf = ingredients.match(/one of/g) ?? [];
     expect(result.includes("Mush Bar")).toEqual(true);
-    expect(lines).toEqual([" Dirt 75 kg ", " Water 75 kg ", " Mucin 75 kg "]);
+    expect(lines).toEqual([" 75 kg Dirt ", " 75 kg Water ", " 75 kg Mucin "]);
     expect(oneOf).toHaveLength(1);
   });
 });

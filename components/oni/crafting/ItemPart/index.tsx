@@ -24,8 +24,10 @@ const UNIT: Record<string, string> = {
   nutrition: "nutrition",
 };
 
-// An item of a recipe: the game's picture, its name and amount; a click opens
-// its card.
+// An item of a recipe: the game's picture with its amount on the tile's badge
+// (an element's mass always, a piece's count only above one; the portal's
+// docs/crafting.md → The recipe tool, 5), then its name; a click opens its
+// card.
 export const ItemPart: FC<IItemPartProps> = ({ item, amount }) => {
   const intl = useIntl();
   const { book, open } = useOniCrafting();
@@ -57,11 +59,9 @@ export const ItemPart: FC<IItemPartProps> = ({ item, amount }) => {
           tile={entry?.icon && sheet ? entry.icon.tile : null}
           sprite={sheet ?? { src: "", columns: 1 }}
           basePath={BASE_PATH}
+          amount={count ?? undefined}
         />
-        <Typography variant="body2">
-          {entry?.name ?? item}
-          {count ? ` ${count}` : ""}
-        </Typography>
+        <Typography variant="body2">{entry?.name ?? item}</Typography>
       </Stack>
     </ButtonBase>
   );
