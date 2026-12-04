@@ -20,6 +20,26 @@ export const MEALWOOD_DIRT = 10;
 // Generators burning a geyser's gas: kg/s for 800 W.
 export const GAS_GENERATOR = { burn: 0.09, watts: 800 };
 export const HYDROGEN_GENERATOR = { burn: 0.1, watts: 800 };
+// A steam turbine (SteamTurbineConfig2, SteamTurbine): takes 2 kg/s of steam,
+// runs from 125 °C (minActiveTemperature), gives its 850 W in full from 200 °C
+// (idealSourceElementTemperature) and in proportion above 95 °C, the water it
+// leaves (outputElementTemperature).
+export const STEAM_TURBINE = {
+  steam: 2,
+  watts: 850,
+  minCelsius: 125,
+  idealCelsius: 200,
+  outputCelsius: 95,
+};
+// A water sieve (WaterPurifierConfig): 5 kg/s of polluted water into 5 kg/s of
+// water, with 1 kg/s of sand.
+export const WATER_SIEVE = { input: 5, water: 5 };
+// A desalinator (DesalinatorConfig): 5 kg/s of salt water into 4.65 kg/s of
+// water and 0.35 of salt; 5 kg/s of brine into 3.5 of water and 1.5 of salt.
+export const DESALINATOR = {
+  saltWater: { input: 5, water: 4.65, salt: 0.35 },
+  brine: { input: 5, water: 3.5, salt: 1.5 },
+};
 // Demolior, the Prehistoric Planet Pack's impactor: cycles until impact by the
 // Demolior difficulty setting (default 200, from 500 to 100), 10 on the
 // shattered Prehistoric asteroid; its health, and what an Intracosmic

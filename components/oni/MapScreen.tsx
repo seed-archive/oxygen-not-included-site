@@ -42,14 +42,8 @@ import {
   SPACE,
   xrayPalette,
 } from "@/lib/oni/palette";
-import {
-  CYCLE_SECONDS,
-  DUPLICANT_OXYGEN,
-  ELECTROLYZER_OXYGEN,
-  ELECTROLYZER_WATER,
-  GAS_GENERATOR,
-  HYDROGEN_GENERATOR,
-} from "@/lib/oni/constants";
+import { CYCLE_SECONDS } from "@/lib/oni/constants";
+import { feeds } from "@/lib/oni/feeds";
 
 // Kinds that are placed devices rather than geysers.
 const DEVICE = new Set(DEVICES);
@@ -94,41 +88,14 @@ const TEXTURES = mapTextures();
 const XRAY_ON: Record<string, boolean> = { [XRAY]: true };
 const XRAY_OFF: Record<string, boolean> = { [XRAY]: false };
 
-// What a geyser's average feeds, by its type (only types whose output a
-// building takes as it is).
-function feeds(
-  kind: string,
-  g: Geyser,
-  t: (id: string, values?: Record<string, string | number>) => string,
-  n: (v: number, digits: number) => string,
-): string[] {
-  if (kind === "hot_water") {
-    const electrolyzers = g.average / ELECTROLYZER_WATER;
-    return [
-      t("pages.map.geyser.oxygen", {
-        electrolyzers: n(electrolyzers, 1),
-        duplicants: n(
-          (electrolyzers * ELECTROLYZER_OXYGEN) / DUPLICANT_OXYGEN,
-          1,
-        ),
-      }),
-    ];
-  }
-  const generator =
-    kind === "methane"
-      ? GAS_GENERATOR
-      : kind === "hot_hydrogen"
-        ? HYDROGEN_GENERATOR
-        : null;
-  return generator
-    ? [
-        t("pages.map.geyser.power", {
-          generators: n(g.average / generator.burn, 1),
-          watts: n((g.average / generator.burn) * generator.watts, 0),
-        }),
-      ]
-    : [];
-}
+// The digits a card's number keeps, by its name (our own choice): whole watts
+// and degrees, kg/s to two places, counts of buildings and duplicants to one.
+const FEED_DIGITS: Record<string, number> = {
+  watts: 0,
+  degrees: 0,
+  water: 2,
+  salt: 2,
+};
 
 // A geyser's card: what it gives on average, how it erupts, how long it rests,
 // and the tank that carries a steady draw of its average through a dormancy.
@@ -157,7 +124,17 @@ function geyserLines(
       tonnes: n((g.average * g.dormant * CYCLE_SECONDS) / 1000, 1),
     }),
     t("pages.map.geyser.temperature", { degrees: n(g.temperature, 0) }),
-    ...feeds(kind, g, t, n),
+    ...feeds(kind, g).map(({ id, values }) =>
+      t(
+        id,
+        Object.fromEntries(
+          Object.entries(values).map(([k, v]) => [
+            k,
+            n(v, FEED_DIGITS[k] ?? 1),
+          ]),
+        ),
+      ),
+    ),
   ];
 }
 

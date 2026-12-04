@@ -386,7 +386,11 @@
         "tank": "Tank to last its dormancy: {tonnes} t",
         "temperature": "Comes out at {degrees} °C",
         "oxygen": "Feeds {electrolyzers} electrolyzers: oxygen for {duplicants} duplicants",
-        "power": "Runs {generators} generators: {watts} W"
+        "power": "Runs {generators} generators: {watts} W",
+        "turbines": "Runs {turbines} steam turbines: {watts} W",
+        "turbineCool": "Too cool for a steam turbine, which needs {degrees} °C",
+        "sieve": "Through {sieves} water sieves: oxygen for {duplicants} duplicants from {electrolyzers} electrolyzers",
+        "desalinator": "Through {desalinators} desalinators: {water} kg/s of water and {salt} kg/s of salt"
       }
     }
   }
