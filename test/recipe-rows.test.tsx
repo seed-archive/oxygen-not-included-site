@@ -58,15 +58,19 @@ describe("the site's recipe table", () => {
     expect(text.includes("Metal Refinery · 40 s · 1200 W")).toEqual(true);
   });
 
-  // A piece counts "× n" only above one: the Dehydrator packs six Dehydrated
-  // Salsas, the Electrolyzer is one building.
+  // A piece's count stands on the badge as the bare number, only above one
+  // (the portal's docs/crafting.md → The item tile): the Dehydrator packs six
+  // Dried Stuffed Berries (the game's name of DehydratedSalsa), the
+  // Electrolyzer is one building.
   it.each([
-    ["DehydratedSalsa", "× 6"],
-    ["Electrolyzer", null],
-  ])("writes %s's count as %s", (item, written) => {
+    ["DehydratedSalsa", " 6 Dried Stuffed Berry "],
+    ["Electrolyzer", " Electrolyzer "],
+  ])("writes %s's line as '%s'", (item, written) => {
     const [cell] = cells(draw(item), "td");
-    const counts = cell.match(/× \d+/g);
-    expect(counts?.[0] ?? null).toEqual(written);
+    const [line] = [...cell.matchAll(/<button[^>]*>(.*?)<\/button>/g)].map(
+      (m) => m[1].replace(/<[^>]*>/g, " ").replace(/\s+/g, " "),
+    );
+    expect(line).toEqual(written);
   });
 
   // The Microbe Musher makes a Mush Bar of Dirt and of Water or Mucin: each

@@ -42,7 +42,7 @@
     "buildings": "Buildings",
     "elements": "Elements",
     "crafting": {
-      "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {× {n}}}",
+      "amount": "{unit, select, kg {{n} kg} kgs {{n} kg/s} nutrition {{n} nutrition} other {{n}}}",
       "oneOf": "one of",
       "kept": "kept",
       "short": "Short",

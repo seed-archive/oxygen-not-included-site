@@ -54,7 +54,7 @@ Each page's form (React Hook Form) holds the game, and on the recipe tool the st
 
 - **An item** (`ItemPart`) is its picture and its name. Its amount stands on the picture's badge (`SlotTile`'s
   `amount`, the same badge as the tree's), never after the name: an element's mass (kg, kg/s) always, a piece's
-  count (`× n`) only above one, nutrition as such. A click opens its card.
+  count as the bare number (`6`) only above one, nutrition as such. A click opens its card.
 - **A recipe table** (`RecipeRows`) has two columns, Item and Ingredients, every cell aligned to the top: the item
   first, each by-product on a line of its own under it after a "+" (the item's line keeps the "+"'s place empty, so
   every picture of the cell stands in one column), then small notes: the station, the recipe's seconds and the
