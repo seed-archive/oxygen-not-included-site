@@ -80,6 +80,16 @@ describe("the map of any seed", () => {
     expect(urls[index("Water")]).toEqual(null);
   });
 
+  // Crude Oil and Chlorine carry a full-size texture in the game's materials,
+  // yet a liquid and a gas are drawn by the fluid layers, never as a tile.
+  it.each(["CrudeOil", "Petroleum", "Chlorine"])(
+    "draws %s in its colour, not as a tile",
+    (id) => {
+      const { urls } = mapTextures();
+      expect(urls[ELEMENTS.indexOf(id) + 1]).toEqual(null);
+      expect(existsSync(`public/textures/${id}.png`)).toEqual(false);
+    },
+  );
   it("stacks only textured solids for the rounded edges", () => {
     const { masks, urls } = mapTextures();
     const index = (id: string) => ELEMENTS.indexOf(id) + 1;
