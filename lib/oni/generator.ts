@@ -72,3 +72,7 @@ export const WORLD_NAMES: string[] = generator.names.worlds;
 // numbers them.
 export const TRAIT_NAMES: string[] = generator.names.traits;
 export const DEVICES: string[] = generator.devices;
+// What each geyser type emits, by its kind: the element's id.
+export const GEYSER_ELEMENTS: Record<string, string> = Object.fromEntries(
+  generator.geyserTypes.map((g) => [g.id, g.element]),
+);
