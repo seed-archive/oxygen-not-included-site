@@ -60,15 +60,20 @@ const nextConfig: NextConfig = {
           },
         ].map((r) => ({ ...r, permanent: false }))
       : [];
-    // Pages that moved: the recipes went from the Database to the Tools
-    // (oxygen-not-included-site#84); the address's search goes with them.
+    // Pages that moved, each in one hop to where it stands now, the
+    // address's search with it: the recipes went from the Database to the
+    // Tools (oxygen-not-included-site#84), and a menu group has no page or
+    // address of its own (the portal's docs/seo.md), so the recipe group's
+    // index leads to Tools and its pages stand under Tools.
     const moved = [
-      {
-        source: `/:lang(${langs})/database/recipes`,
-        destination: "/:lang/tools/recipes",
-        permanent: true,
-      },
-    ];
+      ["/database/recipes", "/tools"],
+      ["/tools/recipes", "/tools"],
+      ["/tools/recipes/:kind(crafting|cooking)", "/tools/:kind"],
+    ].map(([from, to]) => ({
+      source: `/:lang(${langs})${from}`,
+      destination: `/:lang${to}`,
+      permanent: true,
+    }));
     return [...portal, ...moved, ...bare, ...untranslated];
   },
 };

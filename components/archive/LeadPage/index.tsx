@@ -8,8 +8,6 @@ import type { MenuItem, MenuPage } from "@/lib/menu";
 export interface ILeadPageProps {
   lang: string;
   section: MenuItem;
-  // The page that groups this one, if any.
-  group?: MenuPage;
   page: MenuPage;
   // The lead's message: its bold question and the answer, one message.
   lead: string;
@@ -23,7 +21,6 @@ export interface ILeadPageProps {
 export const LeadPage: FC<ILeadPageProps> = ({
   lang,
   section,
-  group,
   page,
   lead,
   tags,
@@ -34,7 +31,6 @@ export const LeadPage: FC<ILeadPageProps> = ({
     <PageFrame
       lang={lang}
       section={section}
-      group={group}
       crumb={page.id}
       title={intl.formatMessage({ id: page.id })}
     >

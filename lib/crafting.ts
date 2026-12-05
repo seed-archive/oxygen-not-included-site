@@ -89,14 +89,14 @@ export enum Game {
 // The kinds of an element in the book: its state.
 export const ELEMENT_STATES = new Set(["solid", "liquid", "gas"]);
 
-// The recipes tool (the portal's docs/crafting.md → The recipe tool): a group
-// page over two, crafting and cooking.
-export const RECIPES_PATH = "/tools/recipes";
-
+// The recipe tool (the portal's docs/crafting.md → The recipe tool): two pages
+// of Tools, crafting and cooking.
 export enum RecipePage {
   CRAFTING = "crafting",
   COOKING = "cooking",
 }
+
+export const recipePagePath = (page: RecipePage) => `/tools/${page}`;
 
 // The cooking page holds the stations of the game's Food build menu; every
 // other fabricator is crafting.
@@ -266,7 +266,7 @@ export function craftingOf(data: CraftingData) {
     if (want) {
       params.set("want", want);
     }
-    return `${RECIPES_PATH}/${pageOf(station)}?${params}`;
+    return `${recipePagePath(pageOf(station))}?${params}`;
   }
 
   // The first fabricator whose recipe makes an item, if any: where the

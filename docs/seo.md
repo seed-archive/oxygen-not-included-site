@@ -11,9 +11,11 @@ Seed Archive shares is the portal's `docs/seo.md` (the `seo` rule points to it);
 | Home                 | `/`                          | the section's start page (being built)                     |
 | Tools                | `/tools`                     | the Tools menu item's index                                |
 | Map                  | `/tools/map`                 | the world map of a seed, computed in the visitor's browser |
-| Recipes              | `/tools/recipes`             | the recipe tool's group page over the two below            |
-| Crafting recipes     | `/tools/recipes/crafting`    | every fabricator's recipes, by station                     |
-| Cooking recipes      | `/tools/recipes/cooking`     | every Food-menu station's recipes, by station              |
+| Crafting recipes     | `/tools/crafting`            | every fabricator's recipes, by station                     |
+| Cooking recipes      | `/tools/cooking`             | every Food-menu station's recipes, by station              |
+
+`/tools/recipes` and `/tools/recipes/<crafting|cooking>`, and the older `/database/recipes`, answer 308 in one hop to
+`/tools` and `/tools/<crafting|cooking>` (`next.config.ts`): a menu group has no page or address of its own.
 
 A page's address names its menu item (`/guides/…`, `/tools/<tool>`, `/quests/…`), each with an index page and the
 breadcrumb Home › item › page; catalog lists stay at `/<kind>` (the shared `docs/seo.md`, the owner, 2026-11-16). A

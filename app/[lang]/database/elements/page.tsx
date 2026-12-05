@@ -3,11 +3,11 @@ import type { Metadata } from "next";
 import { LeadPage } from "@/components/archive/LeadPage";
 import { ElementTable } from "@/components/oni/crafting/ElementTable";
 import { alternates } from "@/lib/alternates";
-import { MENU } from "@/lib/menu";
+import { MENU, pagesOf } from "@/lib/menu";
 import { CRAFTING_DATA } from "@/lib/oni/crafting";
 
 const DATABASE = MENU[0];
-const PAGE = DATABASE.pages.find((p) => p.href === "/database/elements")!;
+const PAGE = pagesOf(DATABASE).find((p) => p.href === "/database/elements")!;
 
 export async function generateMetadata(
   props: PageProps<"/[lang]/database/elements">,
