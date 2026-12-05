@@ -1,6 +1,6 @@
 "use client";
 
-import type { FC } from "react";
+import { type FC, useMemo } from "react";
 import Stack from "@mui/material/Stack";
 import Table from "@mui/material/Table";
 import TableCell from "@mui/material/TableCell";
@@ -11,7 +11,7 @@ import { FormattedMessage } from "react-intl";
 
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
-import { Game } from "@/lib/crafting";
+import { type CraftingData, craftingOf, Game } from "@/lib/crafting";
 
 import { ElementRows } from "./rows";
 
@@ -19,10 +19,15 @@ interface IElementFilter {
   game: Game;
 }
 
+export interface IElementTableProps {
+  data: CraftingData;
+}
+
 // Every element the book names, with its state, whether an asteroid holds it,
 // a link to the recipes that make it and the buildings that convert something
 // into it; a click on any item opens its card.
-export const ElementTable: FC = () => {
+export const ElementTable: FC<IElementTableProps> = ({ data }) => {
+  const crafting = useMemo(() => craftingOf(data), [data]);
   const methods = useForm<IElementFilter>({
     defaultValues: { game: Game.BASE },
   });
@@ -31,7 +36,7 @@ export const ElementTable: FC = () => {
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <CraftingSection game={game}>
+        <CraftingSection crafting={crafting} game={game}>
           <Table size="small">
             <TableHead>
               <TableRow>

@@ -20,26 +20,35 @@ import {
 } from "@/components/oni/crafting/RecipeRows";
 import { sitePath } from "@/components/oni/crafting/useBook";
 import {
-  BUILDINGS,
   buildingRecipe,
-  convertersOf,
-  FABRICATORS,
+  type CraftingData,
+  craftingOf,
   Game,
-  inGameRow,
   MENUS_IN_ORDER,
-  nameOf,
-  recipesPath,
 } from "@/lib/crafting";
 
 interface IBuildingFilter {
   game: Game;
 }
 
+export interface IBuildingTableProps {
+  data: CraftingData;
+}
+
 // Every building of the build menu, by its menu: what it is made of (its
 // materials at "Construction"), what it converts every second, and its power;
 // a fabricator links to its recipes on the recipes tool; a click on any item
 // opens its card.
-export const BuildingTable: FC = () => {
+export const BuildingTable: FC<IBuildingTableProps> = ({ data }) => {
+  const crafting = useMemo(() => craftingOf(data), [data]);
+  const {
+    BUILDINGS,
+    convertersOf,
+    FABRICATORS,
+    inGameRow,
+    nameOf,
+    recipesPath,
+  } = crafting;
   const methods = useForm<IBuildingFilter>({
     defaultValues: { game: Game.BASE },
   });
@@ -53,13 +62,13 @@ export const BuildingTable: FC = () => {
             MENUS_IN_ORDER.indexOf(b[3] ?? "") ||
           nameOf(a[0]).localeCompare(nameOf(b[0])),
       ),
-    [game],
+    [BUILDINGS, inGameRow, nameOf, game],
   );
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <CraftingSection game={game}>
+        <CraftingSection crafting={crafting} game={game}>
           <Table size="small">
             <TableHead>
               <TableRow>

@@ -20,8 +20,8 @@ export async function generateMetadata(
   return {
     title: "Oxygen Not Included seeds — Seed Archive",
     description: "Oxygen Not Included worlds computed from their seeds.",
-    // The home page's (a client page, it sets no metadata); every other page
-    // sets its own.
+    // The home page's (it sets no metadata of its own); every other page sets
+    // its own.
     alternates: alternates(lang, "/"),
     openGraph: {
       siteName: "Seed Archive",

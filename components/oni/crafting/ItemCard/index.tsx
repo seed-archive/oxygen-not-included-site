@@ -17,7 +17,6 @@ import { SlotTile } from "@seed-archive/ui/slot-tile";
 import { useOniCrafting } from "@/components/oni/crafting/context";
 import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
 import { sitePath } from "@/components/oni/crafting/useBook";
-import { makerOf, recipesPath, SHEETS } from "@/lib/crafting";
 import { BASE_PATH } from "@/lib/site";
 
 // How many recipes a card lists under each head before it says how many more
@@ -34,11 +33,11 @@ export interface IItemCardProps {
 // it, its whole tree (the shared drawing), what makes it and what it goes
 // into, and a link to its recipes on the recipe tool.
 export const ItemCard: FC<IItemCardProps> = ({ item, facts, onClose }) => {
-  const { book } = useOniCrafting();
+  const { crafting, book } = useOniCrafting();
   const { lang } = useParams<{ lang: string }>();
-  const maker = makerOf(item);
+  const maker = crafting.makerOf(item);
   const entry = book.items[item];
-  const sheet = entry?.icon ? SHEETS[entry.icon.sheet] : undefined;
+  const sheet = entry?.icon ? crafting.SHEETS[entry.icon.sheet] : undefined;
   const made = madeBy(book, item);
   const used = book.recipes.filter((r) =>
     r.in.some((i) => i.any.some((one) => one.item === item)),
@@ -104,7 +103,7 @@ export const ItemCard: FC<IItemCardProps> = ({ item, facts, onClose }) => {
                 <Stack direction="row" sx={{ justifyContent: "flex-end" }}>
                   <Button
                     size="small"
-                    href={sitePath(lang, recipesPath(maker, item))}
+                    href={sitePath(lang, crafting.recipesPath(maker, item))}
                   >
                     <FormattedMessage id="archive.crafting.showMade" />
                   </Button>

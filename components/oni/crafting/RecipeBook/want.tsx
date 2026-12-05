@@ -10,7 +10,6 @@ import { useIntl } from "react-intl";
 import { SlotTile } from "@seed-archive/ui/slot-tile";
 
 import { useOniCrafting } from "@/components/oni/crafting/context";
-import { SHEETS } from "@/lib/crafting";
 import { BASE_PATH } from "@/lib/site";
 
 import type { IRecipeValues } from "./index";
@@ -23,7 +22,7 @@ export interface IWantFieldProps {
 // "What you want to make": one of the station's items, each with its picture.
 export const WantField: FC<IWantFieldProps> = ({ options }) => {
   const intl = useIntl();
-  const { book } = useOniCrafting();
+  const { crafting, book } = useOniCrafting();
   const { control } = useFormContext<IRecipeValues>();
   const name = (id: string) => book.items[id]?.name ?? id;
   return (
@@ -40,7 +39,7 @@ export const WantField: FC<IWantFieldProps> = ({ options }) => {
           getOptionLabel={name}
           renderOption={({ key, ...rest }, id) => {
             const icon = book.items[id]?.icon;
-            const sheet = icon ? SHEETS[icon.sheet] : undefined;
+            const sheet = icon ? crafting.SHEETS[icon.sheet] : undefined;
             return (
               <Box component="li" key={key} {...rest}>
                 <Stack

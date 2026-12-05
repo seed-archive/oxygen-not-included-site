@@ -1,11 +1,8 @@
 import { describe, expect, it } from "vitest";
 
 import { readPage } from "@/lib/content";
-import {
-  buildingsOfPack,
-  buildingsWithoutSpacedOut,
-  PACK_IDS,
-} from "@/lib/crafting";
+import { PACK_IDS } from "@/lib/crafting";
+import { buildingsOfPack, buildingsWithoutSpacedOut } from "@/lib/oni/crafting";
 import { MENU } from "@/lib/menu";
 import {
   BIONIC_WATTS,

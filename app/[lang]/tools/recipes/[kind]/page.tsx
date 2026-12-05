@@ -7,6 +7,7 @@ import { RecipeBook } from "@/components/oni/crafting/RecipeBook";
 import { alternates } from "@/lib/alternates";
 import { RECIPES_PATH, RecipePage } from "@/lib/crafting";
 import { MENU } from "@/lib/menu";
+import { CRAFTING_DATA } from "@/lib/oni/crafting";
 
 const TOOLS = MENU.find((item) => item.href === "/tools")!;
 const GROUP = TOOLS.pages.find((p) => p.href === RECIPES_PATH)!;
@@ -76,7 +77,7 @@ export default async function RecipeToolPage(
       {/* The station and the item start from the address's `?station=` and
           `?want=`, known only in the browser. */}
       <Suspense>
-        <RecipeBook page={page} />
+        <RecipeBook data={CRAFTING_DATA} page={page} />
       </Suspense>
     </LeadPage>
   );

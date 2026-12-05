@@ -6,22 +6,21 @@ import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 
 import type { TreeNode } from "@seed-archive/ui/crafting";
 
-import {
+import { CONSTRUCTION, Game, RECIPES_PATH, RecipePage } from "@/lib/crafting";
+import { MENU } from "@/lib/menu";
+import { CRAFTING, CRAFTING_DATA } from "@/lib/oni/crafting";
+import crafting from "@/lib/oni/crafting.json";
+import { serverIntl } from "@/lib/i18n/server";
+
+const {
   bookOf,
-  CONSTRUCTION,
   FABRICATORS,
-  Game,
   makerOf,
   nameOf,
-  RECIPES_PATH,
-  RecipePage,
   recipesPath,
   SHEETS,
   stationsOf,
-} from "@/lib/crafting";
-import { MENU } from "@/lib/menu";
-import crafting from "@/lib/oni/crafting.json";
-import { serverIntl } from "@/lib/i18n/server";
+} = CRAFTING;
 
 // The recipe components' own words (their column heads, buttons, units) come
 // from the site's catalogue: none of them may fall back to English keys.
@@ -157,6 +156,16 @@ describe("the game's pictures", () => {
 });
 
 describe("the crafting book", () => {
+  // The browser gets the book as a page's prop: each name in English, without
+  // the game's string key the generator writes beside it.
+  it("hands the browser each name in English alone", () => {
+    const names = Object.values(CRAFTING_DATA.names);
+    const keys = names.filter((name) => name.startsWith("STRINGS."));
+    expect(names).toHaveLength(Object.keys(crafting.names).length);
+    expect(CRAFTING_DATA.names.RockCrusher).toEqual("Rock Crusher");
+    expect(keys).toEqual([]);
+  });
+
   it("names things as the game does", () => {
     expect(nameOf("RockCrusher")).toBe("Rock Crusher");
     expect(book.items.Iron.name).toBe("Iron");

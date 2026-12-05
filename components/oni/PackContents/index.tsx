@@ -1,13 +1,13 @@
 import type { FC } from "react";
 
+import { PACK_IDS } from "@/lib/crafting";
+import { serverIntl } from "@/lib/i18n/server";
 import {
   buildingsOfPack,
   buildingsWithoutSpacedOut,
-  nameOf,
-  PACK_IDS,
+  CRAFTING,
   recipesOfPack,
-} from "@/lib/crafting";
-import { serverIntl } from "@/lib/i18n/server";
+} from "@/lib/oni/crafting";
 import { packById } from "@/lib/oni/packs";
 
 export interface IPackContentsProps {
@@ -16,6 +16,7 @@ export interface IPackContentsProps {
 }
 
 const SPACED_OUT = PACK_IDS[0];
+const { nameOf } = CRAFTING;
 
 // The lists under a pack's guide, from the game's own data as the Oxygen Not
 // Included generator writes it: the worlds it brings, what it lets a player

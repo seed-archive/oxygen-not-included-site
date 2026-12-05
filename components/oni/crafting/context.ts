@@ -3,8 +3,12 @@
 import { createContext, useContext } from "react";
 import type { Book } from "@seed-archive/ui/crafting";
 
-// The crafting of one page: its book and the one item card open on it.
+import type { Crafting } from "@/lib/crafting";
+
+// The crafting of one page: what it reads of the book, the book of its game,
+// and the one item card open on it.
 export interface IOniCrafting {
+  crafting: Crafting;
   book: Book;
   open: (item: string) => void;
 }

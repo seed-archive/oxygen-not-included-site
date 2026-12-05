@@ -4,6 +4,7 @@ import { LeadPage } from "@/components/archive/LeadPage";
 import { ElementTable } from "@/components/oni/crafting/ElementTable";
 import { alternates } from "@/lib/alternates";
 import { MENU } from "@/lib/menu";
+import { CRAFTING_DATA } from "@/lib/oni/crafting";
 
 const DATABASE = MENU[0];
 const PAGE = DATABASE.pages.find((p) => p.href === "/database/elements")!;
@@ -31,7 +32,7 @@ export default async function ElementsPage(
       page={PAGE}
       lead="pages.database.crafting.elementsLead"
     >
-      <ElementTable />
+      <ElementTable data={CRAFTING_DATA} />
     </LeadPage>
   );
 }
