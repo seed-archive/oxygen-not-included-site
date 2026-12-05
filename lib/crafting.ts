@@ -7,7 +7,7 @@ import type {
   Option,
   Recipe,
   Sheet,
-} from "@seed-archive/ui/crafting";
+} from "@seed-archive/ui/crafting/book";
 
 // The crafting book the Oxygen Not Included generator writes (`crafting.json`:
 // the game's own code run outside the game), turned into the archive's shared

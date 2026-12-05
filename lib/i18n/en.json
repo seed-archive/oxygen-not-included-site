@@ -65,6 +65,8 @@
       "more": "{count, plural, one {# more recipe} other {# more recipes}}",
       "home": "Its row",
       "close": "Close",
+      "failed": "The recipes could not be loaded.",
+      "loading": "Loading the recipes",
       "have": "You have {number}",
       "want": "You want",
       "station": "Station",

@@ -3,7 +3,7 @@ import {
   CARD_ROWS,
   type Book,
   type CardSlice,
-} from "@seed-archive/ui/crafting";
+} from "@seed-archive/ui/crafting/book";
 
 import {
   GET as stationGET,

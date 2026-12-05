@@ -1,10 +1,10 @@
 import { existsSync } from "node:fs";
 
 import { describe, expect, it } from "vitest";
-import { madeBy, rawTotal, tree } from "@seed-archive/ui/crafting";
+import { madeBy, rawTotal, tree } from "@seed-archive/ui/crafting/book";
 import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 
-import type { TreeNode } from "@seed-archive/ui/crafting";
+import type { TreeNode } from "@seed-archive/ui/crafting/book";
 
 import { CONSTRUCTION, Game, RecipePage } from "@/lib/crafting";
 import { MENU, pagesOf } from "@/lib/menu";

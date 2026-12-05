@@ -5,7 +5,7 @@ import {
   type CardSlice,
   cardSlice,
   stationSlice,
-} from "@seed-archive/ui/crafting";
+} from "@seed-archive/ui/crafting/book";
 
 import { CONSTRUCTION, Game, RADBOLT, RecipePage } from "@/lib/crafting";
 import { serverFormat } from "@/lib/i18n/server";

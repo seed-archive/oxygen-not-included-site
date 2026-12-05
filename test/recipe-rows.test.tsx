@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { IntlProvider } from "react-intl";
 import { describe, expect, it } from "vitest";
-import { madeBy } from "@seed-archive/ui/crafting";
+import { madeBy } from "@seed-archive/ui/crafting/book";
 import { flattenMessages } from "@seed-archive/ui/localization";
 
 import { OniCraftingContext } from "@/components/oni/crafting/context";

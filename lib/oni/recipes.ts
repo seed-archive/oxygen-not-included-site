@@ -1,5 +1,5 @@
 import { queryOptions } from "@tanstack/react-query";
-import type { Book, CardSlice } from "@seed-archive/ui/crafting";
+import type { Book, CardSlice } from "@seed-archive/ui/crafting/book";
 
 import type { Game, RecipePage } from "@/lib/crafting";
 import { BASE_PATH } from "@/lib/site";
