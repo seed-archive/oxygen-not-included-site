@@ -11,13 +11,8 @@ import {
   RADBOLT,
   type Game,
 } from "@/lib/crafting";
-import { localePath } from "@/lib/i18n/locales";
-import { BASE_PATH } from "@/lib/site";
+import { sitePath } from "@/lib/site";
 
-// A path of this section as the address a plain link takes: the section's
-// prefix and the page's language.
-export const sitePath = (lang: string, path: string) =>
-  `${BASE_PATH}${localePath(lang, path)}`;
 // The whole crafting book of one game in the page's language: every item
 // links to its row on the Database's pages, and the two names the game's
 // tables do not give (the station "Construction", the radbolt) come from the

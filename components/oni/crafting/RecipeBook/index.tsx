@@ -5,7 +5,8 @@ import Button from "@mui/material/Button";
 import MenuItem from "@mui/material/MenuItem";
 import Stack from "@mui/material/Stack";
 import TextField from "@mui/material/TextField";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import { usePathname, useRouter } from "next/navigation";
 import {
   Controller,
   FormProvider,
@@ -14,17 +15,14 @@ import {
   useWatch,
 } from "react-hook-form";
 import { FormattedMessage, useIntl } from "react-intl";
+import type { Book } from "@seed-archive/ui/crafting";
 
-import { useOniCrafting } from "@/components/oni/crafting/context";
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
 import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
-import {
-  type CraftingData,
-  craftingOf,
-  Game,
-  RecipePage,
-} from "@/lib/crafting";
+import { Game, RecipePage } from "@/lib/crafting";
+import type { Station } from "@/lib/oni/book";
+import { stationQuery } from "@/lib/oni/recipes";
 
 import { WantField } from "./want";
 
@@ -35,54 +33,49 @@ export interface IRecipeValues {
 }
 
 export interface IRecipeBookProps {
-  data: CraftingData;
   page: RecipePage;
+  lang: string;
+  // Each game's stations of the page, in the build menu's order.
+  stations: Record<Game, Station[]>;
+  // The base game's first station's slice: the first view, server-rendered.
+  first: Book;
 }
 
-// The station's recipes, those that make the wanted item when one is picked,
-// and the address kept in step with the form: `?station=<slug>&want=<id>`.
-const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
+// The station picker, the wanted item and Clear over the station's recipes,
+// those that make the wanted item when one is picked, and the address kept in
+// step with the form: `?station=<slug>&want=<id>`.
+const Recipes: FC<{ book: Book; stations: Station[] }> = ({
+  book,
+  stations,
+}) => {
   const intl = useIntl();
   const router = useRouter();
   const pathname = usePathname();
-  const { crafting, book } = useOniCrafting();
-  const { nameOf, stationSlug, stationsOf } = crafting;
   const { control, setValue } = useFormContext<IRecipeValues>();
-  const [game, station, want] = useWatch({
-    control,
-    name: ["game", "station", "want"],
-  });
-  const stations = useMemo(
-    () => stationsOf(page, game),
-    [stationsOf, page, game],
-  );
-  const recipes = useMemo(
-    () => book.recipes.filter((r) => r.at.includes(station)),
-    [book, station],
-  );
+  const [station, want] = useWatch({ control, name: ["station", "want"] });
   const items = useMemo(
-    () => [...new Set(recipes.flatMap((r) => r.out.map((o) => o.item)))],
-    [recipes],
+    () => [...new Set(book.recipes.flatMap((r) => r.out.map((o) => o.item)))],
+    [book],
   );
   // A station the game lacks opens the first; an item the station does not
   // make is cleared.
   useEffect(() => {
-    if (!stations.includes(station)) {
-      setValue("station", stations[0]);
+    if (!stations.some((s) => s.slug === station)) {
+      setValue("station", stations[0].slug);
     } else if (want && !items.includes(want)) {
       setValue("want", null);
     }
   }, [stations, station, items, want, setValue]);
   useEffect(() => {
-    const params = new URLSearchParams({ station: stationSlug(station) });
+    const params = new URLSearchParams({ station });
     if (want) {
       params.set("want", want);
     }
     router.replace(`${pathname}?${params}`, { scroll: false });
-  }, [stationSlug, station, want, router, pathname]);
+  }, [station, want, router, pathname]);
   const shown = want
-    ? recipes.filter((r) => r.out.some((o) => o.item === want))
-    : recipes;
+    ? book.recipes.filter((r) => r.out.some((o) => o.item === want))
+    : book.recipes;
   return (
     <Stack spacing={2}>
       <Stack
@@ -98,13 +91,15 @@ const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
               select
               size="small"
               label={intl.formatMessage({ id: "archive.crafting.station" })}
-              value={stations.includes(field.value) ? field.value : ""}
+              value={
+                stations.some((s) => s.slug === field.value) ? field.value : ""
+              }
               onChange={field.onChange}
               sx={{ minWidth: 220 }}
             >
               {stations.map((s) => (
-                <MenuItem key={s} value={s}>
-                  {nameOf(s)}
+                <MenuItem key={s.slug} value={s.slug}>
+                  {s.name}
                 </MenuItem>
               ))}
             </TextField>
@@ -121,26 +116,53 @@ const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
 };
 
 // One page of the recipe tool (the portal's docs/crafting.md → The recipe
-// tool): the game, then "Station" (the first by default), "What you want to
-// make" and Clear, then the recipes as the site's table. The address starts
-// it; an unknown station opens the first, an unknown item is ignored.
-export const RecipeBook: FC<IRecipeBookProps> = ({ data, page }) => {
-  const crafting = useMemo(() => craftingOf(data), [data]);
-  const params = useSearchParams();
-  const stations = crafting.stationsOf(page, Game.BASE);
-  const slug = params.get("station");
-  const station =
-    stations.find((s) => crafting.stationSlug(s) === slug) ?? stations[0];
+// tool and The data): the game, then "Station" (the first by default), "What
+// you want to make" and Clear, then the station's recipes as the site's
+// table. The first view is the base game's first station, server-rendered;
+// another station's recipes come from the recipe endpoint. The address's
+// station and item are read in the browser, so the page stays static; an
+// unknown station opens the first, an unknown item is ignored.
+export const RecipeBook: FC<IRecipeBookProps> = ({
+  page,
+  lang,
+  stations,
+  first,
+}) => {
+  const firstSlug = stations[Game.BASE][0].slug;
   const methods = useForm<IRecipeValues>({
-    defaultValues: { game: Game.BASE, station, want: params.get("want") },
+    defaultValues: { game: Game.BASE, station: firstSlug, want: null },
   });
-  const game = useWatch({ control: methods.control, name: "game" });
+  const { control, setValue } = methods;
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const station = params.get("station");
+    const want = params.get("want");
+    if (stations[Game.BASE].some((s) => s.slug === station)) {
+      setValue("station", station!);
+    }
+    if (want) {
+      setValue("want", want);
+    }
+  }, [stations, setValue]);
+  const [game, picked] = useWatch({ control, name: ["game", "station"] });
+  // The station asked for is one the game has: a game switch to a game
+  // without the picked station asks for its first until `Recipes` moves the
+  // form there.
+  const station = stations[game].some((s) => s.slug === picked)
+    ? picked
+    : stations[game][0].slug;
+  const { data: book = first } = useQuery({
+    ...stationQuery(page, game, station, lang),
+    initialData:
+      game === Game.BASE && station === firstSlug ? first : undefined,
+    placeholderData: keepPreviousData,
+  });
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <CraftingSection crafting={crafting} game={game}>
-          <Recipes page={page} />
+        <CraftingSection book={book} game={game}>
+          <Recipes book={book} stations={stations[game]} />
         </CraftingSection>
       </Stack>
     </FormProvider>

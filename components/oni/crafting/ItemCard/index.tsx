@@ -1,136 +1,95 @@
 "use client";
 
-import type { FC, ReactNode } from "react";
-import Box from "@mui/material/Box";
+import { type FC, useCallback } from "react";
 import Button from "@mui/material/Button";
-import Dialog from "@mui/material/Dialog";
-import DialogActions from "@mui/material/DialogActions";
-import DialogContent from "@mui/material/DialogContent";
-import DialogTitle from "@mui/material/DialogTitle";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
+import { useQuery } from "@tanstack/react-query";
 import { useParams } from "next/navigation";
 import { FormattedMessage } from "react-intl";
-import { madeBy, type Recipe, RecipeTree } from "@seed-archive/ui/crafting";
-import { SlotTile } from "@seed-archive/ui/slot-tile";
+import { ItemCard as SharedItemCard } from "@seed-archive/ui/crafting";
+import type { Recipe } from "@seed-archive/ui/crafting/book";
 
 import { useOniCrafting } from "@/components/oni/crafting/context";
-import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
-import { sitePath } from "@/components/oni/crafting/useBook";
-import { BASE_PATH } from "@/lib/site";
-
-// How many recipes a card lists under each head before it says how many more
-// (our own choice).
-const CARD_ROWS = 12;
+import { Fact, type RecipePage, recipeAddress } from "@/lib/crafting";
+import { cardQuery } from "@/lib/oni/recipes";
+import { sitePath } from "@/lib/site";
 
 export interface IItemCardProps {
   item: string;
-  facts: (item: string) => ReactNode;
+  onOpen: (item: string) => void;
   onClose: () => void;
 }
 
-// An item's card over the page: its picture and name, what the game says of
-// it, its whole tree (the shared drawing), what makes it and what it goes
-// into, and a link to its recipes on the recipe tool.
-export const ItemCard: FC<IItemCardProps> = ({ item, facts, onClose }) => {
-  const { crafting, book } = useOniCrafting();
+// An item's card over the page: the archive's shared card (the portal's
+// docs/crafting.md → The item card), its name and picture from the page's
+// book at once, the rest from the item's slice, which the site asks the
+// recipe endpoint for. The site fills its slots: what the game says of an
+// element, a station's power under each recipe, and the link to the item's
+// recipes on the recipe tool.
+export const ItemCard: FC<IItemCardProps> = ({ item, onOpen, onClose }) => {
+  const { book, game } = useOniCrafting();
   const { lang } = useParams<{ lang: string }>();
-  const maker = crafting.makerOf(item);
-  const entry = book.items[item];
-  const sheet = entry?.icon ? crafting.SHEETS[entry.icon.sheet] : undefined;
-  const made = madeBy(book, item);
-  const used = book.recipes.filter((r) =>
-    r.in.some((i) => i.any.some((one) => one.item === item)),
-  );
-  const list = (recipes: Recipe[]) => (
-    <Stack spacing={0.5}>
-      <RecipeRows recipes={recipes.slice(0, CARD_ROWS)} />
-      {recipes.length > CARD_ROWS ? (
-        <Typography variant="body2" color="text.secondary">
-          <FormattedMessage
-            id="archive.crafting.more"
-            values={{ count: recipes.length - CARD_ROWS }}
-          />
-        </Typography>
-      ) : null}
-    </Stack>
+  const { data: slice, isError } = useQuery(cardQuery(game, item, lang));
+  const state = slice?.items[item]?.facts?.[Fact.STATE];
+  // The first fabricator that makes it: where the card sends a reader for
+  // the item's recipes.
+  const station = slice?.recipes
+    .filter((r) => r.out.some((o) => o.item === item))
+    .map((r) => slice.items[r.at[0]]?.facts)
+    .find((facts) => facts?.[Fact.SLUG]);
+  const recipeNote = useCallback(
+    (recipe: Recipe) => {
+      const watts = slice?.items[recipe.at[0]]?.facts?.[Fact.WATTS];
+      return watts ? (
+        <FormattedMessage
+          id="pages.database.crafting.watts"
+          values={{ watts: Number(watts) }}
+        />
+      ) : null;
+    },
+    [slice],
   );
   return (
-    <Dialog open onClose={onClose} fullWidth maxWidth="sm" scroll="body">
-      <DialogTitle>
-        <Stack direction="row" spacing={2} sx={{ alignItems: "center" }}>
-          <SlotTile
-            tile={entry?.icon && sheet ? entry.icon.tile : null}
-            sprite={sheet ?? { src: "", columns: 1 }}
-            basePath={BASE_PATH}
-          />
-          <Typography variant="h6" component="span">
-            {entry?.name ?? item}
+    <SharedItemCard
+      item={book.items[item]}
+      slice={slice}
+      error={isError}
+      onOpen={onOpen}
+      onClose={onClose}
+      facts={
+        state ? (
+          <Typography variant="body2" color="text.secondary">
+            <FormattedMessage
+              id="pages.database.crafting.facts"
+              values={{
+                state: String(state),
+                raw: slice?.items[item].raw ? "yes" : "no",
+              }}
+            />
           </Typography>
-        </Stack>
-      </DialogTitle>
-      <DialogContent>
-        <Stack spacing={2}>
-          {facts(item)}
-          {entry?.members ? (
-            <Stack spacing={0.5}>
-              {entry.members.map((m) => (
-                <Typography key={m} variant="body2">
-                  {book.items[m]?.name ?? m}
-                </Typography>
-              ))}
-            </Stack>
-          ) : null}
-          {made.length ? (
-            <Box>
-              <RecipeTree
-                item={item}
-                title={
-                  <Typography variant="subtitle2">
-                    <FormattedMessage id="archive.crafting.tree" />
-                  </Typography>
-                }
-              />
-            </Box>
-          ) : null}
-          {made.length ? (
-            <Box>
-              <Typography variant="subtitle2" gutterBottom>
-                <FormattedMessage id="archive.crafting.madeBy" />
-              </Typography>
-              {list(made)}
-              {maker ? (
-                <Stack direction="row" sx={{ justifyContent: "flex-end" }}>
-                  <Button
-                    size="small"
-                    href={sitePath(lang, crafting.recipesPath(maker, item))}
-                  >
-                    <FormattedMessage id="archive.crafting.showMade" />
-                  </Button>
-                </Stack>
-              ) : null}
-            </Box>
-          ) : null}
-          {used.length ? (
-            <Box>
-              <Typography variant="subtitle2" gutterBottom>
-                <FormattedMessage id="archive.crafting.usedIn" />
-              </Typography>
-              {list(used)}
-            </Box>
-          ) : null}
-        </Stack>
-      </DialogContent>
-      <DialogActions>
-        {entry?.href ? (
-          <Button href={entry.href} onClick={onClose}>
-            <FormattedMessage id="archive.crafting.home" />
-          </Button>
-        ) : null}
-        <Button onClick={onClose}>
-          <FormattedMessage id="archive.crafting.close" />
-        </Button>
-      </DialogActions>
-    </Dialog>
+        ) : undefined
+      }
+      recipeNote={recipeNote}
+      actions={{
+        makers: station ? (
+          <Stack direction="row" sx={{ justifyContent: "flex-end" }}>
+            <Button
+              size="small"
+              href={sitePath(
+                lang,
+                recipeAddress(
+                  station[Fact.PAGE] as RecipePage,
+                  String(station[Fact.SLUG]),
+                  item,
+                ),
+              )}
+            >
+              <FormattedMessage id="archive.crafting.showMade" />
+            </Button>
+          </Stack>
+        ) : undefined,
+      }}
+    />
   );
 };

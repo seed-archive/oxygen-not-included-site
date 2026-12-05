@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { IntlProvider } from "react-intl";
 import { describe, expect, it } from "vitest";
-import { madeBy } from "@seed-archive/ui/crafting";
+import { madeBy } from "@seed-archive/ui/crafting/book";
 import { flattenMessages } from "@seed-archive/ui/localization";
 
 import { OniCraftingContext } from "@/components/oni/crafting/context";
@@ -20,7 +20,7 @@ const draw = (item: string) =>
   renderToStaticMarkup(
     <IntlProvider locale="en" messages={flattenMessages(MESSAGES.en)}>
       <OniCraftingContext.Provider
-        value={{ crafting: CRAFTING, book, open: () => {} }}
+        value={{ book, game: Game.BASE, open: () => {} }}
       >
         <RecipeRows recipes={madeBy(book, item)} />
       </OniCraftingContext.Provider>

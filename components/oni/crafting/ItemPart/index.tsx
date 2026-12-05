@@ -29,9 +29,9 @@ const UNIT: Record<string, string> = {
 // card.
 export const ItemPart: FC<IItemPartProps> = ({ item, amount }) => {
   const intl = useIntl();
-  const { crafting, book, open } = useOniCrafting();
+  const { book, open } = useOniCrafting();
   const entry = book.items[item];
-  const sheet = entry?.icon ? crafting.SHEETS[entry.icon.sheet] : undefined;
+  const sheet = entry?.icon ? book.sheets?.[entry.icon.sheet] : undefined;
   const count =
     amount && amount.n !== null && !(amount.n === 1 && !amount.unit)
       ? intl.formatMessage(

@@ -12,13 +12,14 @@ import { useParams } from "next/navigation";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage } from "react-intl";
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
+import { useBook } from "@/components/oni/crafting/useBook";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
 import { ItemPart } from "@/components/oni/crafting/ItemPart";
 import {
   IngredientPart,
   RecipeRows,
 } from "@/components/oni/crafting/RecipeRows";
-import { sitePath } from "@/components/oni/crafting/useBook";
+import { sitePath } from "@/lib/site";
 import {
   buildingRecipe,
   type CraftingData,
@@ -53,6 +54,7 @@ export const BuildingTable: FC<IBuildingTableProps> = ({ data }) => {
     defaultValues: { game: Game.BASE },
   });
   const game = useWatch({ control: methods.control, name: "game" });
+  const book = useBook(crafting, game);
   const { lang } = useParams<{ lang: string }>();
   const rows = useMemo(
     () =>
@@ -68,7 +70,7 @@ export const BuildingTable: FC<IBuildingTableProps> = ({ data }) => {
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <CraftingSection crafting={crafting} game={game}>
+        <CraftingSection book={book} game={game}>
           <Table size="small">
             <TableHead>
               <TableRow>

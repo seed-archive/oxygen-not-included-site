@@ -1,9 +1,9 @@
 # Crafting: the Database's recipes, buildings and elements
 
 The recipe tool and two pages of the Database show how Oxygen Not Included makes things. The site draws its own
-items, recipe tables, pickers and item card (`components/oni/crafting`); of the archive's shared crafting components
-(`@seed-archive/ui/crafting`) it uses only the `Book` shape, `madeBy`, `CraftingProvider` (which gives the shared
-`RecipeTree` the book, the sheets and the site's `onOpen`) and `RecipeTree` inside the card.
+items, recipe tables and pickers (`components/oni/crafting`); from the archive's shared crafting package it takes
+the `Book` shape and its pure logic (`@seed-archive/ui/crafting/book`, server-safe: `madeBy`, `usedIn`, `cardSlice`,
+`stationSlice`, `CARD_ROWS`), `CraftingProvider` and the shared `ItemCard` (`@seed-archive/ui/crafting`, client).
 
 ## The data
 
@@ -14,13 +14,27 @@ items, recipe tables, pickers and item card (`components/oni/crafting`); of the 
   (each record's DLC terms). Its `version` must equal `VERSION` in `lib/oni/crafting.ts`, or the module throws.
 - **Read on the server alone.** `lib/oni/crafting.ts` is the book's one reader, with `lib/oni/icons.json`: it
   builds `CRAFTING_DATA` (type `CraftingData`: the same rows, each name in English alone, the pictures' tiles),
-  `CRAFTING` for server code (`PackContents`), and the packs' lists. A page passes `CRAFTING_DATA` to its client
-  table as the prop `data`; the browser computes with all of it, since an item's card trees every recipe of the game
-  and the game switch changes the book in place. No client component imports the reader or the JSON files
-  (`test/client-boundary.test.ts`).
+  `CRAFTING` for server code (`PackContents`), and the packs' lists. No client component imports the reader or the
+  JSON files (`test/client-boundary.test.ts`). The buildings and elements tables still take `CRAFTING_DATA` as a prop
+  until they move onto their own endpoints.
+- **One book a game and language, on the server** (`lib/oni/book.ts`, `import "server-only"`; the portal's
+  docs/crafting.md → The data): `bookFor(game, lang)` builds the whole `Book` once (a named cache), names in the
+  page's language, Construction and the radbolt from the site's messages, every item linked by `sitePath`;
+  `stationsFor(page, game)` the page's stations (`{ id, slug, name }`); `stationSliceFor` and `cardSliceFor` the
+  slices the endpoints and the first view send.
+- **Two static endpoints** (route handlers, `dynamic = "force-static"`, `generateStaticParams` over every value):
+  - `/api/recipes/<page>/<game>/<station>/<lang>`: one station's slice (`stationSlice`), 404 for a station the
+    page does not list in that game;
+  - `/api/recipes/item/<game>/<id>/<lang>`: the item's card (`cardSlice`: its whole tree, its first `CARD_ROWS`
+    makers and users, `more` with the counts left). The game is a segment here too, since the two games are two
+    books.
+
+  The browser asks them through TanStack Query (`lib/oni/recipes.ts`: `stationQuery`, `cardQuery`, keyed by every
+  segment, `staleTime: Infinity`).
 - `lib/crafting.ts` holds no data: its `craftingOf(data)` gives every reading of a book (`nameOf`, `stationsOf`,
-  `recipesPath`, `bookOf`, `SHEETS`…), on the server from `CRAFTING_DATA` and in the browser from the prop; a
-  client component reads it from the context (`useOniCrafting().crafting`). `bookOf` turns it into the shared `Book`:
+  `recipesPath`, `bookOf`, `SHEETS`…). `bookOf` turns it into the shared `Book`, with `sheets`, every research or
+  perk a recipe names as an item, and `facts` on items (`Fact`: an element's `state`, a building's `watts`, a
+  fabricator's recipe `page` and `slug`):
   - a fabricator's recipe at its fabricator; radbolts as the item `Radbolt`;
   - a building as a recipe at the station `Construction`, each material a category ingredient (`material: true`);
   - a converter as a recipe whose amounts are rates (`kg/s`), never added into a raw total or a tree;
@@ -40,11 +54,19 @@ items, recipe tables, pickers and item card (`components/oni/crafting`); of the 
 | `/database/buildings` | every building of the build menu, by menu: its materials at Construction, its converters, its power; a fabricator links to its recipes on the tool |
 | `/database/elements` | every element the book names: its state, whether an asteroid holds it, a link to the recipes of the first fabricator that makes it on the tool, and each building that converts something into it |
 
-Each page is a server component that hands its client table (`RecipeBook`, `BuildingTable`, `ElementTable`) the
-book's data; the table builds `craftingOf(data)` once. Its form (React Hook Form) holds the game, and on the recipe
-tool the station and the wanted item. Under it `CraftingSection` holds the book of the chosen game in the site's own
-context (`components/oni/crafting/context.ts`, `useOniCrafting`: the readings, the book and the opened item) and
-inside the shared `CraftingProvider` for the tree.
+Each page is a server component. The recipe tool's page hands `RecipeBook` each game's stations and, as the first
+view, the base game's first station's slice: the page is static and its first table is server-rendered. The tables
+of the Database get `CRAFTING_DATA` and build the book in the browser (`useBook`). Each form (React Hook Form) holds
+the game, and on the recipe tool the station and the wanted item. Under it `CraftingSection` holds the book in the
+site's own context (`components/oni/crafting/context.ts`, `useOniCrafting`: the book, the game and the opened item)
+inside the shared `CraftingProvider`.
+
+**The item card** is the shared `ItemCard` (`components/oni/crafting/ItemCard` wraps it). It shows the item's name
+and picture from the page's book at once, asks `cardQuery` for the item's slice (a spinner until it comes,
+`archive.crafting.failed` if it fails), and draws the tree, "Made by" and "Goes into" (a material category the item
+belongs to counts, as `usedIn` counts it) with "N more" from the slice. The site fills its slots: `facts` (an
+element's state and whether an asteroid holds it), `recipeNote` (the station's watts), and `actions.makers` (the
+link to the item's recipes on the tool, from the first fabricator's `page` and `slug`).
 
 ## The recipe tool
 
@@ -57,9 +79,12 @@ inside the shared `CraftingProvider` for the tree.
 - **What you want to make** lists every item the station's recipes give, by-products included, each with its
   picture (`RecipeBook/want.tsx`); a pick filters the table to the recipes that give it. A station that does not
   make the picked item clears it. **Clear** empties it and keeps the station; it is disabled while nothing is picked.
-- **The address** is `?station=<slug>&want=<item id>` (`recipesPath`, `stationSlug`: the English name in lower case
-  with dashes) and is rewritten on every change; an unknown station opens the first, an unknown item is ignored.
-  The Database and the card link to `recipesPath(station, item)` of the first fabricator that makes it (`makerOf`).
+- **The address** is `?station=<slug>&want=<item id>` (`recipeAddress`, `stationSlug`: the English name in lower
+  case with dashes). It is read in the browser after the first view, so the page stays static, and rewritten on
+  every change; an unknown station opens the first, an unknown item is ignored. The Database and the card link to
+  the recipes of the first fabricator that makes the item.
+- **Another station** is asked of the station endpoint (`stationQuery`); the table keeps the previous station's rows
+  until it answers. A game switch to a game without the picked station asks for its first.
 
 - **An item** (`ItemPart`) is its picture and its name. Its amount stands on the picture's badge (`SlotTile`'s
   `amount`, the same badge as the tree's), never after the name: an element's mass (kg, kg/s) always, a piece's
@@ -67,17 +92,11 @@ inside the shared `CraftingProvider` for the tree.
 - **A recipe table** (`RecipeRows`) has two columns, Item and Ingredients, every cell aligned to the top: the item
   first, each by-product on a line of its own under it after a "+" (the item's line keeps the "+"'s place empty, so
   every picture of the cell stands in one column), then small notes: the station, the recipe's seconds and the
-  station's power (`wattsOf`, left out at 0 W, `archive.crafting.notes`), and the research that opens it. Each
-  ingredient stands on a line of its own; an ingredient any of several items may fill lists them under "one of"; one
-  the craft does not use up says so. No arrow is drawn. Every list of recipes on the site draws it: the tool, the
-  card, a building's converters, an element's makers. A building's own materials on the buildings page are its
-  ingredients alone (`IngredientPart`).
-- **The card** (`ItemCard`, a dialog) shows the item, the site's facts (an element's state and whether an asteroid
-  holds it), a group's members, the shared `RecipeTree` in whole crafts down to what an asteroid holds (its own
-Short / Full button, named for what a click does: the last step alone, or down to what you gather; it opens Full,
-and stays disabled when the full tree is no longer than its last step), then "Made by"
-  and "Goes into" as recipe tables of at most `CARD_ROWS` rows each, a link to the item's recipes on the tool when a
-  fabricator makes it, and a link to the item's row when it has one.
+  station's power (the station's `watts` fact, left out at 0 W, `archive.crafting.notes`), and the research that
+  opens it. Each ingredient stands on a line of its own; an ingredient any of several items may fill lists them under
+  "one of"; one the craft does not use up says so. No arrow is drawn. The tool, a building's converters and an
+  element's makers draw it; the card draws the shared card's rows. A building's own materials on the buildings page
+  are its ingredients alone (`IngredientPart`).
 
 ## Pictures
 
@@ -101,4 +120,8 @@ menu's order, a Spaced Out! station only in Spaced Out!, the pages under Tools, 
 fabricator that makes it. `test/recipe-rows.test.tsx` draws the recipe table on the server: its two column heads and
 no arrow, the Metal Refinery's Sulfur under Lead after a "+" with its notes, a count only above one, and the Mush
 Bar's ingredients one a line with Water and Mucin under one "one of". `test/client-boundary.test.ts` checks that no
-page or layout is a client component and that the book's files have one reader, which no client file imports.
+page or layout is a client component, that the book's files have one reader, which no client file imports, and that
+no client file imports a value of `lib/oni/book.ts`. `test/recipe-endpoints.test.ts` calls the endpoints: the Kiln's
+slice holds exactly the Kiln's recipes of the generator's data and only the items they name; a station of the other
+page answers 404; steel's card holds its tree and at most `CARD_ROWS` users with the rest counted; and the static
+params cover every page, game, station and language, and every item of each game's book.

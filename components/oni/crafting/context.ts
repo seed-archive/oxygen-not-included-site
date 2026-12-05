@@ -3,13 +3,13 @@
 import { createContext, useContext } from "react";
 import type { Book } from "@seed-archive/ui/crafting";
 
-import type { Crafting } from "@/lib/crafting";
+import type { Game } from "@/lib/crafting";
 
-// The crafting of one page: what it reads of the book, the book of its game,
-// and the one item card open on it.
+// The crafting of one page: the book it shows (a station's slice, or a
+// table's book), its game, and the one item card open on it.
 export interface IOniCrafting {
-  crafting: Crafting;
   book: Book;
+  game: Game;
   open: (item: string) => void;
 }
 
