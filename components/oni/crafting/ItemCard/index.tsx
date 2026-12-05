@@ -102,12 +102,7 @@ export const ItemCard: FC<IItemCardProps> = ({ item, onOpen, onClose }) => {
       <DialogContent>
         {card && value ? (
           <OniCraftingContext.Provider value={value}>
-            <CraftingProvider
-              book={card}
-              sheets={card.sheets!}
-              basePath={BASE_PATH}
-              onOpen={onOpen}
-            >
+            <CraftingProvider book={card} basePath={BASE_PATH} onOpen={onOpen}>
               <Stack spacing={2}>
                 {state ? (
                   <Typography variant="body2" color="text.secondary">
