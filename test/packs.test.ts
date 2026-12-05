@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { readPage } from "@/lib/content";
 import { PACK_IDS } from "@/lib/crafting";
 import { buildingsOfPack, buildingsWithoutSpacedOut } from "@/lib/oni/crafting";
-import { MENU } from "@/lib/menu";
+import { MENU, pagesOf } from "@/lib/menu";
 import {
   BIONIC_WATTS,
   BLASTSHOT_DAMAGE,
@@ -49,7 +49,7 @@ describe("the packs' guides", () => {
   });
 
   it.each(
-    MENU[1].pages.filter((page) =>
+    pagesOf(MENU[1]).filter((page) =>
       [
         "spaced-out",
         "frosty-planet-pack",

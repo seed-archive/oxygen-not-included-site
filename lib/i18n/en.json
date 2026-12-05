@@ -36,7 +36,10 @@
     "prehistoricPlanetPack": "The Prehistoric Planet Pack",
     "aquaticPlanetPack": "The Aquatic Planet Pack",
     "storyTraits": "Story traits",
-    "recipes": "Recipes",
+    "groups": {
+      "yourWorld": "Your world",
+      "packs": "Spaced Out! and the packs"
+    },
     "craftingRecipes": "Crafting recipes",
     "cookingRecipes": "Cooking recipes",
     "buildings": "Buildings",
@@ -316,8 +319,6 @@
     },
     "tools": {
       "map": "Type a seed to see every asteroid of its cluster, with its biomes, geysers and buildings, cell by cell.",
-      "recipes": "What every fabricator and every kitchen makes, from what, and what it takes from your asteroid down to the raw ore.",
-      "recipesLead": "<b>Where is a recipe?</b> The <crafting>crafting recipes</crafting> hold every fabricator, from the Kiln to the Molecular Forge; the <cooking>cooking recipes</cooking> hold every station of the Food menu.",
       "craftingRecipes": "What every fabricator makes, from what, how long it takes and what else comes out.",
       "craftingRecipesLead": "<b>What does a fabricator make, and from what?</b> Pick the station, then what you want to make; whatever else a recipe gives stands under its item after a +, and a click on any item opens its tree down to what your asteroid holds.",
       "cookingRecipes": "What every kitchen station cooks, from what, and how long it takes.",

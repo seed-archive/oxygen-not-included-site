@@ -11,7 +11,7 @@ import { ELEMENT_NAMES, GEYSER_NAMES } from "@/lib/oni/generator";
 import generator from "@/lib/oni/generator.json";
 
 const DATABASE = MENU[0];
-const PATH = DATABASE.pages[0].href;
+const PATH = "/database/geysers";
 
 export async function generateMetadata(
   props: PageProps<"/[lang]/database/geysers">,

@@ -36,8 +36,7 @@ items, recipe tables, pickers and item card (`components/oni/crafting`); of the 
 
 | Page | What it shows |
 |---|---|
-| `/tools/recipes` | the recipe tool's group page: its lead links the two pages below. The old `/database/recipes` answers a permanent redirect here (`next.config.ts`) |
-| `/tools/recipes/crafting`, `/tools/recipes/cooking` | the recipe tool, the archive's standard (the portal's docs/crafting.md → The recipe tool): the game switch, "Station", "What you want to make", Clear, and the station's recipes as the site's table (`RecipeBook`, one route `[kind]` for both) |
+| `/tools/crafting`, `/tools/cooking` | the recipe tool, the archive's standard (the portal's docs/crafting.md → The recipe tool): the game switch, "Station", "What you want to make", Clear, and the station's recipes as the site's table (`RecipeBook`, one route `app/[lang]/tools/[kind]` for both, its path `recipePagePath`). Two plain pages of Tools beside the map; the old `/tools/recipes…` and `/database/recipes` addresses answer 308 (`docs/seo.md`) |
 | `/database/buildings` | every building of the build menu, by menu: its materials at Construction, its converters, its power; a fabricator links to its recipes on the tool |
 | `/database/elements` | every element the book names: its state, whether an asteroid holds it, a link to the recipes of the first fabricator that makes it on the tool, and each building that converts something into it |
 

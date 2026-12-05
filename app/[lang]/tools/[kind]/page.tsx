@@ -5,12 +5,11 @@ import { notFound } from "next/navigation";
 import { LeadPage } from "@/components/archive/LeadPage";
 import { RecipeBook } from "@/components/oni/crafting/RecipeBook";
 import { alternates } from "@/lib/alternates";
-import { RECIPES_PATH, RecipePage } from "@/lib/crafting";
-import { MENU } from "@/lib/menu";
+import { recipePagePath, RecipePage } from "@/lib/crafting";
+import { MENU, pagesOf } from "@/lib/menu";
 import { CRAFTING_DATA } from "@/lib/oni/crafting";
 
 const TOOLS = MENU.find((item) => item.href === "/tools")!;
-const GROUP = TOOLS.pages.find((p) => p.href === RECIPES_PATH)!;
 
 // Each page's menu entry, its `<title>`, description and lead.
 const PAGES: Record<
@@ -43,7 +42,7 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata(
-  props: PageProps<"/[lang]/tools/recipes/[kind]">,
+  props: PageProps<"/[lang]/tools/[kind]">,
 ): Promise<Metadata> {
   const { lang, kind } = await props.params;
   const page = pageOf(kind);
@@ -53,27 +52,21 @@ export async function generateMetadata(
   return {
     title: PAGES[page].title,
     description: PAGES[page].description,
-    alternates: alternates(lang, `${RECIPES_PATH}/${page}`),
+    alternates: alternates(lang, recipePagePath(page)),
   };
 }
 
 export default async function RecipeToolPage(
-  props: PageProps<"/[lang]/tools/recipes/[kind]">,
+  props: PageProps<"/[lang]/tools/[kind]">,
 ) {
   const { lang, kind } = await props.params;
   const page = pageOf(kind);
   if (!page) {
     notFound();
   }
-  const entry = GROUP.pages!.find((p) => p.href === `${RECIPES_PATH}/${page}`)!;
+  const entry = pagesOf(TOOLS).find((p) => p.href === recipePagePath(page))!;
   return (
-    <LeadPage
-      lang={lang}
-      section={TOOLS}
-      group={GROUP}
-      page={entry}
-      lead={PAGES[page].lead}
-    >
+    <LeadPage lang={lang} section={TOOLS} page={entry} lead={PAGES[page].lead}>
       {/* The station and the item start from the address's `?station=` and
           `?want=`, known only in the browser. */}
       <Suspense>

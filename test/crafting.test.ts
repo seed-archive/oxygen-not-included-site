@@ -6,8 +6,8 @@ import { MESSAGE_KEYS } from "@seed-archive/ui/localization";
 
 import type { TreeNode } from "@seed-archive/ui/crafting";
 
-import { CONSTRUCTION, Game, RECIPES_PATH, RecipePage } from "@/lib/crafting";
-import { MENU } from "@/lib/menu";
+import { CONSTRUCTION, Game, RecipePage } from "@/lib/crafting";
+import { MENU, pagesOf } from "@/lib/menu";
 import { CRAFTING, CRAFTING_DATA } from "@/lib/oni/crafting";
 import crafting from "@/lib/oni/crafting.json";
 import { serverIntl } from "@/lib/i18n/server";
@@ -45,26 +45,18 @@ const book = bookOf(Game.BASE, (path) => path, {
 });
 
 // The recipe tool (the portal's docs/crafting.md → The recipe tool;
-// oxygen-not-included-site#94): a group page over crafting and cooking, a
+// oxygen-not-included-site#94): two pages of Tools, crafting and cooking, a
 // station by its English name in the address, the Database linking to it.
 describe("the recipe tool", () => {
   // The Metal Refinery is a fabricator of the Refining menu, the Electric
   // Grill one of the Food menu: each opens on its own page by its name.
   it.each([
-    [
-      "MetalRefinery",
-      undefined,
-      "/tools/recipes/crafting?station=metal-refinery",
-    ],
-    [
-      "CookingStation",
-      undefined,
-      "/tools/recipes/cooking?station=electric-grill",
-    ],
+    ["MetalRefinery", undefined, "/tools/crafting?station=metal-refinery"],
+    ["CookingStation", undefined, "/tools/cooking?station=electric-grill"],
     [
       "Kiln",
       "RefinedCarbon",
-      "/tools/recipes/crafting?station=kiln&want=RefinedCarbon",
+      "/tools/crafting?station=kiln&want=RefinedCarbon",
     ],
   ])("addresses %s's recipes", (station, want, path) => {
     const address = recipesPath(station, want);
@@ -102,16 +94,15 @@ describe("the recipe tool", () => {
     expect(spacedOut).toContain("UraniumCentrifuge");
   });
 
-  it("stands under Tools, the two pages under its group", () => {
+  // A group has no page (the portal's docs/seo.md): the two pages stand under
+  // Tools beside the map, a plain list of three.
+  it("stands under Tools, its two pages beside the map", () => {
     const tools = MENU.find((item) => item.id === "archive.tools")!;
-    const group = tools.pages.find((p) => p.href === RECIPES_PATH)!;
-    const pages = group.pages!.map((p) => p.href);
-    expect(pages).toEqual([
-      "/tools/recipes/crafting",
-      "/tools/recipes/cooking",
-    ]);
+    const pages = pagesOf(tools).map((p) => p.href);
+    expect(pages).toEqual(["/tools/map", "/tools/crafting", "/tools/cooking"]);
+    expect(tools.groups).toEqual(undefined);
     const database = MENU.find((item) => item.id === "archive.database")!;
-    expect(database.pages.map((p) => p.href)).not.toContain(
+    expect(pagesOf(database).map((p) => p.href)).not.toContain(
       "/database/recipes",
     );
   });

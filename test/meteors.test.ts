@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 import { serverIntl } from "@/lib/i18n/server";
-import { MENU } from "@/lib/menu";
+import { MENU, pagesOf } from "@/lib/menu";
 import { TEXT_VALUES } from "@/lib/oni/constants";
 import {
   COMETS,
@@ -50,7 +50,7 @@ describe("the meteor showers guide", () => {
 
   it("stands in the guides' menu with its name", () => {
     const intl = serverIntl("en");
-    const guides = MENU[1].pages.map((p) => p.href);
+    const guides = pagesOf(MENU[1]).map((p) => p.href);
     expect(guides).toContain("/guides/meteor-showers");
     expect("archive.meteorShowers" in intl.messages).toEqual(true);
   });
