@@ -1,6 +1,7 @@
 "use client";
 
-import { type FC, useEffect, useMemo, useState } from "react";
+import { type FC, useMemo } from "react";
+import { useQuery } from "@tanstack/react-query";
 import Accordion from "@mui/material/Accordion";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import AccordionSummary from "@mui/material/AccordionSummary";
@@ -11,10 +12,11 @@ import { FormattedMessage, useIntl } from "react-intl";
 import type { MapClient, World } from "@seed-archive/map/client";
 
 import { readCoordinate } from "@/lib/oni/coordinate";
-import { TRAIT_NAMES, WORLD_NAMES } from "@/lib/oni/generator";
+import { WORLD_NAMES } from "@/lib/oni/generator";
+import { traitsQuery } from "@/lib/oni/queries";
 
 export interface ISeedSettingsProps {
-  client: MapClient | null;
+  client: MapClient | undefined;
   seed: string;
   worlds: World[];
 }
@@ -32,32 +34,7 @@ export const SeedSettings: FC<ISeedSettingsProps> = ({
   const intl = useIntl();
   const list = (items: string[]) => intl.formatList(items);
   const read = useMemo(() => readCoordinate(seed), [seed]);
-  const [traits, setTraits] = useState<{
-    seed: string;
-    worlds: string[][];
-  } | null>(null);
-
-  useEffect(() => {
-    if (!client) {
-      return;
-    }
-    let live = true;
-    client.call<Uint16Array>("traits", [seed]).then((raw) => {
-      // For each asteroid: the count, then each trait's number.
-      const out: string[][] = [];
-      for (let at = 0; at < raw.length; at += 1 + raw[at]) {
-        out.push(
-          [...raw.slice(at + 1, at + 1 + raw[at])].map((k) => TRAIT_NAMES[k]),
-        );
-      }
-      if (live) {
-        setTraits({ seed, worlds: out });
-      }
-    });
-    return () => {
-      live = false;
-    };
-  }, [client, seed]);
+  const { data: asteroidTraits } = useQuery(traitsQuery(client, seed));
 
   if (!read) {
     return null;
@@ -81,7 +58,6 @@ export const SeedSettings: FC<ISeedSettingsProps> = ({
         : intl.formatMessage({ id: "pages.map.settings.allDefault" }),
     ],
   ];
-  const asteroidTraits = traits?.seed === seed ? traits.worlds : null;
   return (
     <Accordion
       disableGutters

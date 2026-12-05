@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 import dynamic from "next/dynamic";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import Box from "@mui/material/Box";
@@ -20,7 +21,7 @@ import {
   withSwitches,
   withWorld,
 } from "@seed-archive/map/address";
-import { MapClient, type World } from "@seed-archive/map/client";
+import type { World } from "@seed-archive/map/client";
 import type { Marker, Overlay } from "@seed-archive/map/viewer";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
@@ -28,15 +29,19 @@ import { AsteroidSummary } from "@/components/oni/AsteroidSummary";
 import { SeedField } from "@/components/oni/SeedField";
 import { SeedSettings } from "@/components/oni/SeedSettings";
 import {
-  decodePlaces,
   DEVICES,
   GEYSER_NAMES,
   type Geyser,
-  moduleUrl,
   type Place,
   SEEDS,
   WORLD_NAMES,
 } from "@/lib/oni/generator";
+import {
+  clientQuery,
+  placesQuery,
+  spritesQuery,
+  worldsQuery,
+} from "@/lib/oni/queries";
 import {
   mapPalette,
   mapSprites,
@@ -81,9 +86,9 @@ const OVERLAYS: Overlay[] = [
 // The sheet of everything a world starts with in its game picture; each
 // asteroid adds where its pictures stand (the generator's `sprites`).
 const SPRITES = mapSprites();
-// The generator's call for an asteroid's pictures: four numbers each, kind,
-// x, y and orientation.
-const SPRITES_CALL = "sprites";
+// What a seed shows before the generator has answered for it.
+const NO_WORLDS: World[] = [];
+const NO_PLACES: Place[] = [];
 const SWITCHES: Switch[] = [{ id: XRAY, on: false }];
 // The game's tile textures: each element drawn as the game draws it, above
 // the zoom where a cell is big enough to show one.
@@ -163,40 +168,18 @@ export function MapScreen() {
   const linked = address.focus;
   const focus = linked ? { ...linked, zoom: linked.zoom ?? FOCUS_ZOOM } : null;
 
-  const [client, setClient] = useState<MapClient | null>(null);
-  const [worlds, setWorlds] = useState<World[]>([]);
-  const [places, setPlaces] = useState<Place[]>([]);
-  const [sprites, setSprites] = useState<Float32Array | null>(null);
+  // The page uses the generator once it answers; its answers come from the
+  // query cache when a seed is visited again.
+  const { data: client } = useQuery(clientQuery());
+  const { data: worlds = NO_WORLDS, isSuccess: worldsRead } = useQuery(
+    worldsQuery(client, seed),
+  );
+  const { data: places = NO_PLACES } = useQuery(
+    placesQuery(client, seed, index),
+  );
+  const { data: sprites } = useQuery(spritesQuery(client, seed, index));
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
   const palette = useMemo(() => mapPalette(), []);
-
-  useEffect(() => {
-    const c = new MapClient(moduleUrl());
-    let live = true;
-    // The page uses the generator once it answers.
-    c.worlds("").then(() => live && setClient(c));
-    return () => {
-      live = false;
-      c.close();
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!client || !seed) {
-      return;
-    }
-    let live = true;
-    client.worlds(seed).then((w) => live && setWorlds(w));
-    client
-      .call<Float32Array>(SPRITES_CALL, [seed, index])
-      .then((raw) => live && setSprites(raw));
-    client
-      .places(seed, index)
-      .then((raw) => live && setPlaces(decodePlaces(raw)));
-    return () => {
-      live = false;
-    };
-  }, [client, seed, index]);
 
   const markers: Marker[] = useMemo(
     () =>
@@ -253,7 +236,7 @@ export function MapScreen() {
           <FormattedMessage id="pages.map.title" />
         </Typography>
         <Viewer
-          client={client}
+          client={client ?? null}
           seed={seed}
           world={world}
           palette={palette}
@@ -308,7 +291,7 @@ export function MapScreen() {
                 </MenuItem>
               ))}
             </TextField>
-            {client && seed && worlds.length === 0 ? (
+            {worldsRead && worlds.length === 0 ? (
               <Typography variant="caption" color="text.secondary">
                 <FormattedMessage id="pages.map.unknownSeed" />
               </Typography>
