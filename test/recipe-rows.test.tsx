@@ -6,11 +6,12 @@ import { flattenMessages } from "@seed-archive/ui/localization";
 
 import { OniCraftingContext } from "@/components/oni/crafting/context";
 import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
-import { bookOf, CONSTRUCTION, Game } from "@/lib/crafting";
+import { CONSTRUCTION, Game } from "@/lib/crafting";
 import { MESSAGES } from "@/lib/i18n";
+import { CRAFTING } from "@/lib/oni/crafting";
 
 // The base game's book, as the Database's pages build it.
-const book = bookOf(Game.BASE, (path) => path, {
+const book = CRAFTING.bookOf(Game.BASE, (path) => path, {
   [CONSTRUCTION]: "Construction",
 });
 
@@ -18,7 +19,9 @@ const book = bookOf(Game.BASE, (path) => path, {
 const draw = (item: string) =>
   renderToStaticMarkup(
     <IntlProvider locale="en" messages={flattenMessages(MESSAGES.en)}>
-      <OniCraftingContext.Provider value={{ book, open: () => {} }}>
+      <OniCraftingContext.Provider
+        value={{ crafting: CRAFTING, book, open: () => {} }}
+      >
         <RecipeRows recipes={madeBy(book, item)} />
       </OniCraftingContext.Provider>
     </IntlProvider>,

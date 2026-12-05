@@ -31,7 +31,7 @@ Five guides under `/[lang]/guides/`: `spaced-out`, `frosty-planet-pack`, `bionic
   Spaced Out! alone, its rocket engines (`engines`, type `Engine`: `fuelPerHex` is fuel a starmap hex, `tankHexes`
   the hexes its own tank carries, null without one), all in the game's English. The critters and plants are the encyclopedia's entries that need the pack, less any whose title
   is a base-game species (one whose game config needs no content): an entry can describe a base-game critter.
-- `lib/oni/crafting.json` through `lib/crafting.ts`: `buildingsOfPack`, `recipesOfPack` (a recipe as its first
+- `lib/oni/crafting.json` through its reader `lib/oni/crafting.ts`, on the server: `buildingsOfPack`, `recipesOfPack` (a recipe as its first
   product and where it is made, `pages.packs.recipe`) and `buildingsWithoutSpacedOut` (the base game's buildings that
   forbid Spaced Out!, shown on its page only). A record needing several packs belongs to the last of `PACK_IDS`
   (Spaced Out!, then the packs in the game's release order), the generator's own rule.

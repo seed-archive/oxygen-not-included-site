@@ -11,8 +11,16 @@ items, recipe tables, pickers and item card (`components/oni/crafting`); of the 
   holds compact arrays: `recipes` (a fabricator's recipe), `construction` (a building's materials, power, research,
   skill), `converters` (what a building turns into what, in kg/s), `items` (kind and whether an asteroid holds it),
   `groups` (the members of a material category), `names` (English and the key of the game's string table) and `dlc`
-  (each record's DLC terms). Its `version` must equal `VERSION` in `lib/crafting.ts`, or the module throws.
-- `lib/crafting.ts` turns it, in the browser, into the shared `Book`:
+  (each record's DLC terms). Its `version` must equal `VERSION` in `lib/oni/crafting.ts`, or the module throws.
+- **Read on the server alone.** `lib/oni/crafting.ts` is the book's one reader, with `lib/oni/icons.json`: it
+  builds `CRAFTING_DATA` (type `CraftingData`: the same rows, each name in English alone, the pictures' tiles),
+  `CRAFTING` for server code (`PackContents`), and the packs' lists. A page passes `CRAFTING_DATA` to its client
+  table as the prop `data`; the browser computes with all of it, since an item's card trees every recipe of the game
+  and the game switch changes the book in place. No client component imports the reader or the JSON files
+  (`test/client-boundary.test.ts`).
+- `lib/crafting.ts` holds no data: its `craftingOf(data)` gives every reading of a book (`nameOf`, `stationsOf`,
+  `recipesPath`, `bookOf`, `SHEETS`…), on the server from `CRAFTING_DATA` and in the browser from the prop; a
+  client component reads it from the context (`useOniCrafting().crafting`). `bookOf` turns it into the shared `Book`:
   - a fabricator's recipe at its fabricator; radbolts as the item `Radbolt`;
   - a building as a recipe at the station `Construction`, each material a category ingredient (`material: true`);
   - a converter as a recipe whose amounts are rates (`kg/s`), never added into a raw total or a tree;
@@ -22,7 +30,7 @@ items, recipe tables, pickers and item card (`components/oni/crafting`); of the 
 - The base game and Spaced Out! (`Game`) are a switch on every page: a record shows when its DLC terms allow it;
   every content pack counts as owned.
 - Names are the game's English (`nameOf`); an id without a name is written in words. Translations will look names up
-  by the key the book carries.
+  by the key the book carries, on the server: the browser's data has no keys.
 
 ## The pages
 
@@ -33,9 +41,11 @@ items, recipe tables, pickers and item card (`components/oni/crafting`); of the 
 | `/database/buildings` | every building of the build menu, by menu: its materials at Construction, its converters, its power; a fabricator links to its recipes on the tool |
 | `/database/elements` | every element the book names: its state, whether an asteroid holds it, a link to the recipes of the first fabricator that makes it on the tool, and each building that converts something into it |
 
-Each page's form (React Hook Form) holds the game, and on the recipe tool the station and the wanted item. Under it
-`CraftingSection` holds the book of the chosen game in the site's own context (`components/oni/crafting/context.ts`,
-`useOniCrafting`: the book and the opened item) and inside the shared `CraftingProvider` for the tree.
+Each page is a server component that hands its client table (`RecipeBook`, `BuildingTable`, `ElementTable`) the
+book's data; the table builds `craftingOf(data)` once. Its form (React Hook Form) holds the game, and on the recipe
+tool the station and the wanted item. Under it `CraftingSection` holds the book of the chosen game in the site's own
+context (`components/oni/crafting/context.ts`, `useOniCrafting`: the readings, the book and the opened item) and
+inside the shared `CraftingProvider` for the tree.
 
 ## The recipe tool
 
@@ -74,7 +84,7 @@ and stays disabled when the full tree is no longer than its last step), then "Ma
 
 Every slot (the finder, a card, a tree, a row of Buildings and Elements) shows the game's own picture of its item:
 three sheets, `public/crafting/{buildings,items,elements}.png`, and each id's sheet and tile in `lib/oni/icons.json`,
-all written by the Oxygen Not Included generator from the game's animations. `lib/crafting.ts` gives each item its
+all written by the Oxygen Not Included generator from the game's animations. `craftingOf` gives each item its
 `icon` and `SHEETS` the three sheets, so a page loads only the sheets its slots show. An item with no picture
 (a tag such as Compostable, a worn suit) keeps an empty slot.
 
@@ -85,10 +95,11 @@ all written by the Oxygen Not Included generator from the game's animations. `li
 
 ## Tests
 
-`test/crafting.test.ts` checks the adapter on the real book: names, units, the Kiln's ceramic and its fuels, a
+`test/crafting.test.ts` checks the adapter on the real book: the browser's names in English without keys, names, units, the Kiln's ceramic and its fuels, a
 building at Construction, a converter's rates, steel's tree in one whole craft down to raw, and that a tree takes no
 rate; and the recipe tool: each station's address on its page, crafting and cooking split by the Food menu, the build
 menu's order, a Spaced Out! station only in Spaced Out!, the pages under Tools, and an element sent to the
 fabricator that makes it. `test/recipe-rows.test.tsx` draws the recipe table on the server: its two column heads and
 no arrow, the Metal Refinery's Sulfur under Lead after a "+" with its notes, a count only above one, and the Mush
-Bar's ingredients one a line with Water and Mucin under one "one of".
+Bar's ingredients one a line with Water and Mucin under one "one of". `test/client-boundary.test.ts` checks that no
+page or layout is a client component and that the book's files have one reader, which no client file imports.

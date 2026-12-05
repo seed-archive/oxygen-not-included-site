@@ -9,7 +9,6 @@ import type { Amount } from "@seed-archive/ui/crafting";
 import { SlotTile } from "@seed-archive/ui/slot-tile";
 
 import { useOniCrafting } from "@/components/oni/crafting/context";
-import { SHEETS } from "@/lib/crafting";
 import { BASE_PATH } from "@/lib/site";
 
 export interface IItemPartProps {
@@ -30,9 +29,9 @@ const UNIT: Record<string, string> = {
 // card.
 export const ItemPart: FC<IItemPartProps> = ({ item, amount }) => {
   const intl = useIntl();
-  const { book, open } = useOniCrafting();
+  const { crafting, book, open } = useOniCrafting();
   const entry = book.items[item];
-  const sheet = entry?.icon ? SHEETS[entry.icon.sheet] : undefined;
+  const sheet = entry?.icon ? crafting.SHEETS[entry.icon.sheet] : undefined;
   const count =
     amount && amount.n !== null && !(amount.n === 1 && !amount.unit)
       ? intl.formatMessage(

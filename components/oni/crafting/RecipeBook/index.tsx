@@ -20,11 +20,10 @@ import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
 import { RecipeRows } from "@/components/oni/crafting/RecipeRows";
 import {
+  type CraftingData,
+  craftingOf,
   Game,
-  nameOf,
   RecipePage,
-  stationSlug,
-  stationsOf,
 } from "@/lib/crafting";
 
 import { WantField } from "./want";
@@ -36,6 +35,7 @@ export interface IRecipeValues {
 }
 
 export interface IRecipeBookProps {
+  data: CraftingData;
   page: RecipePage;
 }
 
@@ -45,13 +45,17 @@ const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
   const intl = useIntl();
   const router = useRouter();
   const pathname = usePathname();
-  const { book } = useOniCrafting();
+  const { crafting, book } = useOniCrafting();
+  const { nameOf, stationSlug, stationsOf } = crafting;
   const { control, setValue } = useFormContext<IRecipeValues>();
   const [game, station, want] = useWatch({
     control,
     name: ["game", "station", "want"],
   });
-  const stations = useMemo(() => stationsOf(page, game), [page, game]);
+  const stations = useMemo(
+    () => stationsOf(page, game),
+    [stationsOf, page, game],
+  );
   const recipes = useMemo(
     () => book.recipes.filter((r) => r.at.includes(station)),
     [book, station],
@@ -75,7 +79,7 @@ const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
       params.set("want", want);
     }
     router.replace(`${pathname}?${params}`, { scroll: false });
-  }, [station, want, router, pathname]);
+  }, [stationSlug, station, want, router, pathname]);
   const shown = want
     ? recipes.filter((r) => r.out.some((o) => o.item === want))
     : recipes;
@@ -120,11 +124,13 @@ const Recipes: FC<{ page: RecipePage }> = ({ page }) => {
 // tool): the game, then "Station" (the first by default), "What you want to
 // make" and Clear, then the recipes as the site's table. The address starts
 // it; an unknown station opens the first, an unknown item is ignored.
-export const RecipeBook: FC<IRecipeBookProps> = ({ page }) => {
+export const RecipeBook: FC<IRecipeBookProps> = ({ data, page }) => {
+  const crafting = useMemo(() => craftingOf(data), [data]);
   const params = useSearchParams();
-  const stations = stationsOf(page, Game.BASE);
+  const stations = crafting.stationsOf(page, Game.BASE);
   const slug = params.get("station");
-  const station = stations.find((s) => stationSlug(s) === slug) ?? stations[0];
+  const station =
+    stations.find((s) => crafting.stationSlug(s) === slug) ?? stations[0];
   const methods = useForm<IRecipeValues>({
     defaultValues: { game: Game.BASE, station, want: params.get("want") },
   });
@@ -133,7 +139,7 @@ export const RecipeBook: FC<IRecipeBookProps> = ({ page }) => {
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <CraftingSection game={game}>
+        <CraftingSection crafting={crafting} game={game}>
           <Recipes page={page} />
         </CraftingSection>
       </Stack>
