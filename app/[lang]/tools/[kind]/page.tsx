@@ -1,10 +1,12 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import { MessagesProvider } from "@seed-archive/ui/localization";
 import { notFound } from "next/navigation";
 
 import { LeadPage } from "@/components/archive/LeadPage";
 import { RecipeBook } from "@/components/oni/crafting/RecipeBook";
 import { alternates } from "@/lib/alternates";
+import { clientMessages, CRAFTING_MESSAGES } from "@/lib/i18n/server";
 import { recipePagePath, RecipePage } from "@/lib/crafting";
 import { MENU, pagesOf } from "@/lib/menu";
 import { CRAFTING_DATA } from "@/lib/oni/crafting";
@@ -69,9 +71,11 @@ export default async function RecipeToolPage(
     <LeadPage lang={lang} section={TOOLS} page={entry} lead={PAGES[page].lead}>
       {/* The station and the item start from the address's `?station=` and
           `?want=`, known only in the browser. */}
-      <Suspense>
-        <RecipeBook data={CRAFTING_DATA} page={page} />
-      </Suspense>
+      <MessagesProvider messages={clientMessages(lang, CRAFTING_MESSAGES)}>
+        <Suspense>
+          <RecipeBook data={CRAFTING_DATA} page={page} />
+        </Suspense>
+      </MessagesProvider>
     </LeadPage>
   );
 }

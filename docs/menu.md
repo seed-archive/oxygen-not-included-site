@@ -27,7 +27,8 @@ header, the four index pages, the trails of the pages under them, and the sitema
   - each page keeps its `line` id;
   - an item's pages go in `children`, its groups in `groups` (`MenuGroup` of `@seed-archive/ui/menu`).
 
-  The client calls it with `useIntl()`, a server page with `serverIntl(lang)`.
+  The client calls it with `useIntl()`, a server page with `serverIntl(lang)`. The header reads only `archive.*`
+  messages; an index page gets its pages' `line` messages through `MessagesProvider` (`docs/messages.md`).
 - A new page goes into `MENU` and nowhere else. Its label and its line are messages in `lib/i18n/<locale>.json`.
 
 ## The header
