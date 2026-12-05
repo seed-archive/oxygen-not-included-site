@@ -32,6 +32,14 @@ game settings that differ from the default, and each asteroid by the game's name
   `lib/oni/generator.json`.
 - The world traits are drawn in the visitor's browser: the page calls the generator's `traits(seed)` through the
   map client (`client.call`), which answers, per asteroid, the count and each trait's number in `names.traits`.
+- **The worker's answers are queries** (`lib/oni/queries.ts`, TanStack Query; the `react` rule → Server data): the
+  map client itself once it answers (`clientQuery`, one worker for the page's life), a seed's asteroids
+  (`worldsQuery`, keyed by the seed), an asteroid's places and pictures (`placesQuery`, `spritesQuery`, keyed by the
+  seed and the asteroid) and the traits (`traitsQuery`, keyed by the seed). The generator answers the same for the
+  same inputs, so an answer never goes stale: a seed visited again reads the cache. A query waits (`skipToken`)
+  while the client or the seed is not there. The tiles inside the viewer's canvas are the viewer's own, outside
+  these queries. `test/map-queries.test.ts` checks the cache by seed and asteroid with the browser's `Worker`
+  stubbed.
 - `test/coordinate.test.ts` reads a destination the game itself showed and checks the cluster, survival chance,
   stories and packs the screen showed, and the settings code.
 
