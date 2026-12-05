@@ -1,5 +1,10 @@
 import { BASE_PATH } from "@/lib/site";
 
+// The map computes in the browser with this file nearly whole (its names,
+// palette, kinds, seeds, and the coordinate's settings through `coordinate.ts`),
+// so the map's client components import it (the `react` rule → Server and
+// client components). The geyser types' rolls are the one part only the
+// server reads (the geysers page), a few KB not worth a file of their own.
 import generator from "./generator.json";
 
 // The generator's numbers named: the kinds of places and of worlds, and the

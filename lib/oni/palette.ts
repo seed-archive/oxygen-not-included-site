@@ -1,5 +1,10 @@
 import { BASE_PATH } from "@/lib/site";
 
+// The map's look, drawn in the browser: it computes with these files whole
+// (every edge box, sprite box and layer, every fluid and texture entry), so
+// they are imported here rather than read on the server (the `react` rule →
+// Server and client components). `sprites.json`'s `kinds` and `connected` are
+// the one part the browser does not read, a few KB the generator's test reads.
 import fluids from "./fluids.json";
 import generator from "./generator.json";
 import masks from "./masks.json";
