@@ -4,23 +4,22 @@ import { PropsWithChildren } from "react";
 import { Providers as ArchiveProviders } from "@seed-archive/ui/providers";
 
 import { getBrowserSupabase } from "@/lib/db/supabase.browser";
-import { MESSAGES, messagesLocale } from "@/lib/i18n";
 
-// The archive's shared providers with this section's messages in the page's
-// language (D20).
+// The archive's shared providers in the page's language (D20), with the
+// messages every page's client components read (`clientMessages(lang)`,
+// picked on the server by the layout): a route whose client components read
+// more gives them `RouteMessages` below.
 export const Providers = ({
   children,
-  lang,
-}: PropsWithChildren<{ lang: string }>) => {
-  const locale = messagesLocale(lang);
-  return (
-    <ArchiveProviders
-      i18n={{ [locale]: MESSAGES[locale] }}
-      defaultLanguage={locale}
-      getSupabase={getBrowserSupabase}
-      googleClientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID}
-    >
-      {children}
-    </ArchiveProviders>
-  );
-};
+  locale,
+  messages,
+}: PropsWithChildren<{ locale: string; messages: Record<string, string> }>) => (
+  <ArchiveProviders
+    i18n={{ [locale]: messages }}
+    defaultLanguage={locale}
+    getSupabase={getBrowserSupabase}
+    googleClientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID}
+  >
+    {children}
+  </ArchiveProviders>
+);

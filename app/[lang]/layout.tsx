@@ -5,7 +5,9 @@ import { SharedAnalytics } from "@seed-archive/ui/analytics";
 import { Providers } from "@/components/providers/providers";
 import { alternates } from "@/lib/alternates";
 import { manrope } from "@/lib/font";
+import { messagesLocale } from "@/lib/i18n";
 import { PUBLISHED } from "@/lib/i18n/locales";
+import { clientMessages } from "@/lib/i18n/server";
 import { BASE_PATH, SHARED_ANALYTICS } from "@/lib/site";
 
 // Every published language is built ahead; any other first segment is no page
@@ -40,7 +42,12 @@ export default async function RootLayout(props: LayoutProps<"/[lang]">) {
     <html lang={lang} className={manrope.variable} suppressHydrationWarning>
       <body>
         <InitColorSchemeScript attribute="class" />
-        <Providers lang={lang}>{children}</Providers>
+        <Providers
+          locale={messagesLocale(lang)}
+          messages={clientMessages(lang)}
+        >
+          {children}
+        </Providers>
         <SharedAnalytics basePath={BASE_PATH} endpoint={SHARED_ANALYTICS} />
       </body>
     </html>

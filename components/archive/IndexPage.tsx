@@ -3,15 +3,19 @@ import { SectionIndex } from "@seed-archive/ui/menu";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
+import { RouteMessages } from "@/components/providers/RouteMessages";
 import { localePath } from "@/lib/i18n/locales";
-import { serverFormat, serverIntl } from "@/lib/i18n/server";
-import { siteMenu } from "@/lib/menu";
+import { clientMessages, serverFormat, serverIntl } from "@/lib/i18n/server";
+import { MENU, pagesOf, siteMenu } from "@/lib/menu";
 
 // A menu section's index page in the page's language: the shared header, the
 // shared index of the section (its trail, name and every page with its
-// description), the footer.
+// description), the footer. The index formats its pages' descriptions in the
+// browser, so it gets those messages.
 export function IndexPage(props: { lang: string; href: string }) {
   const { lang, href } = props;
+  const item = MENU.find((entry) => entry.href === href)!;
+  const lines = pagesOf(item).map((page) => page.line);
   return (
     <>
       <ArchiveBar />
@@ -20,14 +24,16 @@ export function IndexPage(props: { lang: string; href: string }) {
         maxWidth="md"
         sx={{ py: 6, minHeight: "70vh" }}
       >
-        <SectionIndex
-          menu={siteMenu(serverIntl(lang), lang)}
-          href={localePath(lang, href)}
-          home={{
-            name: serverFormat(lang, "archive.home"),
-            href: localePath(lang, "/"),
-          }}
-        />
+        <RouteMessages messages={clientMessages(lang, lines)}>
+          <SectionIndex
+            menu={siteMenu(serverIntl(lang), lang)}
+            href={localePath(lang, href)}
+            home={{
+              name: serverFormat(lang, "archive.home"),
+              href: localePath(lang, "/"),
+            }}
+          />
+        </RouteMessages>
       </Container>
       <ArchiveFooter />
     </>

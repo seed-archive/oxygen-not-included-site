@@ -22,6 +22,30 @@ export const serverIntl = (lang: string) => {
   );
 };
 
+// What every page's client components read: the header, the footer and the
+// shared package's own messages (`MESSAGE_KEYS`: `archive.*` and the 404 page).
+const SHARED_MESSAGES = ["archive", "pages.notFound"];
+
+// The messages a client provider gets, flat, in the page's language: every
+// page's (`SHARED_MESSAGES`) and each id that is one of `namespaces` or under
+// one. The client never imports the catalogue; each route hands its client
+// components only what they read.
+export const clientMessages = (
+  lang: string,
+  namespaces: string[] = [],
+): Record<string, string> => {
+  const wanted = [...SHARED_MESSAGES, ...namespaces];
+  return Object.fromEntries(
+    Object.entries(flattenMessages(MESSAGES[messagesLocale(lang)])).filter(
+      ([id]) => wanted.some((n) => id === n || id.startsWith(`${n}.`)),
+    ),
+  );
+};
+// What the map's client components read beyond it.
+export const MAP_MESSAGES = ["pages.map"];
+// What the crafting tables and the item card read beyond it.
+export const CRAFTING_MESSAGES = ["pages.database.crafting"];
+
 // A message as plain text.
 export const serverFormat = (
   lang: string,

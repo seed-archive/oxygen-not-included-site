@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 
 import { LeadPage } from "@/components/archive/LeadPage";
 import { BuildingTable } from "@/components/oni/crafting/BuildingTable";
+import { RouteMessages } from "@/components/providers/RouteMessages";
 import { alternates } from "@/lib/alternates";
+import { clientMessages, CRAFTING_MESSAGES } from "@/lib/i18n/server";
 import { MENU, pagesOf } from "@/lib/menu";
 import { CRAFTING_DATA } from "@/lib/oni/crafting";
 
@@ -32,7 +34,9 @@ export default async function BuildingsPage(
       page={PAGE}
       lead="pages.database.crafting.buildingsLead"
     >
-      <BuildingTable data={CRAFTING_DATA} />
+      <RouteMessages messages={clientMessages(lang, CRAFTING_MESSAGES)}>
+        <BuildingTable data={CRAFTING_DATA} />
+      </RouteMessages>
     </LeadPage>
   );
 }
