@@ -11,6 +11,7 @@ import { FormattedMessage } from "react-intl";
 
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
+import { useBook } from "@/components/oni/crafting/useBook";
 import { type CraftingData, craftingOf, Game } from "@/lib/crafting";
 
 import { ElementRows } from "./rows";
@@ -32,11 +33,12 @@ export const ElementTable: FC<IElementTableProps> = ({ data }) => {
     defaultValues: { game: Game.BASE },
   });
   const game = useWatch({ control: methods.control, name: "game" });
+  const book = useBook(crafting, game);
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
         <GameSwitch name="game" />
-        <CraftingSection crafting={crafting} game={game}>
+        <CraftingSection book={book} game={game}>
           <Table size="small">
             <TableHead>
               <TableRow>
@@ -54,7 +56,7 @@ export const ElementTable: FC<IElementTableProps> = ({ data }) => {
                 </TableCell>
               </TableRow>
             </TableHead>
-            <ElementRows />
+            <ElementRows crafting={crafting} />
           </Table>
         </CraftingSection>
       </Stack>

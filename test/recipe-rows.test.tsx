@@ -20,7 +20,7 @@ const draw = (item: string) =>
   renderToStaticMarkup(
     <IntlProvider locale="en" messages={flattenMessages(MESSAGES.en)}>
       <OniCraftingContext.Provider
-        value={{ crafting: CRAFTING, book, open: () => {} }}
+        value={{ book, game: Game.BASE, open: () => {} }}
       >
         <RecipeRows recipes={madeBy(book, item)} />
       </OniCraftingContext.Provider>

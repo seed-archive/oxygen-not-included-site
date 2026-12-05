@@ -16,6 +16,7 @@ import type { Ingredient, Recipe } from "@seed-archive/ui/crafting";
 
 import { useOniCrafting } from "@/components/oni/crafting/context";
 import { ItemPart } from "@/components/oni/crafting/ItemPart";
+import { Fact } from "@/lib/crafting";
 
 import { StyledPlus } from "./styled";
 
@@ -60,9 +61,9 @@ export const IngredientPart: FC<{ ingredient: Ingredient }> = ({
 // What stands under a recipe's item in small print: its station, its time and
 // the station's power, then the research that opens it.
 const RecipeNotes: FC<{ recipe: Recipe }> = ({ recipe }) => {
-  const { crafting, book } = useOniCrafting();
+  const { book } = useOniCrafting();
   const [station] = recipe.at;
-  const watts = crafting.wattsOf(station);
+  const watts = book.items[station]?.facts?.[Fact.WATTS] ?? 0;
   return (
     <Typography variant="caption" color="text.secondary" component="div">
       <FormattedMessage
@@ -78,7 +79,7 @@ const RecipeNotes: FC<{ recipe: Recipe }> = ({ recipe }) => {
           <FormattedMessage
             id="archive.crafting.needs"
             values={{
-              needs: book.items[needs]?.name ?? crafting.nameOf(needs),
+              needs: book.items[needs].name,
             }}
           />
         </div>

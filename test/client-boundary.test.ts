@@ -60,6 +60,20 @@ describe("the server and client boundary", () => {
     expect(users).toContain("components/oni/PackContents/index.tsx");
     expect(client).toEqual([]);
   });
+
+  // The book of the recipe endpoints (`lib/oni/book.ts`, server-only): a
+  // client file may name its types, never import a value of it.
+  it("keeps the recipe endpoints' book out of client files", () => {
+    const value = /^import (?!type )[^;]*from "@\/lib\/oni\/book"/m;
+    const client = CLIENT.filter(({ text }) => value.test(text)).map(
+      ({ path }) => path,
+    );
+    const server = ALL.filter(({ text }) => value.test(text)).map(
+      ({ path }) => path,
+    );
+    expect(server).toContain("app/[lang]/tools/[kind]/page.tsx");
+    expect(client).toEqual([]);
+  });
 });
 
 // The message catalogue (`lib/i18n`, which imports every message) and the

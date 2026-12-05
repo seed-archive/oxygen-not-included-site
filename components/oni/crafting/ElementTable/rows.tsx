@@ -13,14 +13,19 @@ import { madeBy } from "@seed-archive/ui/crafting";
 
 import { useOniCrafting } from "@/components/oni/crafting/context";
 import { ItemPart } from "@/components/oni/crafting/ItemPart";
-import { sitePath } from "@/components/oni/crafting/useBook";
+import type { Crafting } from "@/lib/crafting";
+import { sitePath } from "@/lib/site";
 
 // A row an element: its name (a click opens its card), its state, whether an
 // asteroid holds it, and what makes it in the page's book: a link to the
 // fabricators' recipes that make it, on the recipes tool, and each building
 // that converts something into it (a click opens its card).
-export const ElementRows: FC = () => {
-  const { crafting, book } = useOniCrafting();
+export interface IElementRowsProps {
+  crafting: Crafting;
+}
+
+export const ElementRows: FC<IElementRowsProps> = ({ crafting }) => {
+  const { book } = useOniCrafting();
   const { ELEMENTS, FABRICATORS, makerOf, recipesPath } = crafting;
   const { lang } = useParams<{ lang: string }>();
   return (

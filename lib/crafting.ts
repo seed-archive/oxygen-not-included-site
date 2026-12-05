@@ -1,6 +1,7 @@
 import type {
   Amount,
   Book,
+  Facts,
   Ingredient,
   Item,
   Option,
@@ -97,6 +98,28 @@ export enum RecipePage {
 }
 
 export const recipePagePath = (page: RecipePage) => `/tools/${page}`;
+
+// The address of a station's recipes, or of the recipes there that make an
+// item: `?station=<slug>&want=<item id>` on the station's page.
+export function recipeAddress(
+  page: RecipePage,
+  slug: string,
+  want?: string,
+): string {
+  const params = new URLSearchParams({ station: slug });
+  if (want) {
+    params.set("want", want);
+  }
+  return `${recipePagePath(page)}?${params}`;
+}
+
+// The keys of what a book's items show beyond the shared shape (`Item.facts`).
+export enum Fact {
+  STATE = "state",
+  WATTS = "watts",
+  PAGE = "page",
+  SLUG = "slug",
+}
 
 // The cooking page holds the stations of the game's Food build menu; every
 // other fabricator is crafting.
@@ -260,14 +283,9 @@ export function craftingOf(data: CraftingData) {
   }
 
   // The address of a station's recipes, or of the recipes there that make an
-  // item: `?station=<slug>&want=<item id>` on the station's page.
-  function recipesPath(station: string, want?: string): string {
-    const params = new URLSearchParams({ station: stationSlug(station) });
-    if (want) {
-      params.set("want", want);
-    }
-    return `${recipePagePath(pageOf(station))}?${params}`;
-  }
+  // item.
+  const recipesPath = (station: string, want?: string): string =>
+    recipeAddress(pageOf(station), stationSlug(station), want);
 
   // The first fabricator whose recipe makes an item, if any: where the
   // Database and an item's card send a reader for its recipes.
@@ -298,12 +316,34 @@ export function craftingOf(data: CraftingData) {
     ]),
   );
 
+  // What an item shows that no shared component computes with (the portal's
+  // docs/crafting.md → The data): an element's state; a building's power; a
+  // fabricator's recipe page and its address on it.
+  const factsOf = (id: string): Facts | undefined => {
+    const kind = kindOf(id);
+    if (kind && ELEMENT_STATES.has(kind)) {
+      return { [Fact.STATE]: kind };
+    }
+    const watts = wattsOf(id);
+    const fabricator = FABRICATORS.includes(id);
+    if (!watts && !fabricator) {
+      return undefined;
+    }
+    return {
+      ...(watts ? { [Fact.WATTS]: watts } : {}),
+      ...(fabricator
+        ? { [Fact.PAGE]: pageOf(id), [Fact.SLUG]: stationSlug(id) }
+        : {}),
+    };
+  };
+
   // The whole book of one game: every recipe, building and converter, so a
-  // tree and a card cross them. The fabricators' recipes come first: a tree
-  // takes the first recipe that makes an item as its main product, never a
-  // rate. `href` turns a path of this section into the address in the page's
-  // language; `labels` names what the game's tables do not (the station
-  // "Construction", the radbolt).
+  // tree and a card cross them, every item they name (the research and
+  // perks that open them too) and the pictures' sheets. The fabricators'
+  // recipes come first: a tree takes the first recipe that makes an item as
+  // its main product, never a rate. `href` turns a path of this section into
+  // the address in the page's language; `labels` names what the game's
+  // tables do not (the station "Construction", the radbolt).
   function bookOf(
     game: Game,
     href: (path: string) => string,
@@ -313,12 +353,14 @@ export function craftingOf(data: CraftingData) {
     for (const [id, [kind, raw]] of Object.entries(ITEMS)) {
       const home = homeOf(id);
       const icon = ICON_TILES[id];
+      const facts = factsOf(id);
       items[id] = {
         name: nameOf(id),
         ...(icon ? { icon } : {}),
         ...(home ? { href: href(home) } : {}),
         ...(raw ? { raw: true } : {}),
         ...(kind === "group" ? { members: GROUPS[id] } : {}),
+        ...(facts ? { facts } : {}),
       };
     }
     for (const id of Object.keys(NAMES)) {
@@ -327,14 +369,15 @@ export function craftingOf(data: CraftingData) {
     for (const [id, name] of Object.entries(labels)) {
       items[id] = { ...items[id], name };
     }
-    return {
-      recipes: [
-        ...RECIPES.filter((r) => inGame(game, r[5])).map(recipeOf),
-        ...BUILDINGS.filter((r) => inGame(game, r[9])).map(buildingRecipe),
-        ...CONVERTERS.filter((r) => inGame(game, r[3])).map(converterOf),
-      ],
-      items,
-    };
+    const recipes = [
+      ...RECIPES.filter((r) => inGame(game, r[5])).map(recipeOf),
+      ...BUILDINGS.filter((r) => inGame(game, r[9])).map(buildingRecipe),
+      ...CONVERTERS.filter((r) => inGame(game, r[3])).map(converterOf),
+    ];
+    for (const id of recipes.flatMap((r) => r.unlock ?? [])) {
+      items[id] ??= { name: nameOf(id) };
+    }
+    return { recipes, items, sheets: SHEETS };
   }
 
   // Every element the book names, by id, with its state; the elements page

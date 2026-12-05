@@ -1,4 +1,3 @@
-import { Suspense } from "react";
 import type { Metadata } from "next";
 import { MessagesProvider } from "@seed-archive/ui/localization";
 import { notFound } from "next/navigation";
@@ -7,9 +6,9 @@ import { LeadPage } from "@/components/archive/LeadPage";
 import { RecipeBook } from "@/components/oni/crafting/RecipeBook";
 import { alternates } from "@/lib/alternates";
 import { clientMessages, CRAFTING_MESSAGES } from "@/lib/i18n/server";
-import { recipePagePath, RecipePage } from "@/lib/crafting";
+import { Game, recipePagePath, RecipePage } from "@/lib/crafting";
 import { MENU, pagesOf } from "@/lib/menu";
-import { CRAFTING_DATA } from "@/lib/oni/crafting";
+import { stationSliceFor, stationsFor } from "@/lib/oni/book";
 
 const TOOLS = MENU.find((item) => item.href === "/tools")!;
 
@@ -67,14 +66,22 @@ export default async function RecipeToolPage(
     notFound();
   }
   const entry = pagesOf(TOOLS).find((p) => p.href === recipePagePath(page))!;
+  // Each game's stations, and the base game's first station's recipes as the
+  // first view (the portal's docs/crafting.md → The data).
+  const stations = {
+    [Game.BASE]: stationsFor(page, Game.BASE),
+    [Game.SPACED_OUT]: stationsFor(page, Game.SPACED_OUT),
+  };
+  const first = stationSliceFor(
+    page,
+    Game.BASE,
+    stations[Game.BASE][0].slug,
+    lang,
+  )!;
   return (
     <LeadPage lang={lang} section={TOOLS} page={entry} lead={PAGES[page].lead}>
-      {/* The station and the item start from the address's `?station=` and
-          `?want=`, known only in the browser. */}
       <MessagesProvider messages={clientMessages(lang, CRAFTING_MESSAGES)}>
-        <Suspense>
-          <RecipeBook data={CRAFTING_DATA} page={page} />
-        </Suspense>
+        <RecipeBook page={page} lang={lang} stations={stations} first={first} />
       </MessagesProvider>
     </LeadPage>
   );
