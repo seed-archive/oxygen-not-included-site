@@ -17,7 +17,9 @@ components only the messages they read.
 - The root layout (`app/[lang]/layout.tsx`) and `app/global-not-found.tsx` give `Providers`
   (`components/providers/providers.tsx`, the shared package's providers) the language and the messages every page
   reads, `clientMessages(lang, SHARED_MESSAGES)`: `archive.*` (the header, the footer and the shared package) and
-  `pages.notFound.*` (the package's 404 page). `Providers` imports no message itself.
+  `pages.notFound.*` (the package's 404 page). `Providers` imports no message itself. Above them it provides the
+  section's one `QueryClient` (`@tanstack/react-query`), created once at module level, for the server data the
+  browser asks for.
 - A route whose client components read more wraps them in the shared package's `MessagesProvider`
   (`@seed-archive/ui/localization`), which adds its namespaces below the root's intl, the language and options the
   root's, with `clientMessages(lang, <its namespaces>)`:
