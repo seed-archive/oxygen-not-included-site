@@ -1,3 +1,6 @@
+// The seed field reads every setting table below in the browser (the map's
+// `SeedSettings`), a part of the file the map computes with whole
+// (`generator.ts`).
 import generator from "./generator.json";
 
 // What a seed's coordinate says, read as the game reads it: the cluster, the

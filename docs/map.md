@@ -47,6 +47,12 @@ game settings that differ from the default, and each asteroid by the game's name
   opaque. The colours are our own choice.
 - `lib/oni/generator.ts`: the places decoder (`decodePlaces`, ten numbers a place), the module URL, the names
   (`ELEMENT_NAMES`, `GEYSER_NAMES`).
+- **What the browser downloads.** The map's client components import `generator.json` (through `generator.ts` and
+  `coordinate.ts`) and, through `palette.ts`, `masks.json`, `sprites.json`, `fluids.json` and `textures.json`: the
+  browser computes with them nearly whole, which a comment at each import says (the `react` rule → Server and client
+  components). The parts it does not read are `sprites.json`'s `kinds` and `connected` and the geyser types' rolls,
+  a few KB gzip of the map page's script; reading them on the server instead would take a file of their own from
+  the generator, or move every file into the page's HTML, where it is no longer cached between visits.
 
 ## What it shows
 
