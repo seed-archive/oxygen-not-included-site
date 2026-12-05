@@ -1,8 +1,8 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import { MessagesProvider } from "@seed-archive/ui/localization";
 
 import { MapScreen } from "@/components/oni/MapScreen";
-import { RouteMessages } from "@/components/providers/RouteMessages";
 import { alternates } from "@/lib/alternates";
 import { clientMessages, MAP_MESSAGES } from "@/lib/i18n/server";
 
@@ -23,10 +23,10 @@ export default async function MapPage(props: PageProps<"/[lang]/tools/map">) {
   // The map reads its seed from the address, which is known only in the
   // browser.
   return (
-    <RouteMessages messages={clientMessages(lang, MAP_MESSAGES)}>
+    <MessagesProvider messages={clientMessages(lang, MAP_MESSAGES)}>
       <Suspense>
         <MapScreen />
       </Suspense>
-    </RouteMessages>
+    </MessagesProvider>
   );
 }

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
+import { MessagesProvider } from "@seed-archive/ui/localization";
 
 import { LeadPage } from "@/components/archive/LeadPage";
 import { BuildingTable } from "@/components/oni/crafting/BuildingTable";
-import { RouteMessages } from "@/components/providers/RouteMessages";
 import { alternates } from "@/lib/alternates";
 import { clientMessages, CRAFTING_MESSAGES } from "@/lib/i18n/server";
 import { MENU, pagesOf } from "@/lib/menu";
@@ -34,9 +34,9 @@ export default async function BuildingsPage(
       page={PAGE}
       lead="pages.database.crafting.buildingsLead"
     >
-      <RouteMessages messages={clientMessages(lang, CRAFTING_MESSAGES)}>
+      <MessagesProvider messages={clientMessages(lang, CRAFTING_MESSAGES)}>
         <BuildingTable data={CRAFTING_DATA} />
-      </RouteMessages>
+      </MessagesProvider>
     </LeadPage>
   );
 }

@@ -1,9 +1,9 @@
 import Container from "@mui/material/Container";
+import { MessagesProvider } from "@seed-archive/ui/localization";
 import { SectionIndex } from "@seed-archive/ui/menu";
 
 import { ArchiveBar } from "@/components/archive/ArchiveBar";
 import { ArchiveFooter } from "@/components/archive/ArchiveFooter";
-import { RouteMessages } from "@/components/providers/RouteMessages";
 import { localePath } from "@/lib/i18n/locales";
 import { clientMessages, serverFormat, serverIntl } from "@/lib/i18n/server";
 import { MENU, pagesOf, siteMenu } from "@/lib/menu";
@@ -24,7 +24,7 @@ export function IndexPage(props: { lang: string; href: string }) {
         maxWidth="md"
         sx={{ py: 6, minHeight: "70vh" }}
       >
-        <RouteMessages messages={clientMessages(lang, lines)}>
+        <MessagesProvider messages={clientMessages(lang, lines)}>
           <SectionIndex
             menu={siteMenu(serverIntl(lang), lang)}
             href={localePath(lang, href)}
@@ -33,7 +33,7 @@ export function IndexPage(props: { lang: string; href: string }) {
               href: localePath(lang, "/"),
             }}
           />
-        </RouteMessages>
+        </MessagesProvider>
       </Container>
       <ArchiveFooter />
     </>

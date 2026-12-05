@@ -7,7 +7,7 @@ import { alternates } from "@/lib/alternates";
 import { manrope } from "@/lib/font";
 import { messagesLocale } from "@/lib/i18n";
 import { PUBLISHED } from "@/lib/i18n/locales";
-import { clientMessages } from "@/lib/i18n/server";
+import { clientMessages, SHARED_MESSAGES } from "@/lib/i18n/server";
 import { BASE_PATH, SHARED_ANALYTICS } from "@/lib/site";
 
 // Every published language is built ahead; any other first segment is no page
@@ -44,7 +44,7 @@ export default async function RootLayout(props: LayoutProps<"/[lang]">) {
         <InitColorSchemeScript attribute="class" />
         <Providers
           locale={messagesLocale(lang)}
-          messages={clientMessages(lang)}
+          messages={clientMessages(lang, SHARED_MESSAGES)}
         >
           {children}
         </Providers>

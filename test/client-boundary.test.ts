@@ -9,6 +9,7 @@ import {
   CRAFTING_MESSAGES,
   MAP_MESSAGES,
   serverIntl,
+  SHARED_MESSAGES,
 } from "@/lib/i18n/server";
 
 // The server and client boundary (the shared `react` rule → Server and client
@@ -69,12 +70,11 @@ const idsOf = (text: string) =>
 
 // What each area's client components may read, by the namespaces its route
 // gives them (`clientMessages`): the shared provider's everywhere, the map's
-// and the crafting tables' on their own pages.
-const SHARED = ["archive", "pages.notFound"];
+// and the crafting tables' on their own pages (`MessagesProvider`).
 const AREAS: [string, string[]][] = [
-  ["components/oni/crafting/", [...SHARED, ...CRAFTING_MESSAGES]],
-  ["components/oni/", [...SHARED, ...MAP_MESSAGES]],
-  ["", SHARED],
+  ["components/oni/crafting/", [...SHARED_MESSAGES, ...CRAFTING_MESSAGES]],
+  ["components/oni/", [...SHARED_MESSAGES, ...MAP_MESSAGES]],
+  ["", SHARED_MESSAGES],
 ];
 const within = (id: string, namespaces: string[]) =>
   namespaces.some(
@@ -107,21 +107,23 @@ describe("the client's messages", () => {
     // charts holds no `archive.chart.*`).
     const intl = serverIntl("en");
     const held = MESSAGE_KEYS.filter((key) => key in intl.messages);
-    const shared = Object.keys(clientMessages("en"));
+    const shared = Object.keys(clientMessages("en", SHARED_MESSAGES));
     const missing = held.filter((key) => !shared.includes(key));
     expect(held).toContain("archive.header.menu");
-    const routes = shared.filter((id) => !within(id, SHARED));
+    const routes = shared.filter((id) => !within(id, SHARED_MESSAGES));
     expect(missing).toEqual([]);
     expect(routes).toEqual([]);
     expect(shared).not.toContain("pages.map.title");
   });
 
-  it("adds a route's own namespace to the shared messages", () => {
+  // A route's provider adds its own namespace below the root's, so it holds
+  // that namespace alone.
+  it("gives a route its own namespace and nothing else", () => {
     const map = clientMessages("en", MAP_MESSAGES);
     expect(map["pages.map.title"]).toEqual(
       serverIntl("en").formatMessage({ id: "pages.map.title" }),
     );
-    expect(map["archive.header.menu"]).toEqual("Menu");
+    expect(map["archive.header.menu"]).toEqual(undefined);
     expect(map["pages.database.crafting.radbolt"]).toEqual(undefined);
   });
 });

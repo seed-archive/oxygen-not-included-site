@@ -6,9 +6,9 @@ import { Providers as ArchiveProviders } from "@seed-archive/ui/providers";
 import { getBrowserSupabase } from "@/lib/db/supabase.browser";
 
 // The archive's shared providers in the page's language (D20), with the
-// messages every page's client components read (`clientMessages(lang)`,
-// picked on the server by the layout): a route whose client components read
-// more gives them `RouteMessages` below.
+// messages every page's client components read (`SHARED_MESSAGES`, picked on
+// the server by the layout): a route whose client components read more wraps
+// them in the shared `MessagesProvider` with its own.
 export const Providers = ({
   children,
   locale,
