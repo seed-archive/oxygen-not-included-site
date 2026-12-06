@@ -5,8 +5,9 @@ import { LeadPage } from "@/components/archive/LeadPage";
 import { ElementTable } from "@/components/oni/crafting/ElementTable";
 import { alternates } from "@/lib/alternates";
 import { clientMessages, CRAFTING_MESSAGES } from "@/lib/i18n/server";
+import { Game } from "@/lib/crafting";
 import { MENU, pagesOf } from "@/lib/menu";
-import { CRAFTING_DATA } from "@/lib/oni/crafting";
+import { elementIds, elementsTable, tableInGame } from "@/lib/oni/book";
 
 const DATABASE = MENU[0];
 const PAGE = pagesOf(DATABASE).find((p) => p.href === "/database/elements")!;
@@ -35,7 +36,10 @@ export default async function ElementsPage(
       lead="pages.database.crafting.elementsLead"
     >
       <MessagesProvider messages={clientMessages(lang, CRAFTING_MESSAGES)}>
-        <ElementTable data={CRAFTING_DATA} />
+        <ElementTable
+          lang={lang}
+          first={tableInGame(elementsTable(lang), Game.BASE, elementIds(lang))}
+        />
       </MessagesProvider>
     </LeadPage>
   );

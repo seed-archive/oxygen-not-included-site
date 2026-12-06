@@ -10,8 +10,8 @@ import book from "@/lib/oni/crafting.json";
 import icons from "@/lib/oni/icons.json";
 
 // The crafting book the Oxygen Not Included generator writes, read on the
-// server: a client component never imports it, a page hands it the
-// `CRAFTING_DATA` it reads as a prop.
+// server alone: `lib/oni/book.ts` builds the shared `Book` and its slices from
+// it; no client component imports it.
 
 // The format's version the generator writes; this reader reads this one.
 const VERSION = 1;
@@ -25,8 +25,8 @@ const RECIPES = book.recipes as RecipeRow[];
 const BUILDINGS = book.construction as BuildingRow[];
 const DLC = book.dlc as [string[], string[]][];
 
-// What the browser computes with: the whole book (an item's card trees every
-// recipe of the game), each name in English alone.
+// The book as `craftingOf` reads it: the generator's rows, each name in
+// English alone (the game's string keys stay in the file, for a translation).
 export const CRAFTING_DATA: CraftingData = {
   recipes: RECIPES,
   construction: BUILDINGS,
