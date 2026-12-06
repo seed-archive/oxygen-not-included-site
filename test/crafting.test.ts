@@ -147,9 +147,9 @@ describe("the game's pictures", () => {
 });
 
 describe("the crafting book", () => {
-  // The browser gets the book as a page's prop: each name in English, without
-  // the game's string key the generator writes beside it.
-  it("hands the browser each name in English alone", () => {
+  // The server's book reads each name in English, without the game's string
+  // key the generator writes beside it.
+  it("reads each name in English alone", () => {
     const names = Object.values(CRAFTING_DATA.names);
     const keys = names.filter((name) => name.startsWith("STRINGS."));
     expect(names).toHaveLength(Object.keys(crafting.names).length);

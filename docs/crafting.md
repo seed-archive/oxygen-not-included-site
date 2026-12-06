@@ -15,8 +15,12 @@ the `Book` shape and its pure logic (`@seed-archive/ui/crafting/book`, server-sa
 - **Read on the server alone.** `lib/oni/crafting.ts` is the book's one reader, with `lib/oni/icons.json`: it
   builds `CRAFTING_DATA` (type `CraftingData`: the same rows, each name in English alone, the pictures' tiles),
   `CRAFTING` for server code (`PackContents`), and the packs' lists. No client component imports the reader or the
-  JSON files (`test/client-boundary.test.ts`). The elements table still takes `CRAFTING_DATA` as a prop until it
-  moves onto its own endpoint.
+  JSON files (`test/client-boundary.test.ts`), and no page hands the browser `CRAFTING_DATA`.
+- **The elements table on its endpoint**, the same way: `elementsTable(lang)` holds every element (`elementIds`: the
+  items with a `state` fact) and every converter of both games with `Fact.GAMES`; `/api/elements/<lang>` serves it.
+  A row's link to the recipes that make the element is its `Fact.MAKER`; its buildings are the converters that make
+  it in the page's game (`madeBy`). The first view is the base game's, with every element kept
+  (`tableInGame(table, game, elementIds)`).
 - **The buildings table on its endpoint** (the portal's docs/crafting.md → Other heavy tables): `buildingsTable(lang)`
   (`lib/oni/book.ts`) is one `Book` of both games: every building's construction (in the build menu's order,
   `Fact.RANK`, then by name; a building outside the menu first) and every converter, each recipe once with the games
@@ -63,7 +67,7 @@ the `Book` shape and its pure logic (`@seed-archive/ui/crafting/book`, server-sa
 
 Each page is a server component. The recipe tool's page hands `RecipeBook` each game's stations and, as the first
 view, the base game's first station's slice: the page is static and its first table is server-rendered. The tables
-of the Database get `CRAFTING_DATA` and build the book in the browser (`useBook`). Each form (React Hook Form) holds
+of the Database get the base game's slice of their table and ask for the whole table on the first game switch. Each form (React Hook Form) holds
 the game, and on the recipe tool the station and the wanted item. Under it `CraftingSection` holds the book in the
 site's own context (`components/oni/crafting/context.ts`, `useOniCrafting`: the book, the game and the opened item)
 inside the shared `CraftingProvider`.

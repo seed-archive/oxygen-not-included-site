@@ -150,10 +150,29 @@ export function buildingsTable(lang: string): Book {
   return table;
 }
 
+// The elements table: every element of the book, and every converter, each
+// with the games that hold it, so a row lists the buildings that make it.
+export function elementsTable(lang: string): Book {
+  const key = `elements/${lang}`;
+  const cached = TABLES.get(key);
+  if (cached) {
+    return cached;
+  }
+  const table = tableOf(lang, isRate, () => 0, elementIds(lang));
+  TABLES.set(key, table);
+  return table;
+}
+
+// Every element the book names: the items with a state.
+export const elementIds = (lang: string): string[] =>
+  Object.entries(bookFor(Game.BASE, lang).items)
+    .filter(([, item]) => item.facts?.[Fact.STATE])
+    .map(([id]) => id);
+
 // A table's book in one game: its recipes that game holds, and only the items
-// and sheets they name; the first view of a table's page.
-export const tableInGame = (table: Book, game: Game): Book =>
-  sliceOf(table, inGameOf(table, game));
+// and sheets they and `ids` name; the first view of a table's page.
+export const tableInGame = (table: Book, game: Game, ids: string[] = []) =>
+  sliceOf(table, inGameOf(table, game), ids);
 
 // Every game and item a card can be asked for.
 export const cardParams = (): { game: Game; id: string }[] =>
