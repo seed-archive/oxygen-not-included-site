@@ -15,8 +15,15 @@ the `Book` shape and its pure logic (`@seed-archive/ui/crafting/book`, server-sa
 - **Read on the server alone.** `lib/oni/crafting.ts` is the book's one reader, with `lib/oni/icons.json`: it
   builds `CRAFTING_DATA` (type `CraftingData`: the same rows, each name in English alone, the pictures' tiles),
   `CRAFTING` for server code (`PackContents`), and the packs' lists. No client component imports the reader or the
-  JSON files (`test/client-boundary.test.ts`). The buildings and elements tables still take `CRAFTING_DATA` as a prop
-  until they move onto their own endpoints.
+  JSON files (`test/client-boundary.test.ts`). The elements table still takes `CRAFTING_DATA` as a prop until it
+  moves onto its own endpoint.
+- **The buildings table on its endpoint** (the portal's docs/crafting.md → Other heavy tables): `buildingsTable(lang)`
+  (`lib/oni/book.ts`) is one `Book` of both games: every building's construction (in the build menu's order,
+  `Fact.RANK`, then by name; a building outside the menu first) and every converter, each recipe once with the games
+  that hold it (`Fact.GAMES`), and only the items and sheets they name (`sliceOf`). `/api/buildings/<lang>` serves it
+  as a static file. The page renders the base game's rows (`tableInGame`) as its first view; the first switch to
+  Spaced Out! asks for the file (`tableQuery`), and the browser filters it by game (`inGameOf`). A building's menu,
+  watts, generated power and recipe page are its item's facts.
 - **One book a game and language, on the server** (`lib/oni/book.ts`, `import "server-only"`; the portal's
   docs/crafting.md → The data): `bookFor(game, lang)` builds the whole `Book` once (a named cache), names in the
   page's language, Construction and the radbolt from the site's messages, every item linked by `sitePath`;

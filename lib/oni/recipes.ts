@@ -33,6 +33,20 @@ export const stationQuery = (
     staleTime: Infinity,
   });
 
+// The Database tables served by an endpoint, by its address's segment.
+export enum Table {
+  BUILDINGS = "buildings",
+  ELEMENTS = "elements",
+}
+
+// A Database table's book, both games: asked for on the first game switch.
+export const tableQuery = (table: Table, lang: string) =>
+  queryOptions({
+    queryKey: [table, lang],
+    queryFn: () => getJson<Book>(`/api/${table}/${lang}`),
+    staleTime: Infinity,
+  });
+
 // What an item's card shows: its tree, its first makers and users, and the
 // counts left.
 export const cardQuery = (game: Game, id: string, lang: string) =>
