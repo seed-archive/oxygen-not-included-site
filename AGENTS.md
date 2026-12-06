@@ -24,9 +24,10 @@ Base branch: `dev` (`main` holds releases).
 
 ```bash
 npm ci           # @seed-archive/* come from GitHub Packages: the token in ~/.npmrc
+cp .env.sample .env.local   # every variable the code reads; fill the keys it names (test/env-sample.test.ts)
 npm run dev      # the site on localhost:5030/oxygen-not-included
 npm run lint
-npx tsc --noEmit
+./node_modules/.bin/tsc --noEmit
 npm test
 npm run build
 npm start        # the built site on localhost:5031/oxygen-not-included

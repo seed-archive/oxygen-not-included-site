@@ -115,11 +115,30 @@ export function recipeAddress(
 
 // The keys of what a book's items show beyond the shared shape (`Item.facts`).
 export enum Fact {
+  // An element's state.
   STATE = "state",
+  // The address of the recipes that make an element, on the recipe tool.
+  MAKER = "maker",
+  // A building's build menu, by name, and that menu's place in the game's
+  // order (`MENUS_IN_ORDER`).
+  MENU = "menu",
+  RANK = "rank",
+  // The power a building draws and the power it gives, in watts.
   WATTS = "watts",
+  GENERATES = "generates",
+  // A fabricator's recipe page and its address there.
   PAGE = "page",
   SLUG = "slug",
+  // On a table's recipe: the games that hold it.
+  GAMES = "games",
 }
+
+// A table's recipes in one game: those whose `games` fact names it.
+export const inGameOf = (book: Book, game: Game): Recipe[] =>
+  book.recipes.filter((recipe) => {
+    const games = recipe.facts?.[Fact.GAMES];
+    return Array.isArray(games) && games.includes(game);
+  });
 
 // The cooking page holds the stations of the game's Food build menu; every
 // other fabricator is crafting.
@@ -322,15 +341,27 @@ export function craftingOf(data: CraftingData) {
   const factsOf = (id: string): Facts | undefined => {
     const kind = kindOf(id);
     if (kind && ELEMENT_STATES.has(kind)) {
-      return { [Fact.STATE]: kind };
+      const maker = makerOf(id);
+      return {
+        [Fact.STATE]: kind,
+        ...(maker ? { [Fact.MAKER]: recipesPath(maker, id) } : {}),
+      };
     }
-    const watts = wattsOf(id);
+    const row = BUILDINGS.find((b) => b[0] === id);
     const fabricator = FABRICATORS.includes(id);
-    if (!watts && !fabricator) {
+    if (!row && !fabricator) {
       return undefined;
     }
+    const [, , , menu, , watts, generates] = row ?? [];
     return {
+      ...(menu
+        ? {
+            [Fact.MENU]: nameOf(`menu:${menu}`),
+            [Fact.RANK]: MENUS_IN_ORDER.indexOf(menu),
+          }
+        : {}),
       ...(watts ? { [Fact.WATTS]: watts } : {}),
+      ...(generates ? { [Fact.GENERATES]: generates } : {}),
       ...(fabricator
         ? { [Fact.PAGE]: pageOf(id), [Fact.SLUG]: stationSlug(id) }
         : {}),

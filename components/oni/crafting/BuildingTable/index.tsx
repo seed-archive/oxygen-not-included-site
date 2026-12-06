@@ -8,64 +8,58 @@ import TableBody from "@mui/material/TableBody";
 import TableCell from "@mui/material/TableCell";
 import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
-import { useParams } from "next/navigation";
+import { useQuery } from "@tanstack/react-query";
 import { FormProvider, useForm, useWatch } from "react-hook-form";
 import { FormattedMessage } from "react-intl";
+import type { Book } from "@seed-archive/ui/crafting/book";
+
 import { CraftingSection } from "@/components/oni/crafting/CraftingSection";
-import { useBook } from "@/components/oni/crafting/useBook";
 import { GameSwitch } from "@/components/oni/crafting/GameSwitch";
 import { ItemPart } from "@/components/oni/crafting/ItemPart";
 import {
   IngredientPart,
   RecipeRows,
 } from "@/components/oni/crafting/RecipeRows";
-import { sitePath } from "@/lib/site";
 import {
-  buildingRecipe,
-  type CraftingData,
-  craftingOf,
+  CONSTRUCTION,
+  Fact,
   Game,
-  MENUS_IN_ORDER,
+  inGameOf,
+  type RecipePage,
+  recipeAddress,
 } from "@/lib/crafting";
+import { Table as Tables, tableQuery } from "@/lib/oni/recipes";
+import { sitePath } from "@/lib/site";
 
 interface IBuildingFilter {
   game: Game;
 }
 
 export interface IBuildingTableProps {
-  data: CraftingData;
+  lang: string;
+  // The base game's rows, server-rendered: the first view.
+  first: Book;
 }
 
 // Every building of the build menu, by its menu: what it is made of (its
 // materials at "Construction"), what it converts every second, and its power;
 // a fabricator links to its recipes on the recipes tool; a click on any item
-// opens its card.
-export const BuildingTable: FC<IBuildingTableProps> = ({ data }) => {
-  const crafting = useMemo(() => craftingOf(data), [data]);
-  const {
-    BUILDINGS,
-    convertersOf,
-    FABRICATORS,
-    inGameRow,
-    nameOf,
-    recipesPath,
-  } = crafting;
+// opens its card. The first view is the base game's rows; the first game
+// switch asks for the whole table, which the browser filters by game.
+export const BuildingTable: FC<IBuildingTableProps> = ({ lang, first }) => {
   const methods = useForm<IBuildingFilter>({
     defaultValues: { game: Game.BASE },
   });
   const game = useWatch({ control: methods.control, name: "game" });
-  const book = useBook(crafting, game);
-  const { lang } = useParams<{ lang: string }>();
-  const rows = useMemo(
-    () =>
-      BUILDINGS.filter((row) => inGameRow(game, row)).sort(
-        (a, b) =>
-          MENUS_IN_ORDER.indexOf(a[3] ?? "") -
-            MENUS_IN_ORDER.indexOf(b[3] ?? "") ||
-          nameOf(a[0]).localeCompare(nameOf(b[0])),
-      ),
-    [BUILDINGS, inGameRow, nameOf, game],
+  const { data: table } = useQuery({
+    ...tableQuery(Tables.BUILDINGS, lang),
+    enabled: game !== Game.BASE,
+  });
+  const book = useMemo<Book>(
+    () => (table ? { ...table, recipes: inGameOf(table, game) } : first),
+    [table, game, first],
   );
+  const built = book.recipes.filter((r) => r.at[0] === CONSTRUCTION);
   return (
     <FormProvider {...methods}>
       <Stack spacing={2}>
@@ -92,27 +86,36 @@ export const BuildingTable: FC<IBuildingTableProps> = ({ data }) => {
               </TableRow>
             </TableHead>
             <TableBody>
-              {rows.map((row) => {
-                const [id, , , menu, , watts, generates] = row;
-                const converters = convertersOf(id, game);
+              {built.map((recipe) => {
+                const id = recipe.out[0].item;
+                const facts = book.items[id].facts ?? {};
+                const converters = book.recipes.filter((r) => r.at[0] === id);
+                const watts = facts[Fact.WATTS];
+                const generates = facts[Fact.GENERATES];
                 return (
                   <TableRow key={id} id={id}>
                     <TableCell>
                       <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
                         <ItemPart item={id} />
-                        {FABRICATORS.includes(id) ? (
-                          <Link href={sitePath(lang, recipesPath(id))}>
+                        {facts[Fact.SLUG] ? (
+                          <Link
+                            href={sitePath(
+                              lang,
+                              recipeAddress(
+                                facts[Fact.PAGE] as RecipePage,
+                                String(facts[Fact.SLUG]),
+                              ),
+                            )}
+                          >
                             <FormattedMessage id="pages.database.crafting.recipesLink" />
                           </Link>
                         ) : null}
                       </Stack>
                     </TableCell>
-                    <TableCell>
-                      {menu ? nameOf(`menu:${menu}`) : null}
-                    </TableCell>
+                    <TableCell>{facts[Fact.MENU] ?? null}</TableCell>
                     <TableCell>
                       <Stack spacing={0.5} sx={{ alignItems: "flex-start" }}>
-                        {buildingRecipe(row).in.map((ingredient, at) => (
+                        {recipe.in.map((ingredient, at) => (
                           <IngredientPart key={at} ingredient={ingredient} />
                         ))}
                       </Stack>
@@ -126,13 +129,13 @@ export const BuildingTable: FC<IBuildingTableProps> = ({ data }) => {
                       {watts ? (
                         <FormattedMessage
                           id="pages.database.crafting.watts"
-                          values={{ watts }}
+                          values={{ watts: Number(watts) }}
                         />
                       ) : null}
                       {generates ? (
                         <FormattedMessage
                           id="pages.database.crafting.generates"
-                          values={{ watts: generates }}
+                          values={{ watts: Number(generates) }}
                         />
                       ) : null}
                     </TableCell>
