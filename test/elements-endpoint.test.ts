@@ -37,6 +37,14 @@ describe("the elements endpoint", () => {
     expect(table.items.Oxygen.facts?.[Fact.STATE]).toEqual("gas");
   });
 
+  // A language of the archive the section does not publish yet.
+  it("answers 404 for an unpublished language", async () => {
+    const response = await GET(new Request("http://localhost"), {
+      params: Promise.resolve({ lang: "ru" }),
+    });
+    expect(response.status).toEqual(404);
+  });
+
   it("lists the converters that make an element, in each game's view", () => {
     // Oxygen comes out of the Electrolyzer in both games; the table holds no
     // fabricator's recipe, so every maker is a converter.

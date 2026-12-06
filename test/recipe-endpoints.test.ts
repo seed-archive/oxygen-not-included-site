@@ -73,6 +73,19 @@ describe("the station endpoint", () => {
     expect(right.status).toEqual(200);
   });
 
+  // With `dynamicParams` on, any address reaches the handler: a game or a
+  // language it does not publish is a 404, though the station is real.
+  it.each([
+    ["an unknown game", RecipePage.CRAFTING, "NOPE", "en"],
+    ["an unpublished language", RecipePage.CRAFTING, Game.BASE, "ru"],
+    ["an unknown page", "nope", Game.BASE, "en"],
+  ])("answers 404 for %s", async (_, page, game, lang) => {
+    const response = await stationGET(new Request("http://localhost"), {
+      params: Promise.resolve({ page, game, station: KILN_SLUG, lang }),
+    });
+    expect(response.status).toEqual(404);
+  });
+
   it("builds a file for every page, game, station and language", () => {
     const params = stationParams();
     const expected = Object.values(RecipePage).flatMap((page) =>
@@ -109,6 +122,16 @@ describe("the card endpoint", () => {
     expect(card.more.users).toBeGreaterThanOrEqual(
       metalUsers.length - CARD_ROWS,
     );
+  });
+
+  it.each([
+    ["an unknown game", "NOPE", "en"],
+    ["an unpublished language", Game.BASE, "ru"],
+  ])("answers 404 for %s, though the item is real", async (_, game, lang) => {
+    const response = await cardGET(new Request("http://localhost"), {
+      params: Promise.resolve({ game, id: "Steel", lang }),
+    });
+    expect(response.status).toEqual(404);
   });
 
   it("builds a file for every item of each game's book and language", () => {
