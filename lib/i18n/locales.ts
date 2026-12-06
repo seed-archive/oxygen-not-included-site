@@ -15,6 +15,10 @@ export const PUBLISHED: Locale[] = ["en"];
 export const isLocale = (value: string | undefined): value is Locale =>
   LOCALES.includes(value as Locale);
 
+// A language the section answers in: one of PUBLISHED.
+export const isPublished = (value: string): value is Locale =>
+  PUBLISHED.some((locale) => locale === value);
+
 // A path of this section in a language: "/tools/map" → "/en/tools/map",
 // "/" → "/en". An anchor, a query alone or a full address is left as it is.
 export function localePath(lang: string | undefined, href: string): string {

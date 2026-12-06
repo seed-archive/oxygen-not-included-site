@@ -99,6 +99,12 @@ export enum RecipePage {
 
 export const recipePagePath = (page: RecipePage) => `/tools/${page}`;
 
+// An address's segment read as a game or a recipe page.
+export const isGame = (value: string): value is Game =>
+  Object.values(Game).some((game) => game === value);
+export const isRecipePage = (value: string): value is RecipePage =>
+  Object.values(RecipePage).some((page) => page === value);
+
 // The address of a station's recipes, or of the recipes there that make an
 // item: `?station=<slug>&want=<item id>` on the station's page.
 export function recipeAddress(

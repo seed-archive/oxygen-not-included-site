@@ -48,6 +48,14 @@ describe("the buildings endpoint", () => {
     expect(games("CommandModule")).toEqual([Game.BASE]);
   });
 
+  // A language of the archive the section does not publish yet.
+  it("answers 404 for an unpublished language", async () => {
+    const response = await GET(new Request("http://localhost"), {
+      params: Promise.resolve({ lang: "ru" }),
+    });
+    expect(response.status).toEqual(404);
+  });
+
   it("orders the buildings by the build menu, then by name", () => {
     const rows = built(buildingsTable(LANG));
     const table = buildingsTable(LANG);
